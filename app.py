@@ -312,7 +312,6 @@ if st.session_state['page'] == 'landing':
             enter_dashboard()
             st.rerun()
             
-        st.caption("👨‍🎓 **Author:** Muhammad Azim Bin Mohamad Azam (2023119119) | **Methodology:** RAD + CRISP-DM")
 
     with c2:
         # --- 3. THE VISUAL: SYSTEM DIAGNOSTICS ---
@@ -359,7 +358,7 @@ elif st.session_state['page'] == 'dashboard':
         # 1. Header (Text Only - Clean & Professional)
         st.markdown("""
         <div style="margin-top: 10px; margin-bottom: 5px;">
-            <span style="font-size: 32px; font-weight: 800; color: #ffffff; letter-spacing: -1px;">FitTrackr</span>
+            <span style="font-size: 32px; font-weight: 800; color: #ffffff; letter-spacing: -1px;">Health Data Insights</span>
             <br>
             <span style="font-size: 12px; color: #5ce1e6; font-weight: 600; letter-spacing: 2px;">Data-Driven Insights on the Impact of Fitness Trends on Public Health</span>
         </div>
