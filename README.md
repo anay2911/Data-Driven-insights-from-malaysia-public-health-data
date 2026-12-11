@@ -24,7 +24,7 @@ platform data sits in silos. Neither view lets you filter by demographics, look
 at a single state, or ask whether the built environment matters. FitTrackr
 combines them into one queryable surface.
 
-**Live demo:** https://fittrackr-j93mzvsgpedqhqkaqzyg7u.streamlit.app
+**Live demo:** https://data-driven-insights-from-malaysia-public-health-data-rgbg6app.streamlit.app/
 
 ## What it does
 
