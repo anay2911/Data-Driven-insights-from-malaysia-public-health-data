@@ -1,0 +1,1001 @@
+FacilityID,FacilityName,Category_Main,Category_Sub,TrafficScore,Rating,Time_Spent_Minutes,State,City_Locality,Latitude,Longitude
+888f134826a3308d205448b9f5250572,Klang Sports Centre (F.K.A TM Sports Complex),Recreation Centers,Sports complex,21.71,4.1,150,Selangor,Port Klang,2.98344663,101.4118713
+d4020f25acbf9c11ac5a9d2b0229a3ed,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,74.43,4.7,25,Sabah,Semporna,4.46663138,118.5921373
+c09e224fffc7268e7e61487e87afa358,Xtreme Fitness NS,Gyms & Studios,Gym,30.43,4.3,180,Johor,Gelang Patah,1.46952918,103.6151192
+389b72762aebf74badff483b49c8cac8,BELIEVE FITNESS - Pinnacle Sri Petaling Mall,Gyms & Studios,Gym,30.71,4.7,120,Kuala Lumpur,Kuala Lumpur,3.06772893,101.6918474
+c6d2836e9ef1b4d1a936bea2b5816e70,OHM Fitness Centre,Gyms & Studios,Gym,37.71,4.2,150,Melaka,Batu Berendam,2.23983774,102.25645
+72b2bf3d6ea068f97a8a42092a182717,OXYGYM FITNESS,Gyms & Studios,Gym,34.29,5.0,120,Selangor,Petaling Jaya,3.15520141,101.5909546
+1e9f57d313fd372cb3bb2633c9f8f1a7,Summer Sport Centre,Recreation Centers,Sports complex,27.57,4.2,150,Negeri Sembilan,Seremban,2.69959251,101.9191036
+4bd0ac9827dd8d7d43a1fd753840ce08,Dr.stretch 1 Utama,Gyms & Studios,Gym,40.0,5.0,210,Selangor,Petaling Jaya,3.14791633,101.6133749
+baf2157b652766eff162fa79ab924434,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,67.86,4.4,30,Kelantan,Tanah Merah,5.83100745,102.1491617
+c867445542e0b295b2f0569532b759a9,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,53.71,4.0,25,Perak,Teluk Intan,4.0297952,101.0144196
+d1af1743a2dbae2f1f2491ef2269fbec,REP by REP GYM & FITNESS CENTRE,Gyms & Studios,Gym,51.57,4.7,120,Kedah,Sungai Petani,5.66345551,100.5444095
+23b81243c2cd2afcc9e413c91dbaa979,STUMPS! Indoor Cricket Centre,Recreation Centers,Sports complex,50.14,4.9,120,Selangor,Petaling Jaya,3.11396017,101.6356562
+d8aa3d9623ce12d63ce9a1b3d8cd177d,My Gym Exercise Centre,Gyms & Studios,Gym,53.57,4.3,90,Johor,Batu Pahat,1.84278766,102.9501482
+eb0d604188943082fa705fb1587cf9f2,De'Fish Fishing Park,Fishing & Hunting,Fishing pond,41.43,4.9,240,Kelantan,Kota Bharu,6.03397022,102.2101519
+6d32b1da712f3543f0eb6380fe5cd780,Golf & Country Club Kuala Kubu Bharu,Golf & Driving Ranges,Golf course,70.0,3.9,240,Selangor,Kuala Kubu Bharu,3.57214584,101.6473927
+20302ecbbbd0872f92dcb78b5811136f,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,60.71,4.7,30,Pulau Pinang,Simpang Ampat,5.2698344,100.4744405
+2ab8c0095cf364b4625559297ea5ce6d,Kolam Pancing Udang Galah Anuar Dowak (Joint Management),Fishing & Hunting,Prawn fishing,51.14,5.0,240,Perak,Teluk Intan,4.00568027,101.2082468
+3912e07d137c3760e00cc73d50cf1a50,UiTM Shah Alam Sports Complex,Recreation Centers,Sports complex,40.57,4.3,120,Selangor,Shah Alam,3.06725024,101.4946774
+8fc52cfe02f15270c12670fd4f64646c,Satellite Sports PJ,Recreation Centers,Sports complex,33.57,4.2,150,Selangor,Petaling Jaya,3.08825641,101.6309043
+63826203985c8d69f26d5d1d86c0eccd,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,65.14,4.1,60,Selangor,Shah Alam,3.08806669,101.5433276
+5b0113c7dee9c6aca9cf899be901e687,Karambunai Fishing Jetty,Fishing & Hunting,Hunting and fishing store,31.43,3.8,240,Sabah,Kota Kinabalu,6.09807465,116.1366079
+3058f035d5576193794530716c75a3a0,Elevate Sports Performance,Recreation Centers,Sports complex,43.14,5.0,240,Selangor,Petaling Jaya,3.0891718,101.6207293
+390a5ee98b45ca0b22789e2eb653b848,Brother One Gym & Fitness Sentul,Gyms & Studios,Gym,33.86,5.0,240,Kuala Lumpur,Kuala Lumpur,3.18146248,101.6951464
+027a8d05be092591f5e1841a14fff517,Berapit Sport Centre,Other Outdoor & Lawn Sports,Badminton court,60.86,4.3,150,Pulau Pinang,Bukit Mertajam,5.37532814,100.4668649
+75224a041edba98a96fc3b866b65129a,Anytime Fitness Tropika Bukit Jalil - 24 Hour Gym,Gyms & Studios,Fitness center,35.86,4.1,120,Kuala Lumpur,Wilayah Persekutuan,3.05288739,101.6758185
+7c7c3603695d04017c50ae797001fe8e,7 Stone Badminton Court,Recreation Centers,Sports complex,52.0,4.4,180,Sarawak,Kuching,1.46790792,110.3222646
+bf273f61f9ff37cfc7241de1b57f46a2,Liv Studio - Yoga & Pilates,Gyms & Studios,Pilates studio,38.71,4.8,120,Selangor,Petaling Jaya,3.13743744,101.6186633
+bd2fd3bb5801f9642d41f0cf1c274cba,Batuu Climbing,Gyms & Studios,Rock climbing gym,58.0,4.7,210,Selangor,Petaling Jaya,3.1304802,101.6243608
+326ea076b8687b38c968f2bb079ac08b,Anne Nikko Fitness Gym,Gyms & Studios,Gym,60.86,4.9,60,Selangor,Shah Alam,3.1389825,101.5235518
+2b3ddb89296e1560949945dfdae1adb4,KFitness Gym - #1 Biggest Gym in PJ,Gyms & Studios,Gym,57.43,4.9,150,Selangor,Petaling Jaya,3.09518143,101.6290206
+7e8274e280f1b090b0f8e49e61a9c736,KlimbZone,Gyms & Studios,Rock climbing gym,48.86,4.9,210,Sarawak,Kuching,1.49359267,110.3473367
+a695779fa2a9c0c02f6bbc9ac94ae399,TT Sports Centre @ PJ,Recreation Centers,Sports complex,29.43,4.6,150,Selangor,Petaling Jaya,3.08536926,101.624036
+78158e079c515e0092cbbac65f7d9b04,Kolam mancing air masin telok belanga,Fishing & Hunting,Fishing pond,44.57,3.7,240,Melaka,Kuala Sungai Baru,2.34992354,102.0416387
+1f6938a7002d286fa56c6a35fbb4da3d,YOLO Fitness,Gyms & Studios,Indoor cycling,48.14,4.7,150,Sabah,Kota Kinabalu,5.92951731,116.0830138
+5e070acc609d04c89977feb3669b19de,Kolam Sri Tanjung,Fishing & Hunting,Fishing pond,25.71,4.4,240,Selangor,Port Klang,3.00277421,101.3743374
+f38fb5fae6a97ace846d91a107fa4016,Younique Sports Sungai Besi,Team Sports & Fields,Badminton complex,34.71,3.6,150,Kuala Lumpur,Kuala Lumpur,3.11167352,101.7047965
+3ebdccc771b690a32432081886490df1,Union Strength Hartamas,Gyms & Studios,Gym,41.57,4.9,120,Kuala Lumpur,Kuala Lumpur,3.16398389,101.6548893
+957b2899e6c54a583ede36de91b05e10,Believe Fitness You City 3,Gyms & Studios,Gym,38.14,4.7,120,Selangor,Cheras,3.07277697,101.7609623
+48f8a08794f32d4a166b0af5221af7f5,Al Ryan Sauna Bangi,Saunas & Spas,Sauna,38.71,5.0,120,Selangor,Bangi,2.96219568,101.7512336
+7c50bcaeaf75165ea7b41b34e14dde7a,Kolam Pancing Damai Semenyih,Fishing & Hunting,Fishing pond,49.29,5.0,240,Selangor,Semenyih,2.97810117,101.8587413
+79cff5559cf61401e12f910092a7cee4,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,48.43,3.8,30,Selangor,Petaling Jaya,3.16420664,101.5710968
+6849edc0efc53c074c7349ecd22acbe8,"W Traditional Thai Therapeutic Wellness - Heritage Row, KL / 吉隆坡老街",Saunas & Spas,Spa,47.57,4.8,210,Kuala Lumpur,Kuala Lumpur,3.15788929,101.6976222
+dbb303a24abe7a748f0cd71fe6b9c61a,"Endfield Football Field, The Club",Team Sports & Fields,Soccer field,29.43,4.4,120,Selangor,Petaling Jaya,3.1502305,101.6006572
+df392197de9653e6a93b54d3cb817ef3,Megah Rise Badminton Courts,Other Outdoor & Lawn Sports,Badminton court,39.71,2.6,120,Selangor,Petaling Jaya,3.11430849,101.6090254
+e97aeaecc73c3014fd117fcd3e36ba9d,BBC Best Bola Challenger Futsal Center_Setapak,Ball Sports,Futsal court,30.43,4.3,150,Kuala Lumpur,Kuala Lumpur,3.19484476,101.7142167
+be31bc75b946488b85459036c630360a,The Palms Batu Pahat,Other Outdoor & Lawn Sports,Outdoor activity organiser,30.57,4.2,150,Johor,Batu Pahat,1.87059773,102.9533607
+1d57c8b4200e1c2004fdb74700089c6d,Sunday Pilates,Gyms & Studios,Pilates studio,44.86,4.6,150,Selangor,Petaling Jaya,3.13601086,101.5925106
+29ff08f70e0694ce8a68904543248142,SnowLim Wonderland,Snow & Winter Sports,Indoor snowcenter,61.86,4.6,210,Negeri Sembilan,Seremban,2.70843421,101.9178806
+a8e99a31e4667735f84bab1f23149b2f,San Onsen KSL,Saunas & Spas,Spa,63.43,4.9,60,Selangor,Klang,2.95756025,101.4644673
+d1605e8d35e90ae5a5d90863fbdfbf06,Bora Bora Headspa,Saunas & Spas,Spa,51.17,4.9,90,Selangor,Ampang Jaya,3.14765252,101.7530948
+35496bddfe56765caf46c8dc9e811e2d,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,47.86,4.1,30,Pulau Pinang,Butterworth,5.43615851,100.3950944
+1b9e62c997f5405cc486cf0034b79e35,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,69.71,3.8,30,Kuala Lumpur,Kuala Lumpur,3.19126824,101.7056008
+7b10b7b7fcc07dc61386439d37a1ffb3,Fa's Fishing Pond (Kolam Pancing Udang Galah),Fishing & Hunting,Fishing pond,38.33,4.8,150,Perak,Seri Manjung,4.21673691,100.6647804
+44712846a4deb3ea6f8a3f26e57f84d4,Euphoria,Gyms & Studios,Gym,33.0,4.5,150,Kuala Lumpur,Kuala Lumpur,3.14988084,101.6497019
+a060fe2729449da693659481ce042c4e,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,57.0,4.3,45,Melaka,Bemban,2.27660844,102.3896414
+4356cb594aa9c81b130f02a313834e7c,NZX Sports Arena,Team Sports & Fields,Badminton complex,55.57,3.6,150,Selangor,Petaling Jaya,3.11501893,101.5876034
+96539a1c5b46607fa7ec26687c5eeed4,P&L Kolam Pancing,Fishing & Hunting,Fishing pond,41.29,3.6,240,Johor,Masai,1.46922594,103.8653623
+9dc79152b3f00016f6f08dd78b4b0d8b,U Fitness Gym Permas,Gyms & Studios,Gym,46.86,4.9,120,Johor,Masai,1.49551034,103.8128867
+8a3a94f54875abc87a8d6eb60b3f259f,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,68.43,3.9,45,Negeri Sembilan,Seremban,2.7035721,101.9157505
+823ac6620b84558de2bfd982aaa6502a,Bangsawan Fitness,Gyms & Studios,Fitness center,35.43,4.8,90,Selangor,Puncak Alam,3.23973855,101.4317853
+4c7928fc31ae7a4aa5bf20df1c3833df,KOLAM PANCING 3 ABDUL (UDANG GALAH),Fishing & Hunting,Fishing pond,49.29,3.4,240,Kuala Lumpur,Kuala Lumpur,3.18719881,101.7160763
+70a0afcddb807baad354c0e22db7470a,Pekan Nanas Sports Centre,Recreation Centers,Sports complex,61.71,4.1,120,Johor,Pekan Nanas,1.50448329,103.5153176
+0627cf8ecf9d6bc86ca805576c0f1466,White Fairy Futsal & Badminton Court,Recreation Centers,Sports complex,50.43,4.0,150,Selangor,Puchong,3.05970352,101.6343339
+881c7e980d153f2b19ee5120b35bf21f,The Parenthood @ Melawati Mall,Recreation Centers,Indoor playground,47.43,4.0,60,Kuala Lumpur,Kuala Lumpur,3.21032881,101.7460373
+5d46bfd08de891f6f6026e47d029f0d2,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,60.57,4.6,90,Sabah,Lahad Datu,5.02800675,118.2897773
+10cdbc8d3ba3c21b658b423454bd9bd3,Rancak Fishing Resort,Fishing & Hunting,Fishing pond,35.71,5.0,240,Perak,Kamunting,4.91619927,100.712388
+c2e72c62a06c954318ae25904f5e63bd,Permas City Walks,Other Outdoor & Lawn Sports,Outdoor activity organiser,31.0,4.3,240,Johor,Masai,1.51168518,103.8153165
+6bddf1e75aad72c5d9633dfbb1b55c9a,Footballhub & Picklehub @ SkyArena,Team Sports & Fields,Soccer field,24.57,4.0,240,Pahang,Genting Highlands,3.39023137,101.7755676
+bb43a3efbe67238f90e830b70c3583d8,"Lean Muscle Gym (Fitness, Protein, Supplements & Personal Trainer)",Gyms & Studios,Gym,54.33,4.9,90,Negeri Sembilan,Nilai,2.8210062,101.8155594
+7f8e9e1ab42296a1f4e1e8872ed92bf5,Kolam Pancing Top One,Fishing & Hunting,Fishing pond,27.14,4.1,240,Johor,Pontian District,1.41288431,103.4126685
+0fccd4ca9856f5f86411bce760aa83d4,Forum Pudu,Recreation Centers,Sports complex,23.43,4.2,60,Kuala Lumpur,Kuala Lumpur,3.13482769,101.7137974
+06dff65f5df4459cbf10f2e612918382,ALIMAMA ONLINE STORE,Fishing & Hunting,Fishing store,57.0,4.9,30,Selangor,Telok Panglima Garang,2.90711397,101.4595601
+088fa8c5d2e60fdce090f8ded6e45358,Lucky Recreational Center,Fishing & Hunting,Prawn fishing,42.14,4.9,150,Perak,Ipoh,4.57686084,101.0788068
+c63d4e95af67dc860ca55f3d7f9c6792,Ah huat fishing cafe,Fishing & Hunting,Fishing pond,60.71,4.7,240,Johor,Johor Bahru,1.57780347,103.7233524
+c462332a81aaa965d8175ecb22c784bc,"24-Hour Gym: Anytime Fitness Bandar Kinrara, Puchong",Gyms & Studios,Gym,31.29,4.7,90,Selangor,Puchong,3.05035934,101.6429795
+2352be60668d6d00e9ac1927d131f025,Anytime Fitness Bukit Jelutong,Gyms & Studios,Gym,37.57,4.5,120,Selangor,Shah Alam,3.10174124,101.5331503
+c3f483bd62a28bef65ae8522979905e6,"24-Hour Gym: Anytime Fitness Taman Desa, Faber Towers",Gyms & Studios,Gym,37.71,4.5,120,Kuala Lumpur,Kuala Lumpur,3.10259223,101.6822269
+d64420fbbbd761de2330d6dad3127611,"Air Terjun Ulu Licin, ( Beruas, Perak )",Recreation Centers,Recreation center,28.14,4.4,180,Perak,Beruas,4.53664287,100.7751005
+11b9bb20ac967964c62280f3f5b5da50,Putrajaya Challenge Park - Skatepark,Skating & Rinks,Skateboard park,62.71,4.6,150,Putrajaya,Putrajaya,2.88919158,101.6628865
+25e5fe5546bd4a7762dc2c7ae59adae5,Bukit Unggul Country Club,Golf & Driving Ranges,Golf course,59.86,4.0,240,Selangor,Sepang,2.88635132,101.7468048
+5a9b25455255ad75bf6b85ddfbaaac77,CT Advance Sports (Max Court),Other Outdoor & Lawn Sports,Badminton court,49.0,4.3,150,Kedah,Sungai Petani,5.63895732,100.5020509
+df2b1b2b38883d6190c782e693aee9cd,Futsal n Badminton Court Bandar Country Homes,Recreation Centers,Sports complex,51.43,3.9,60,Selangor,Rawang,3.3365194,101.5200449
+1c770bc3c810ed49e29d0382bdc23f80,SnoWalk by i-City,Snow & Winter Sports,Indoor snowcenter,42.29,4.1,180,Selangor,Shah Alam,3.0651686,101.4822316
+490eac9dd3c41a52ffe5369e446fb7f8,V Functional Fitness,Gyms & Studios,Gym,44.0,4.9,90,Johor,Kluang,2.02012061,103.3072914
+87e597069f443497e26830ea3ef81477,Ombak Damai,Recreation Centers,Recreation center,44.33,4.1,90,Pulau Pinang,Teluk Kumbar,5.2826443,100.2140795
+b2df683e4289bfab860c6394cea84caa,Too Bee Sport Centre,Team Sports & Fields,Badminton complex,41.43,4.1,150,Johor,Masai,1.49929985,103.8595035
+c5228c37ebbbc69a5929482345fe404b,Fitness First Gym - Paradigm Mall,Gyms & Studios,Gym,43.43,4.1,150,Selangor,Petaling Jaya,3.10449721,101.592989
+9bf1b863c78243461c8758d9e55e8315,Danau Golf UKM (DGUKM),Golf & Driving Ranges,Golf course,57.0,4.0,120,Selangor,Bandar Baru Bangi,2.93539582,101.7848322
+dbdfac9972f8f039bc8290f0b1e261c8,Camp5 Climbing Gym,Gyms & Studios,Rock climbing gym,52.14,4.6,120,Selangor,Petaling Jaya,3.14984466,101.6136756
+03e11a7c8aecb0b4a556911b9488b33d,Fury Fitness,Gyms & Studios,Gym,44.0,4.5,120,Kedah,Lunas,5.40647068,100.5463998
+1ea42db3b62b6d1dc5f2a1d58bf6ee92,Perniagaan Ewatt,Fishing & Hunting,Fishing store,56.0,4.3,25,Kelantan,Kota Bharu,6.14116919,102.2336502
+573e9497dc6fa543c33d2f20afc70011,Pulau Chekas Riverpools,Recreation Centers,Recreation center,41.29,4.5,180,Pahang,Dong,3.94262298,102.0192869
+1a906e3c993f7b1388fa7ee57a7a948d,Muscle House Fitness Center - Muar,Gyms & Studios,Gym,24.57,4.9,90,Johor,Muar,2.04958165,102.5688993
+8153958a2d88c78a35d6733bcf1f8fdf,force fitness kajang,Gyms & Studios,Gym,25.43,4.3,120,Selangor,Kajang,2.96751584,101.7871547
+d77756adfbcdc8d43832aae93029918f,Cobra Gym Express Taman Sentosa 24 Hour Fitness,Gyms & Studios,Fitness center,40.57,4.5,90,Selangor,Klang,3.00865574,101.4695971
+43ec029266dd1bbb469c0678ff4df5bd,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,45.43,4.4,45,Sabah,Kota Kinabalu,5.96855345,116.0691437
+a20cfc0a9e801c3904991ce2d7c8e042,Kiulu White Water Rafting Centre,Water & Aquatic Sports,Rafting,49.86,4.5,90,Sabah,Tamparuli,6.06500118,116.2772927
+92cbd760a08efccf81be07913291f60d,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,62.71,4.1,25,Perak,Seri Manjung,4.19737981,100.6674127
+e6bc92ec6437227ca21f12276848fb23,Transform Fitness Centre,Gyms & Studios,Gym,41.71,4.6,150,Johor,Ulu Tiram,1.56287144,103.7977432
+068a6aa19edc80729f512d332499cf7a,Avenger Sports Arena,Recreation Centers,Sports complex,46.71,3.9,150,Kuala Lumpur,Kuala Lumpur,3.12490644,101.7422278
+bfc1d3747ef32e39146a3585884ebc04,Dory Swim (Cheras Branch),Water & Aquatic Sports,Swimming instructor,55.86,4.7,90,Kuala Lumpur,Cheras,3.08876854,101.7243997
+c6025561abb9938632bbcde59e451b0e,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,54.86,4.1,30,Terengganu,Jerteh,5.74141259,102.4726301
+30aa684d30b3e018a159900877aea50a,Bukit Jalil Golf Club Driving Range,Golf & Driving Ranges,Golf driving range,53.57,4.0,120,Kuala Lumpur,Kuala Lumpur,3.05195772,101.6782582
+b866c3efa4f5595061471fbf647810b4,Maran Hill Golf and Resort,Golf & Driving Ranges,Golf course,19.43,3.9,120,Pahang,Maran,3.57797862,102.7809313
+591f7eca695e1e889a071a260939271f,Golfzon Johor,Golf & Driving Ranges,Indoor golf course,38.29,4.9,180,Johor,Iskandar Puteri,1.39371865,103.6325358
+2cad823985c5eea8b159369fc62f3062,Taman Cabaran (Wall Climbing) Challenger Park Rock Climbing Gym,Recreation Centers,Sports complex,43.67,4.4,150,Putrajaya,Putrajaya,2.88862156,101.6657007
+215ea13c025ddddf7552e98ac22d6da6,Celebrity Fitness Gym - Wangsa Walk,Gyms & Studios,Gym,46.29,3.6,120,Kuala Lumpur,Kuala Lumpur,3.19931796,101.7400197
+7449ac25f1425ef2c7043b6b6f257d25,Xiang Recreation 湘休闲中心,Recreation Centers,Leisure centre,44.17,4.1,120,Johor,Muar,1.99850553,102.5881997
+d8d167661a6e7e530722e98d19de11d4,Anytime Fitness Sentul Point,Gyms & Studios,Fitness center,39.71,4.4,120,Kuala Lumpur,Kuala Lumpur,3.20193345,101.6867791
+413aec34d334610b51fa87270e3d0e41,LifenFitness EkoCheras,Gyms & Studios,Gym,30.29,4.6,90,Kuala Lumpur,Kuala Lumpur,3.09517854,101.7359527
+f1b0f7dd76584436a11c1530251d5bd4,Anytime Fitness @Menara UOA Bangsar,Gyms & Studios,Gym,34.86,4.2,90,Kuala Lumpur,Kuala Lumpur,3.12810473,101.6760986
+64ceab3dc10ad9f5c8eec911167a97f5,Permaipura Golf & Country Club,Golf & Driving Ranges,Golf course,61.14,4.4,240,Kedah,Bedong,5.73018233,100.5256425
+fd1ff9587eb056520df30fb29f390a79,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,72.29,4.4,45,Selangor,Rawang,3.31783096,101.5754496
+3c1756c12344de1047720ac9a8740e53,MUAY THAI BULOH GADING,Gyms & Studios,Gym,55.29,4.6,30,Selangor,Sungai Buloh,3.22495795,101.5707539
+f59c64e8206d21b4af8353b0e3b3ccbb,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,60.0,4.0,45,Selangor,Sungai Besar,3.67409854,100.9800412
+9ae3efa3f53a97d582f4a33c0541cb6e,Workout Holic Gym,Gyms & Studios,Gym,52.43,4.3,120,Selangor,Shah Alam,3.09724655,101.5532199
+d1cec9e0fb91739446c9de57b4eca839,Penang Golf Resort,Golf & Driving Ranges,Golf course,41.29,3.9,180,Pulau Pinang,Kepala Batas,5.52380812,100.4434822
+0f47662e57270fda9331078793de865d,Winner Court,Recreation Centers,Sports complex,47.14,3.9,150,Sarawak,Kuching,1.51188845,110.3286007
+1da66af6166fca64b3fc02eee4fdae44,GT Sports & Recreation Club,Recreation Centers,Sports complex,39.43,4.6,120,Perak,Ipoh,4.62362252,101.1254976
+0951becdc475d20ac59f4319ad3d70d3,Aspire @ Access World,Gyms & Studios,Fitness center,49.43,5.0,90,Selangor,Petaling Jaya,3.11719993,101.6261222
+2ef2655a1c27afcea9abb05c811d4d7e,Savage Gears PuchongGym&Studio,Gyms & Studios,Gym,35.29,4.4,180,Selangor,Puchong,3.02248121,101.6136005
+261866b1fdbebaae145a49268ee77437,Sport Line Tackle Shop Section 15 Shah Alam,Fishing & Hunting,Fishing store,49.29,4.8,90,Selangor,Shah Alam,3.06403258,101.5355193
+a2145788f959c930bf309713d8540a1a,U Five Sports center,Recreation Centers,Sports complex,44.29,4.0,150,Johor,Masai,1.47865854,103.8754876
+f0582ea3b0d72633a17b9f906ddee48e,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,71.71,4.1,45,Sarawak,Sibu,2.32235441,111.8360551
+0cbe20bf7b1976ad54b3d167ff3d3ff9,Silver State Table Tennis Centre,Gyms & Studios,Gym,66.29,4.4,210,Perak,Ipoh,4.63833082,101.0884033
+89b8a95caea76418aa8a3e835f0ffc8e,Dewan Serbaguna Taman Setiawangsa,Recreation Centers,Sports complex,49.86,4.3,120,Kuala Lumpur,Kuala Lumpur,3.18167783,101.7422657
+54484da7a3cf501861e0859c3d61686a,Curves Wangsa Maju,Gyms & Studios,Gym,57.0,4.9,90,Kuala Lumpur,Kuala Lumpur,3.19801476,101.7429894
+1fdf41a6cf99e8947ea21974506857b4,Kelantan Golf Club,Golf & Driving Ranges,Golf course,73.57,4.1,210,Kelantan,Pengkalan Chepa,6.15408752,102.3073847
+3483b8e2a9b887fbc2a6df58fbb1fe63,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,63.86,4.3,45,Selangor,Sungai Buloh,3.20320496,101.4832213
+0f22dd1770b4b9d57ff49d0b568a10fc,WELLFITNESS & GYMNASIUM PORT DICKSON,Gyms & Studios,Gym,44.57,4.1,120,Negeri Sembilan,Port Dickson,2.54755269,101.8001306
+3b47a5f8fa4b11d4d2a399672a364b7c,Younique Sports Semenyih,Recreation Centers,Sports complex,33.86,4.1,150,Selangor,Semenyih,2.93430219,101.8300415
+3ec0c5f4435c3a71f000f51b6cd3cf68,Gua Damai Extreme Park,Gyms & Studios,Rock climbing,32.71,4.5,240,Selangor,Batu Caves,3.24784156,101.6853776
+bc725684318624e9cf9918f5ee8513f6,Northern Iron Gym & Fitness,Gyms & Studios,Gym,47.33,4.4,120,Pulau Pinang,Nibong Tebal,5.17515161,100.4740822
+76ac9123ace9199712c9093f4cda66c6,Stadium Futsal POLO,Ball Sports,Futsal court,26.57,4.3,120,Pahang,Kuantan,3.83144616,103.3035914
+4fdf6f519299362d6d2dc1f582fcca94,Amazonian Fitness,Gyms & Studios,Gym,36.14,4.9,120,Pulau Pinang,Bayan Lepas,5.33310037,100.2914879
+0232e916ab8833a9c5c0c4d94097e237,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,61.71,3.8,25,Perak,Taiping,4.82598887,100.7183149
+fcb50f6e3b472811d993ea4015d81334,Hwa Tat Tackle Sdn. Bhd.,Fishing & Hunting,Fishing store,62.67,4.4,60,Pulau Pinang,Bukit Mertajam,5.33044527,100.4760785
+cd1d701f1245d8be66be53577ee2e9d1,Celebrity Fitness Gym - Mid Valley,Gyms & Studios,Gym,41.29,3.9,150,Kuala Lumpur,Kuala Lumpur,3.11869252,101.6754516
+acb78acdc3a50584a4ac805c83d4c3a8,Impian Sports,Recreation Centers,Sports complex,44.43,4.2,150,Johor,Skudai,1.54677193,103.6896534
+0654a74d41d9765cbc848c21d399f2f9,Uptown Sports,Recreation Centers,Sports complex,31.0,4.3,180,Selangor,Bandar Baru Bangi,2.97463776,101.7487349
+6e6a46d1ad333b8381bf9e8149dcc517,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,69.0,4.4,45,Sabah,Sandakan,5.85625032,118.071793
+064dfbc607ed7d60c26acff7bf9ea830,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,61.86,4.4,30,Sarawak,Kota Samarahan,1.4561844,110.4466565
+7055300f4c4171e03bf49f48f3e54421,Kelab Golf Perkhidmatan Awam,Golf & Driving Ranges,Golf course,66.71,4.1,120,Kuala Lumpur,Kuala Lumpur,3.13117971,101.6413503
+7af2db740dbebd19b2f4e18774419062,Fun X World,Recreation Centers,Indoor playground,54.43,4.7,45,Selangor,Subang Jaya,3.05995413,101.5909792
+72d4989843c96f71ba1c4500eed1522c,Cobra Gym Express Seremban 2 24 Hour Fitness,Gyms & Studios,Gym,23.0,4.0,90,Negeri Sembilan,Seremban,2.69433451,101.9004048
+6f44af74d9c6767b72836e28a2f76958,PJS Sports Centre (by xivo.sports),Recreation Centers,Sports complex,47.14,4.1,150,Selangor,Petaling Jaya,3.07314773,101.6166876
+7b2d13c48120bde6c1754cea11068132,RKS SPORTS CENTRE,Recreation Centers,Sports complex,62.14,4.0,210,Selangor,Petaling Jaya,3.10992537,101.5839611
+427e78cd59cf838edce5a644df61ef2c,(KPLJ) Lancong Jaya Fishing Pond,Fishing & Hunting,Fishing area,31.0,4.7,240,Selangor,Shah Alam,3.00438884,101.5496228
+7eb37ee02ea262ca3c0800f34fbaff57,Project Rock Climbing Gym,Gyms & Studios,Rock climbing gym,35.29,4.7,180,Pulau Pinang,Simpang Ampat,5.23294575,100.4373216
+203e347252ac1b05b0c5df3d100b2d2c,SPA Manja,Saunas & Spas,Spa,47.43,4.1,180,Johor,Johor Bahru,1.48769488,103.7553037
+98e9a5b98369edf5b6cd2a5160750cde,Celebrity Fitness Gym - Palm Mall,Gyms & Studios,Gym,40.57,3.8,120,Negeri Sembilan,Seremban,2.72013071,101.9207637
+78d4c86d56d048e20a60fff1afe78509,7 Fitness Sports Centre,Gyms & Studios,Gym,60.43,4.0,120,Negeri Sembilan,Seremban,2.70626154,101.9242348
+46782e3d7094768e9de8bff50db0deb7,Badminton Hall Sri Amar (Sri Amar JL Sports Centre),Other Outdoor & Lawn Sports,Badminton court,42.43,4.3,150,Johor,Johor Bahru,1.51730825,103.7598434
+635339c37162fa99bc3d1a5b9d98866e,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,67.0,4.0,30,Johor,Tangkak,2.05741363,102.5578654
+8717db82c7b6a2250f868b494872432c,SKT Golf Studio,Golf & Driving Ranges,Golf shop,26.17,4.3,210,Selangor,Petaling Jaya,3.09302628,101.5999984
+5b6c8b2a2b61da399743035d42ee1aa4,Everyday Sports,Ball Sports,Futsal court,35.71,4.3,150,Johor,Johor Bahru,1.53409579,103.6873978
+d91ef3324fb11da859c951afd29e0567,W Traditional Thai Therapeutic Wellness - Mont Kiara / 滿家樂,Saunas & Spas,Spa,68.43,4.8,150,Kuala Lumpur,Kuala Lumpur,3.17233363,101.6521955
+b1fca1e2325153d5f27158ee12bf2cbc,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,63.29,4.2,90,Perak,Teluk Intan,4.02413484,101.0160751
+588dcbfd97785b16a5bb1c97e10dddd1,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,57.43,4.0,30,Selangor,Petaling Jaya,3.07451235,101.6469208
+c536b3c907e70be293b2a3f42a6b50c4,Dewan Badminton MMA,Other Outdoor & Lawn Sports,Badminton court,36.17,4.3,180,Selangor,Banting,2.80048077,101.4826426
+266a3e52c54f9a945e36dffbfc373a01,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,56.71,3.7,45,Johor,Kulai,1.66861313,103.5852588
+3399f9ddcd77d5f94362e1c4171577ff,RedLine Gym Johor Bahru,Gyms & Studios,Gym,39.14,4.7,120,Johor,Johor Bahru,1.53211548,103.7317766
+2571c2e61913ac31bc58344a0b08e72b,Sport Planet Futsal Cheng,Recreation Centers,Sports complex,35.86,4.1,150,Melaka,Cheng,2.26940991,102.2260488
+b8bf00eedf8f120c2346fa69eee9feac,Selangor Shooting Association,Shooting & Gun Ranges,Shooting range,60.67,4.6,150,Selangor,Subang,3.13299019,101.5644137
+675ecf206e805ca6057cf2fd84715d2c,Third Space Pilates - Mont Kiara,Gyms & Studios,Pilates studio,34.71,4.9,180,Kuala Lumpur,Kuala Lumpur,3.16736547,101.6442048
+1a6789ebd3f2bbf7a111c8c05d3b279d,1 One Fitness Setia Alam,Gyms & Studios,Gym,35.29,4.9,150,Selangor,Shah Alam,3.08745388,101.4747986
+a4c0cde7ed95b628af5aa090e410cb57,Royal Seri Menanti Golf & Country Club,Golf & Driving Ranges,Golf course,50.71,4.0,240,Negeri Sembilan,Seri Menanti,2.70844439,102.1546556
+3c4806ef95f02b44c35e2af331a11ed0,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,58.29,4.0,25,Perak,Parit Buntar,5.12144566,100.4839126
+ec7182215410c6ad4330bf44f5cde1ae,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,69.29,4.4,30,Sabah,Kota Kinabalu,5.9942871,116.1324089
+0ad3f89fb0dc75111732f11b8b69ac00,TOP GYM FITNESS (TMN DESA CEMERLANG) 小巨人健身室,Gyms & Studios,Gym,63.14,4.6,120,Johor,Ulu Tiram,1.55411071,103.8137841
+0a38bb7fe85e7c9a09cb747b4a44ed8e,Seven Star Gym Pulau Tikus,Gyms & Studios,Gym,42.14,4.9,150,Pulau Pinang,George Town,5.42763456,100.3127717
+f8f1e9d2f1e9a3bab65026e23a680beb,24-Hour Gym: Anytime Fitness Tanjung Tokong George Town Penang,Gyms & Studios,Gym,38.86,4.8,180,Pulau Pinang,George Town,5.44978083,100.3023967
+a1ed71c4645088fd5b9e0af24a5c2bb0,Jabfit & TCM Rehab,Gyms & Studios,Gym,34.86,5.0,210,Pulau Pinang,George Town,5.43079815,100.3086138
+277e27893e1ba2bcdf5cd4cb426a155e,EAST SOUND Fitness Center Club,Gyms & Studios,Gym,52.14,4.8,150,Pulau Pinang,George Town,5.39031963,100.2809277
+e6470eeba28abe8fb2ee3dc932cf30e7,Anytime Fitness Platinum Arena,Gyms & Studios,Gym,38.14,4.4,150,Kuala Lumpur,Petaling Jaya,3.08209245,101.6606095
+b5d5429970926b22db59f6cdba9fd717,Train by Blackbox,Gyms & Studios,Gym,31.17,5.0,150,Selangor,Subang Jaya,3.06924631,101.5928067
+b2acbd99b93e6b47b13364770c368f09,Kayxi Beauty Spa and Makeup,Saunas & Spas,Spa,54.14,5.0,210,Kelantan,Wakaf Bharu,6.10378413,102.2085194
+6ebe82a35c43ea98e789536b7a7f09a7,Celebrity Fitness Gym - Queensbay Mall,Gyms & Studios,Gym,43.86,3.9,90,Pulau Pinang,Bayan Lepas,5.33271881,100.3041164
+1426862c08739c5510bef3c42550562b,Hikari Martial Arts Gym | Ampang Branch,Martial Arts & Dojos,Martial arts school,32.57,4.9,180,Kuala Lumpur,Ampang,3.16124362,101.7257051
+627a10c4703241d3a87e964541b2fcf1,FEBA Fight Club,Martial Arts & Dojos,Muay Thai boxing gym,46.14,5.0,150,Selangor,Petaling Jaya,3.16411951,101.5712155
+4afde731da12437a15d1b3bce782124a,Merican Muay Thai Gym - Damansara Jaya,Martial Arts & Dojos,Muay Thai boxing gym,47.0,4.4,240,Selangor,Petaling Jaya,3.12542678,101.6097312
+ba3f8b418d3adbbc1df8ee15d6367394,MMA Sports Hub,Martial Arts & Dojos,Martial arts school,35.14,5.0,150,Sarawak,Kuching,1.50969663,110.3334217
+1676b9d8aed6a184ec16a613ea2b7191,Novothai Spa,Saunas & Spas,Spa,56.43,4.7,120,Perak,Ipoh,4.57764594,101.0801454
+f8b14e39a021c41a905c7848ce1a3106,Toy World Amusement Baby Shark Adventure Ville,Recreation Centers,Indoor playground,37.29,3.7,90,Johor,Johor Bahru,1.51633113,103.6822486
+3aab26c3869232bc3e1ae07d3dc20dbb,Kolam Pancing Santai Sg. Tekali (Rohu & Patin),Fishing & Hunting,Fishing pond,43.43,4.9,240,Selangor,Hulu Langat,3.11396752,101.8501179
+5d6312b7a3b96f31060090ce6a0ce577,Kolam Pancing NAZ Fishing Valley,Fishing & Hunting,Fishing pond,34.67,3.6,240,Selangor,KUALA SELANGOR,3.18323579,101.3068009
+9795ad153d4539db6139525bc94abf8a,Melwood Arena Sungai Buloh,Team Sports & Fields,Soccer field,29.71,4.5,210,Selangor,Selangor,3.21909467,101.5997256
+abd30a866cab03aae212d4e373e9a375,Power Gym Kuching City Mall,Gyms & Studios,Gym,51.57,4.5,90,Sarawak,Kuching,1.49523329,110.3008512
+67d49a3af4983192851c8be940804dd3,V Spa Bintulu,Saunas & Spas,Spa,63.14,4.9,120,Sarawak,Bintulu,3.18307631,113.0391327
+5ceb278aec863dfdee5149e51fc96e4b,Sergio Aguero Arena,Ball Sports,Futsal court,28.14,4.9,150,Pahang,Kuantan,3.85885096,103.3238506
+40bdac38a8d1b44c06407b98980849bc,EV Arena Elmina,Team Sports & Fields,Soccer field,17.43,4.4,150,Selangor,Shah Alam,3.1811333,101.5084909
+ba1105b87f90ae63025afe062d0e2334,Tunas Badminton Sports Centre,Team Sports & Fields,Badminton complex,20.0,4.9,150,Negeri Sembilan,Seremban,2.70777619,101.9175103
+713e5483970c7d7d3b4f09e25a4bd07e,Pronet Sport Centre,Recreation Centers,Sports complex,27.57,4.6,150,Negeri Sembilan,Seremban,2.69944242,101.918738
+e52eee90c871d4e2169b2bd26eec33a9,Yosin Badminton Court 2 (Previously known as Elite Sports),Other Outdoor & Lawn Sports,Badminton court,24.86,3.5,150,Selangor,Shah Alam,3.14460934,101.5291762
+a25ae28eccd82db01d1105db3ce8d7e4,Mini Mak Chili Stadium,Recreation Centers,Sports complex,44.83,4.8,210,Terengganu,Chukai,4.2460142,103.3984166
+724f426f089da6823e8322c0a27a521c,Footballhub @ Eco Grandeur,Team Sports & Fields,Soccer field,18.71,4.4,150,Selangor,Puncak Alam,3.22823227,101.4550275
+c4599623e11cad54ae421157d6d75a08,Esplanade Bowl Kg. Koh,Recreation Centers,Sports complex,35.29,4.2,120,Perak,Sitiawan,4.20650014,100.6985174
+44b167b4d5b5d3808484e0a992df7e99,Elite Futsal and Badminton,Other Outdoor & Lawn Sports,Badminton court,58.14,3.9,150,Perak,Tanjong Malim,3.68642265,101.5167529
+8d847d86f27651d77c77727654ee3502,FR Badminton Sports,Team Sports & Fields,Badminton complex,26.0,4.7,150,Perak,Tanjong Malim,3.67215063,101.5213096
+4050972d87d9a12e0dcae131eaaa5038,Dewan Badminton Haji Amir,Recreation Centers,Sports complex,37.57,4.8,120,Terengganu,Besut,5.79559671,102.5561617
+606762f53133486b58c05a1601c22a94,Tupah Sports Centre,Other Outdoor & Lawn Sports,Badminton court,33.86,5.0,150,Kedah,Bedong,5.71504519,100.4354767
+f10d4012239c01ed96305ebd6a60c750,Batu Berendam Badminton Hall,Recreation Centers,Sports complex,27.86,4.7,150,Melaka,Batu Berendam,2.25124564,102.2457387
+6469a63d05c5de0eb18e7ddfa6181479,UIA Football Turf,Team Sports & Fields,Soccer field,33.29,3.8,150,Kuala Lumpur,Kuala Lumpur,3.24901761,101.741088
+e95aa6400865847a8308d9fdcd9aa2db,BB Sports Park,Recreation Centers,Sports complex,43.29,4.4,180,Kuala Lumpur,Ampang Jaya,3.22005044,101.7389416
+b4445c93be244a2dd459ec5f1f7b7d77,Level Up Fitness Xpress Marina Square (24 Hour Gym),Gyms & Studios,Fitness center,53.67,4.2,120,Sarawak,Miri,4.39180658,113.9785078
+adbbf5cd692cdeef2ddc30e7b17a9350,Kapten Gym,Gyms & Studios,Gym,51.71,4.2,120,Negeri Sembilan,Seremban,2.70381847,101.9569991
+7b636902acca5d15750b3e1333f8a516,AS Futsal Tok Jembal,Ball Sports,Futsal court,27.14,4.8,120,Terengganu,Kuala Terengganu,5.40199262,103.0892179
+75a980bcab5c790d03409eb774d6ee0a,Miya Futsal Sport Centre,Ball Sports,Futsal court,51.29,4.9,45,Terengganu,Kuala Terengganu,5.29073332,103.0199139
+2de9ca8dbbdccf00d5286f9b5488f39b,Futsal Arena Alam,Ball Sports,Futsal court,45.0,4.8,90,Johor,Masai,1.5099988,103.8646776
+7c0c1828b41138474d7609bc839bb91c,BFT Damansara Heights,Gyms & Studios,Gym,37.33,5.0,120,Kuala Lumpur,Kuala Lumpur,3.15029547,101.6503338
+010581d3cb067770d2a283bc0357d9d6,雪兰莪兿峰龍獅體育會 Persatuan Sukan Ngai Fong Ampang Selangor,Recreation Centers,Recreation center,33.0,4.5,45,Selangor,Ampang Jaya,3.11517998,101.7591921
+83300165f0d9c5407d38984359d6bc0b,Sakura Spa,Recreation Centers,Recreation center,58.86,4.4,240,Kuala Lumpur,Kuala Lumpur,3.13536296,101.7003797
+4dbb2bbe79a61edb750c9bbd2cb9e72e,Wedge Range PJ,Golf & Driving Ranges,Indoor golf course,49.71,4.8,240,Selangor,Petaling Jaya,3.0879511,101.6222239
+07861bde82fc4ed5b0d046aabff2b3d7,VSE GOLF RANGE SIMULATOR,Golf & Driving Ranges,Golf driving range,57.14,5.0,120,Selangor,Putrajaya,2.96503113,101.7175146
+76eb3c61dd617d9df11e1eeae15143f5,Underpar Driving Range,Golf & Driving Ranges,Golf driving range,32.43,5.0,150,Pahang,Kuantan,3.80942515,103.3625043
+6be0354575940536d56feabef9409e91,Blue Ice Snow Park @ Pavilion Bukit Jalil,Skating & Rinks,Ice skating rink,58.0,4.1,120,Kuala Lumpur,Kuala Lumpur,3.05257261,101.6674944
+73d28071d1aa22fa36ae297f9e8402a3,Kolam Pancing MV Air Masin,Fishing & Hunting,Fishing pond,54.86,3.3,240,Selangor,Hulu Langat,3.10187115,101.8106925
+1994fbf94fcbae02669d47f685d3efb7,Genki Wellness Centre & Japanese Spa,Saunas & Spas,Spa and health club,58.57,4.8,150,Pulau Pinang,Bukit Mertajam,5.30718758,100.4787667
+c1bae2107e72077015f7e9dfc92631c2,Crystal Leaf Beauty SPA,Saunas & Spas,Spa,34.71,4.9,150,Johor,Johor Bahru,1.48361484,103.7545584
+8a172e69d675fe5a875d1a553d7a2418,AP GYM & FITNESS,Gyms & Studios,Gym,37.43,4.2,120,Johor,Pasir Gudang,1.48085843,103.8897842
+d3460dc15eb43328aa17c15e09946fb9,Kong Gym and Body Building Centre,Gyms & Studios,Fitness center,29.57,4.8,90,Negeri Sembilan,Seremban,2.66928372,101.9815917
+d18bb7ae5f5ba64c8b9214111824b8a9,Pro-Fit Fitness Studio (1-on-1 Personal Training Private Studio),Gyms & Studios,Gym,36.33,4.8,60,Kuala Lumpur,Kuala Lumpur,3.11196138,101.7397035
+229438bc4fa9ca5378ee57c23a9ac690,TOP GRACE ARENA SPORT,Other Outdoor & Lawn Sports,Badminton court,49.14,4.7,150,Sabah,Sandakan,5.86306237,118.0353507
+ea17f39b9deaef32fc857010a289fe76,AFC Athlete Fitness Centre,Gyms & Studios,Gym,50.29,4.4,90,Johor,Gelang Patah,1.45924569,103.5805452
+0d9695df2fe0770249f86517b348bf46,Cobra Gym Express Seksyen 32 Shah Alam 24 Hour Fitness,Gyms & Studios,Gym,46.57,4.4,90,Selangor,Shah Alam,3.01957535,101.5337834
+96f7469dc5cf98ed3ab87f1cf16788e4,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,72.29,4.5,30,Sabah,Lahad Datu,5.03619364,118.3385917
+a469e58edc1eb87694b7cc9ba890b585,Max Power Gym & Fitness Studio,Gyms & Studios,Gym,43.17,4.4,120,Kedah,Sungai Petani,5.68024997,100.4910385
+f53d3ec1206a65679633f7da562ac636,Kolam Memancing PokNik,Fishing & Hunting,Fishing pond,35.29,3.9,240,Pahang,Kuantan,3.78367632,103.317534
+72bc40d1f5871b8fce3c5c5e46f9e979,Master Badminton Club (MBC) Klebang,Other Outdoor & Lawn Sports,Badminton court,53.43,4.4,120,Perak,Chemor,4.68492133,101.1171858
+60484d887d23aba8c86921d82346ce0a,Transform Gym Battle Zone,Gyms & Studios,Gym,48.14,4.2,120,Johor,Johor Bahru,1.55267062,103.7819502
+b10f827cd421aaa984b62519058dbcbe,Anytime Fitness Eco Sky,Gyms & Studios,Gym,30.0,4.7,120,Selangor,Batu Caves,3.21920739,101.6687675
+7418655e0edc1c13f1cd3d12dafac21d,Kuala Lumpur Sports City,Recreation Centers,Sports complex,13.57,4.4,240,Kuala Lumpur,Kuala Lumpur,3.05350242,101.6899076
+15297187e91fe32ca2cdc6a8f24af30e,Celebrity Fitness - MyTOWN Shopping Centre,Gyms & Studios,Gym,40.71,3.9,150,Kuala Lumpur,Kuala Lumpur,3.13561624,101.7197336
+8093e33adc87a1c2e245bc08a6081080,Myraz Gym & Studio,Gyms & Studios,Gym,59.33,4.4,90,Selangor,Puchong,2.94730424,101.6148244
+8e87d8a536ab6d7da65e36277331962b,Subang Racquet & Golf Center,Recreation Centers,Sports complex,40.14,3.4,150,Selangor,Subang Jaya,3.08099847,101.5750336
+0990fb42f1af396c71a08b7caf256277,Believe Fitness BMC Mall,Gyms & Studios,Gym,46.57,4.3,150,Selangor,Cheras,3.05493936,101.7841078
+4f5195ad7fbd83f20a30b1776eddecea,Kolam Pancing Udang Galah Mileseven Ijok,Fishing & Hunting,Prawn fishing,20.57,4.1,240,Selangor,Bestari Jaya,3.3135959,101.3819424
+eb6c1baa56155c3d45da010d12e2c546,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,60.14,4.1,30,Kelantan,Kota Bharu,6.11656385,102.2440689
+bfa8eb9e94d13df4c48bc18f11c6f275,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,67.57,4.2,25,Perak,Kamunting,4.89348841,100.7219572
+0372486f8381a1f97232bc216ff81702,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,64.43,4.0,20,Perak,Gerik,5.44103447,101.1300346
+68d9207f72e0f3a67af1fc22f33d8c4b,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,74.43,4.2,45,Kuala Lumpur,Kuala Lumpur,3.13033484,101.7287216
+d6a584aff0bc7e696c02f6684a3e8ca3,Yiko Badminton Sarikei,Other Outdoor & Lawn Sports,Badminton court,27.71,4.8,150,Sarawak,Sarikei,2.12446858,111.5467393
+09ad5215aead4906b4c56dbba9d97323,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,67.71,4.2,25,Kelantan,Kuala Krai,5.59771474,102.1905713
+051aef83e2838967462b8baf209eb220,Anytime Fitness Setia Tropika,Gyms & Studios,Gym,29.14,4.6,120,Johor,Johor Bahru,1.54865525,103.7146517
+f1676ab7b3cc75ce8fc46d2d7880b880,Cowboy Fitness Taman Pelangi Johor Bahru,Gyms & Studios,Gym,54.14,4.8,150,Johor,Johor Bahru,1.47866357,103.7732975
+b3fd915e01460f8e0cb64febb4f8129c,KAS Kepong Arena Sports,Other Outdoor & Lawn Sports,Badminton court,51.29,4.0,150,Kuala Lumpur,Kuala Lumpur,3.20373888,101.6483768
+fd8edbc68f15097fb07d4ca5a979b9e5,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,61.14,4.8,60,Sabah,Kota Kinabalu,6.06347256,116.1797537
+2c5c42f0820e1c70d6f09b1bf64bb5fd,Mighty Fitness Gym,Gyms & Studios,Gym,38.14,3.8,120,Pahang,Kuantan,3.8253648,103.3335282
+3ee1a77b1c37bc921c07b0fcbd841389,CLUBALOHA (Plaza Damas),Gyms & Studios,Gym,42.86,4.8,120,Kuala Lumpur,Kuala Lumpur,3.16452393,101.6541712
+0305143844929632bf9ee70feb5cc152,"Darulaman Golf & Country Club, DGCC",Golf & Driving Ranges,Golf course,61.57,4.0,150,Kedah,Jitra,6.24862085,100.4398983
+cef028c7848730d6b3d30265e2bb4d27,Level Up Fitness MJC Papillon (Premium 24-Hour Gym),Gyms & Studios,Gym,43.43,4.7,150,Sarawak,Kuching,1.51460761,110.3016861
+ca035a40f9716d3ed5f43b17caba7ef5,Masterscaff Indoor Paka,Ball Sports,Futsal court,32.14,4.1,120,Terengganu,Dungun,4.59616554,103.4408219
+86c31a5dbd14e59df2618fc92b8237c9,Kampung Gym (Seelong Branch),Gyms & Studios,Gym,56.29,4.9,240,Johor,Senai,1.63085246,103.6936773
+a38ad703d3b80451f57e4b4a434679bf,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,45.0,4.6,30,Kedah,Pokok Sena,6.16663968,100.4978099
+73722563dc757b5a44ccdb67cd5bcedd,Terengganu Royal Golf Club,Golf & Driving Ranges,Golf course,61.0,4.1,180,Terengganu,Kuala Terengganu,5.30362038,103.1585948
+92132bb4f2c260508a29c5408d436d2c,Brothers Futsal Centre,Ball Sports,Futsal court,34.43,4.0,150,Selangor,Klang,3.01935359,101.4120641
+3c28ec6cd4766d753e0dc370b92a768c,Mayi Ayur Yoga,Gyms & Studios,Yoga studio,57.86,4.9,90,Selangor,Batu Caves,3.23369185,101.6384846
+a9633d483fd5ab383a930a9c0688c78c,Surya Yoga bukit tinggi,Gyms & Studios,Yoga studio,30.17,3.9,150,Selangor,Klang,3.01435648,101.4288407
+2d83364372f2fe3e45a75fbc8449f96b,"DEWAN BADMINTON D'BARUH MURING, BINJAI BONGKOK",Gyms & Studios,Gym,61.43,4.3,150,Terengganu,Bukit Payong,5.22649414,103.0833499
+6bb20b6bdb2f8a25d0cff7c47fc7be29,Top Speed Fitness - Subang Jaya,Gyms & Studios,Gym,35.43,4.0,150,Selangor,Subang Jaya,3.04819262,101.5842321
+4e038273d3e3378cd10e3c77433dbec8,ALTEC Table Tennis,Recreation Centers,Sports complex,55.0,4.5,180,Selangor,Kajang,2.97624161,101.7978502
+15c620caad04ee68ea3eeebb0d7f8467,V Spa Reflexology,Saunas & Spas,Spa and health club,70.57,4.7,120,Sarawak,Miri,4.40593473,113.9987064
+7eb028b27b43a05f3857b046a7b8bd2a,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,61.43,3.9,30,Sarawak,Miri,3.80616194,113.7438015
+db8cf44309b1be6d850939a0a317bb38,LEE'S TACKLE HOME MIRI,Fishing & Hunting,Fishing store,59.0,4.5,120,Sarawak,Miri,4.4573727,114.0419362
+68d0a365c2849cbdbd3500ec1492a778,Pusat Latihan Pasukan Gerakan Am,Shooting & Gun Ranges,Firearms academy,50.14,5.0,240,Perak,Tanjung Rambutan,4.65474398,101.1744152
+72a527a22978b9e89690c03ac1a1e2be,Cobra Gym Express Bukit Tinggi 24 Hour Fitness,Gyms & Studios,Gym,24.14,4.5,150,Selangor,Klang,3.00720054,101.4326612
+22f75cb0f58696c65b010febfff9a586,Synergy Fitness Seri Kembangan,Gyms & Studios,Gym,41.43,4.1,150,Selangor,Seri Kembangan,3.03000763,101.7067697
+982558c285b20e219349e9e35e283f31,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,64.29,4.2,30,Pulau Pinang,Butterworth,5.39936077,100.3709238
+885192de24da35904fb7f09df175ba1a,UM Varsity Green,Team Sports & Fields,Soccer field,28.71,4.5,90,Kuala Lumpur,Kuala Lumpur,3.12181351,101.6547611
+2304aee5c59364744c31fb9e2b7e7823,Yosin Kampung Subang Court,Other Outdoor & Lawn Sports,Badminton court,44.57,4.2,150,Selangor,Shah Alam,3.1428786,101.5310422
+e27c0684e6188c2d1d170651cfdd2941,The Parenthood @ Sunway Pyramid,Recreation Centers,Indoor playground,64.0,4.2,120,Selangor,Petaling Jaya,3.07278342,101.6018648
+2bc25850ef81e144cc8b5188a74d5b94,Infinity Line Fitness,Gyms & Studios,Gym,32.57,4.3,120,Perak,Taiping,4.8405513,100.7460804
+57b5761102fdc3bd3601cc969c9f6996,Eng Kwang Temerloh,Fishing & Hunting,Fishing store,44.43,4.2,60,Pahang,Temerloh,3.44127495,102.4168075
+b15264230865d07aff3ea7cfa3db4548,Level Up Fitness Xpress AEON Kuching Central (24-Hour Gym),Gyms & Studios,Gym,60.86,4.6,60,Sarawak,Kuching,1.52676544,110.3352069
+9826ab28e23d8070cf24c88d50014540,Vo2 Energym,Gyms & Studios,Gym,36.86,4.5,150,Johor,Muar,2.04896634,102.5809695
+2a02e9698b243a2e11562bb54e11c778,Kompleks Belia Dan Sukan Negeri Sembilan,Recreation Centers,Sports complex,34.0,4.2,120,Negeri Sembilan,Seremban,2.72601252,101.9751855
+cb2b8b861abcd0d72c55818f22a06fe8,Kudat Sports Complex,Recreation Centers,Sports complex,44.43,4.1,180,Sabah,Kudat,6.88249916,116.8521186
+c44fa0dcc66ee8374aa079a65cb77755,Anytime Fitness Impiria Bukit Tinggi,Gyms & Studios,Gym,41.0,4.0,120,Selangor,Klang,2.99218018,101.4412757
+d2421794881b35554f2ce6861b043998,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,48.57,4.3,45,Kedah,Changlun,6.43673911,100.4263654
+b229b8f5de50f9eb8a8ca2187c3f0e29,Rally Melaka,Recreation Centers,Recreation center,34.14,4.0,210,Melaka,Malacca,2.21587086,102.2635629
+54c684749c79dd928284ccc55b6fd4df,Frenzy Sports Arena,Recreation Centers,Sports complex,25.71,4.1,150,Selangor,Shah Alam,3.06088038,101.4973206
+a707c5bdbee5324d9005f650a9158d60,CrossFit Pahlawan,Gyms & Studios,Gym,29.0,4.7,150,Selangor,Petaling Jaya,3.11129997,101.5766733
+c769b0a2da4dd7f64447c1f620adcee8,TFC FISHING TACKLE SDN BHD,Fishing & Hunting,Fishing store,46.5,4.1,30,Pahang,Temerloh,3.4448254,102.4120001
+c31cab626a24ec31d5e8e8374a8abfe2,Puncak Alam Golf Driving Range,Golf & Driving Ranges,Golf driving range,42.29,4.0,150,Selangor,Puncak Alam,3.21970952,101.4432339
+cf1f3ef9e7dac9317f3aa4eb8fe34a06,JSA Arena,Team Sports & Fields,Soccer field,34.71,4.4,150,Selangor,Shah Alam,3.11490186,101.4498777
+6c70faa5cd888f69a7ada12fab1ec620,The LOFT Fitness,Gyms & Studios,Gym,41.43,4.8,120,Melaka,Batu Berendam,2.2402155,102.2585057
+80789d667b849792863873097264b4c2,Akademi Tenis Johor (Nusa Duta Tennis Complex),Racquet & Club Sports,Tennis court,59.14,4.3,150,Johor,Johor Bahru,1.47962491,103.6709028
+104fcfacfe4557bc4f622600c477d361,Sport 100 Badminton Center,Other Outdoor & Lawn Sports,Badminton court,47.29,4.1,150,Selangor,Klang,3.00688922,101.4522275
+66058dc6e5d1062e95126b0dcf0ce862,ANGLERS' TACKLES,Fishing & Hunting,Fishing store,55.14,4.3,240,Sarawak,Kuching,1.55343244,110.3247583
+b0942e26129d9fce78f6e724aac63e10,The Olympic Gym,Gyms & Studios,Fitness center,55.86,4.7,150,Pulau Pinang,George Town,5.41020871,100.3271033
+5e16367b850f7a11a35aa29b59e2b629,UniPutra Golf Club,Golf & Driving Ranges,Golf course,70.86,3.8,240,Selangor,Serdang,2.98237046,101.7173284
+77359c32e85ab0b294b0099c36e838bc,The Challenger Sport Centre AMPANG (Book with AFA app),Recreation Centers,Sports complex,32.71,4.3,150,Selangor,Ampang Jaya,3.14044785,101.7784194
+dae247a524196af1ac7ae84ea9982b0f,Sanwa Aquatics (KL) Sdn Bhd (Strictly on Wholesale Only),Fishing & Hunting,Fishing store,60.4,3.6,90,Selangor,Sungai Buloh,3.18744519,101.5745235
+769017fcd8069656246f44624d5f8b6a,The Mines Resort & Golf Club,Golf & Driving Ranges,Golf course,68.33,4.4,240,Selangor,Seri Kembangan,3.03209224,101.7145019
+f4ae50a9742e41469b019951cdba23b3,Tiara Melaka Golf & Country Club,Golf & Driving Ranges,Golf course,22.43,4.1,120,Melaka,Bukit Katil,2.27207132,102.313499
+ec80a23150f57f29f81fb34f073adafa,De Stadium Futsal KB (wakaf bharu),Ball Sports,Futsal court,37.57,4.4,150,Kelantan,Wakaf Bharu,6.12454266,102.1930164
+d8931e9b5b440f6bd430e3baa0ee4f51,Workout Station,Gyms & Studios,Gym,33.33,4.6,120,Perak,Sitiawam,4.20602354,100.6952183
+4e2a739db778ea4f1f066560b1938021,Haslina Badminton Hall,Other Outdoor & Lawn Sports,Badminton court,28.86,4.2,210,Kelantan,Melor,6.00225579,102.2945765
+9061a18603a4f48ed24f009c7624fd43,Fymac Fishing Tackle,Fishing & Hunting,Fishing store,57.5,4.5,25,Johor,Johor Bahru,1.55209187,103.7574195
+3cd137e0797d48d38fa3edc38272c59c,Iron Fitness & Gym,Gyms & Studios,Gym,42.14,4.5,120,Kuala Lumpur,Kuala Lumpur,3.20471655,101.7336258
+df8cf54cfb5194022c9c71fda25039e9,Fitness First Gym - NU Empire,Gyms & Studios,Gym,54.57,3.8,150,Selangor,Subang Jaya,3.08196793,101.5799025
+20ac18aca7a3c3cd53a6dc0d8be9ec4d,Fuel Athletics,Gyms & Studios,Gym,30.0,4.8,180,Kuala Lumpur,Kuala Lumpur,3.14026791,101.6437598
+4631a685b005633cad753434986f24df,Michael's Badminton Academy @ Bukit Puchong,Other Outdoor & Lawn Sports,Badminton court,45.29,4.0,150,Selangor,Puchong,2.98554587,101.6181417
+228c507d60615faa4a173b377f0485f8,G Force Gym and Fitness Centre Puncak Alam,Gyms & Studios,Gym,43.17,4.2,90,Selangor,Puncak Alam,3.23854161,101.4443703
+8cab9d5cda99fa335e3fa37af84cb64c,Yogshakti,Gyms & Studios,Yoga studio,41.0,4.9,180,Kuala Lumpur,Kuala Lumpur,3.13671921,101.6695507
+97e97edc3e04a6907fca7b16074ad355,I Muscles Fitness,Gyms & Studios,Gym,45.29,4.8,120,Perak,Ipoh,4.57139113,101.1109449
+d51d834c37bdd00cec6ee39d6cd6ad46,Marina Putrajaya,Recreation Centers,Recreation center,26.57,4.3,150,Putrajaya,Putrajaya,2.90159946,101.6677609
+aa0439726f328dd0734ef76120e67406,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,73.0,4.6,25,Perak,Kuala Kangsar,4.77284716,100.9126894
+586721f301e47152c09185c006dee9bb,Fitness First Gym - Klang Bukit Tinggi,Gyms & Studios,Gym,55.43,3.6,120,Selangor,Bandar Bukit Tinggi 2,2.99294278,101.4425962
+5f73d2b1200bb04182ee3edbbc148d57,99 Apacs Badminton Centre,Other Outdoor & Lawn Sports,Badminton court,56.57,3.9,150,Johor,Muar,2.05438295,102.5833504
+8d8ad344f34010ab02c2c04daba86a50,Max Gym,Gyms & Studios,Gym,44.29,3.7,120,Sarawak,Sibu,2.29310045,111.8886569
+54bbd1ab8155b59b7dcc31f102738d74,Enrich Fitness,Gyms & Studios,Gym,45.14,4.1,120,Selangor,Ampang Jaya,3.14058682,101.7782417
+90a73a5b0ec9e6c4a766732edf3c1509,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,69.14,4.3,45,Sabah,Putatan,5.89417369,116.0474062
+4d231d82aab35fb9d662c8d6cc69b5cd,"Amigo Clubhouse @ 16 Sierra, Puchong South",Recreation Centers,Recreation center,52.0,4.0,180,Selangor,Puchong,2.96939648,101.6510724
+f3385c161dfd77546161cfceacbb1969,Sports Arena Sentosa,Recreation Centers,Sports complex,42.14,4.3,180,Kuala Lumpur,Kuala Lumpur,3.08091036,101.6607117
+f500fc9a437015223fca03f1dad70aca,Bard Gym,Gyms & Studios,Gym,51.71,3.0,120,Kelantan,Kota Bahru,6.13032597,102.2453141
+f8c7a81ab2ffbceba2287f99a7823132,"Peak Fitness SOGO, KL City Centre",Gyms & Studios,Gym,50.29,4.1,120,Kuala Lumpur,Kuala Lumpur,3.15624685,101.6926852
+ae6e00465672e84fd005acde13c38ca8,Fisher Tackles Sdn. Bhd.,Fishing & Hunting,Fishing store,51.86,4.3,60,Selangor,Shah Alam,3.06492926,101.5216684
+da71c01cededa4752290f7a6d56de689,Kompleks 3K MBSJ,Recreation Centers,Sports complex,45.57,3.9,90,Selangor,Subang Jaya,3.06892269,101.5917423
+cf6a4a8b0a6b9f95a233378a55a7f778,CT Long Badminton Academy,Other Outdoor & Lawn Sports,Badminton court,46.14,4.0,150,Kedah,Lunas,5.44232782,100.5319329
+3910286ecaab4e68d8a14f64c50145bd,Bemban Fishing Club,Fishing & Hunting,Fishing pond,53.57,4.3,210,Kedah,Jitra,6.32570832,100.4094699
+ff868163a7f40d635fdb4877db2394d0,Hangout Community (Metro Avenue),Gyms & Studios,Rock climbing gym,49.29,4.5,210,Pulau Pinang,Jelutong,5.38884874,100.3149177
+248895295aebf75c9b0e3b5c524f35ed,Dewan Badminton Ko,Other Outdoor & Lawn Sports,Badminton court,35.43,4.0,150,Selangor,Klang,3.03090226,101.4211438
+c28ea36f5c92e604da0faa6977cdab12,GR Sports Centre ( piabetainton Centre ),Other Outdoor & Lawn Sports,Badminton court,32.86,4.0,150,Negeri Sembilan,Senawang,2.67664154,101.9734962
+c9092a9c912aba63441137efd3f8f009,Arena Sukan,Recreation Centers,Sports complex,43.43,4.3,150,Sarawak,Kuching,1.52940193,110.3593094
+a7985330da44fdff8a567740c7cc24b1,Damai Golf And Country Club,Golf & Driving Ranges,Golf course,42.0,4.2,240,Sarawak,Kuching,1.74083295,110.3046579
+ef44f4de1719293320122ea083803f47,Sakthi School of Yoga,Gyms & Studios,Yoga studio,61.86,5.0,90,Selangor,Kajang,2.97506291,101.7978805
+39a008e993c2710d5654b3310c3ab4af,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,53.14,4.3,45,Pahang,Kuantan,3.81136491,103.3128623
+053352d86bd8167160fdb03c46227bfb,Mountain View Golf Resort,Golf & Driving Ranges,Golf course,45.5,3.9,240,Pulau Pinang,Sungai Jawi,5.26163454,100.5151337
+347c593775f4e657281572925a44f03a,Body Factory Gym & Fitness Centre,Gyms & Studios,Gym,23.86,4.1,90,Selangor,Petaling Jaya,3.09054667,101.6121049
+72f0bb438919d3d88b9036eb737cd52c,Red Gym & Fitness Centre,Gyms & Studios,Gym,37.0,4.6,120,Perak,Taiping,4.86521217,100.7276656
+c9ff2152aa66d8bdd2260117a7a32e88,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,58.86,4.1,30,Kedah,Padang Serai,5.51452814,100.5325386
+2f3cd9f9e5e17692ca187e0a307370af,Arena Sukan Kuala Lumpur ( ASKL ),Recreation Centers,Sports complex,65.57,4.8,150,Kuala Lumpur,Kuala Lumpur,3.1929645,101.7145729
+1362fb8f4d726e0d840446cbd5115855,The Club @ IJM Rimbayu,Saunas & Spas,Spa and health club,40.17,4.4,180,Selangor,Telok Panglima Garang,2.94084046,101.5430605
+7f0017d25cbcda924fa8c13c8d8ac2f3,Ara Court Badminton Hall,Other Outdoor & Lawn Sports,Badminton court,52.86,3.9,150,Selangor,Petaling Jaya,3.12771024,101.6072238
+af5e806bad90c3b217dde750cde763ec,Next Revenue Badminton Hall (Book with AFA),Other Outdoor & Lawn Sports,Badminton court,52.29,3.8,150,Kuala Lumpur,Kuala Lumpur,3.19968878,101.6356743
+800a97cb56ed8c5ee5bbbf889a345262,LifenFitness Seventeen,Gyms & Studios,Gym,43.71,4.9,120,Selangor,Petaling Jaya,3.12853577,101.6324365
+56d0445fea7a6997cdef6e46b69450fa,"Pusat Akuatik Hang Jebat,",Recreation Centers,Indoor swimming pool,51.57,3.9,120,Melaka,Batu Berendam,2.29311068,102.2306423
+81d67335f9741a97275a6895f1f7ad86,Sunway Sports Center,Recreation Centers,Sports complex,27.86,3.9,150,Pulau Pinang,Seberang Jaya,5.39598617,100.3976535
+9a2b66caa5fdf0892c007983c422508c,Fat 2 Fit,Gyms & Studios,Gym,35.43,4.1,90,Selangor,Cheras,3.0518161,101.7780507
+59675e936187b81fd4bf1848e6b3c9c1,Kolam Pancing Kelimas Enterprise,Fishing & Hunting,Fishing pond,45.57,3.5,240,Perak,Siputeh,4.46094227,100.9904664
+4209a1fc711435a8e3101df3184e9189,Mission-Q Escape Room,Recreation Centers,Recreation center,54.29,4.8,90,Selangor,Petaling Jaya,3.07314441,101.605504
+0371f47ecc2cfe4480df2ba4b5a29d7b,Central Park Dataran Sunway,Recreation Centers,Sports complex,46.43,4.0,150,Selangor,Petaling Jaya,3.15208961,101.5907259
+58ee1d6800b4e72d2b652085b96f1039,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,45.43,4.1,240,Terengganu,Kuala Terengganu,5.29184365,103.1357267
+985d7b9cd18db161ea7b24cf61479d6b,D Joran Bagus,Fishing & Hunting,Fishing store,43.83,4.1,45,Johor,Kota Tinggi,1.73007691,103.9009328
+291c7279021b975761245ccf427f7ad7,Gympark Fitness HQ,Gyms & Studios,Gym,55.29,4.2,120,Selangor,Klang,3.01299781,101.4369346
+10691348aba57016c37ebc8135a15e07,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,66.57,4.5,30,Selangor,Dengkil,2.87911686,101.6631012
+b5c80b35538893c60b09346e9e1bc2ad,Permata Sports Complex,Other Outdoor & Lawn Sports,Badminton court,34.57,4.0,90,Pulau Pinang,Air Itam,5.39164168,100.2739097
+b3286b291f2ee2b1d3fdbc15f7c5d364,"24-Hour Gym: Anytime Fitness Damansara Jaya, Atria Shopping Gallery.",Gyms & Studios,Gym,39.14,4.7,60,Selangor,Petaling Jaya,3.12620468,101.6131385
+0b98623e550f56303f86bf1936670350,Mudtrekker Paintball Park,Paintball & Laser,Paintball center,28.83,4.7,240,Selangor,Shah Alam,3.1385326,101.4982527
+660a6d059a2a0c001516622efabd8524,SUK Selangor Sports Complex,Recreation Centers,Sports complex,32.71,4.2,150,Selangor,Shah Alam,3.08647833,101.5113739
+7787b0ccdafc24b49bbe09a3e018dfd0,Sport City Indahpura,Recreation Centers,Sports complex,31.43,4.0,150,Johor,Kulai,1.63893253,103.6125969
+5eb73820c8c7f204423fd07cab53a750,Aero Gym and Fitness Centre,Gyms & Studios,Gym,41.86,4.6,90,Johor,Masai,1.51107749,103.8631926
+08c8ed9ddef6193d282da4adad2db0bd,Kompleks 3K MBSJ Serdang Raya,Recreation Centers,Sports complex,45.14,3.9,180,Selangor,Seri Kembangan,3.03320343,101.7011776
+6f359c4f6f377d5c879bb13d2810aca3,Power Master Gym & Fitness,Gyms & Studios,Fitness center,43.71,4.1,120,Pulau Pinang,Butterworth,5.42984768,100.3827577
+8427180789e9a79a294458daac4f9323,KBS Tackle Sdn Bhd,Fishing & Hunting,Fishing store,42.33,4.2,240,Sabah,Kota Kinabalu,5.91918298,116.0548581
+b2d52e9218f2e89a7fde2e0197486490,All Stars Futsal,Recreation Centers,Sports complex,22.0,4.3,150,Negeri Sembilan,Seremban,2.70638251,101.9927636
+095d6a5950c1094e1a96b2200ea363dd,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,70.14,4.2,45,Johor,Johor Bahru,1.49591973,103.7349977
+787eae8ea1b4cc730b9a36af1e090843,Mei Jia Mini Market,Fishing & Hunting,Fishing store,71.17,4.2,45,Negeri Sembilan,Port Dickson,2.59143538,101.8199683
+c7ae05c91c80660eb2fd6d3a2798b90e,"AU5 , KERAMAT,SKATEPARK",Skating & Rinks,Skateboard park,34.0,4.0,120,Kuala Lumpur,Ampang Jaya,3.20142177,101.7529784
+77090a2a1604da32fee9607fb4cb9c1c,Curves Bandar Sri Damansara,Gyms & Studios,Gym,45.43,5.0,60,Kuala Lumpur,Kuala Lumpur,3.19673976,101.6137516
+391267d93d84aa64f7e7eea12a688973,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,61.14,4.2,30,Pulau Pinang,Bukit Mertajam,5.32263318,100.4469457
+5a899b71bb79ab16164b166ac9b6813f,Chia Fishing Tackle Trading,Fishing & Hunting,Fishing store,66.5,4.3,25,Selangor,Port Klang,3.00552824,101.4078783
+edb5423f0ea9671e121517e6cfc98d6e,Anytime Fitness Metro Prima Kepong - 24 Hour Gym,Gyms & Studios,Fitness center,36.86,4.2,120,Kuala Lumpur,Wilayah Persekutuan,3.2119297,101.6416152
+b2d35aa925c2826e8465794e11e53019,Star Fitness Damansara,Gyms & Studios,Gym,32.0,3.8,120,Kuala Lumpur,Kuala Lumpur,3.18711466,101.6128773
+a7c87d5c719a670180418b6d3a7e9bf4,Curves Sunway Nexis,Gyms & Studios,Gym,46.33,4.8,90,Selangor,Petaling Jaya,3.15090018,101.5923577
+6f97cc07f3d4ad8255443f455b875bfb,Yoshaa Fishing Store,Fishing & Hunting,Fishing store,45.43,4.7,45,Negeri Sembilan,Siliau,2.68035777,101.8644673
+ea946ba3a6dca510fa2f3f79725d672c,GSS Global Sports Solution,Recreation Centers,Sports complex,39.43,4.3,210,Pulau Pinang,Tanjung Bungah,5.46497591,100.2815776
+606727641135211e8fcd66667c50d51f,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,44.71,4.3,45,Selangor,Kuala Selangor,3.34081136,101.2475537
+8e767afbf14149e3fe38ad27a628d044,RNJ SWIMMING ACADMEY (KEPONG BRANCH) (formerly known as Swim Splash Academy),Recreation Centers,Indoor swimming pool,64.5,4.8,90,Kuala Lumpur,Kuala Lumpur,3.20904795,101.6286649
+f933aaea08e18ea64baf7b39e741f714,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,44.29,4.3,30,Perak,Ipoh,4.58526314,101.0411433
+e2afe2da323e6d7f2f7cb39433dcfbae,Cha Yong Badminton Center,Other Outdoor & Lawn Sports,Badminton court,33.86,4.2,150,Johor,Batu Pahat,1.85526453,102.9272219
+0c722ac3fc4cc8bdfebf01ba6c0b3415,Gemas Golf Resort,Golf & Driving Ranges,Golf course,25.71,3.5,240,Negeri Sembilan,Gemas,2.57127896,102.6022792
+fc7c1cbf32a4a9f27648573d65664348,Kolam Memancing Batu Arang 123,Fishing & Hunting,Fishing pond,21.43,4.2,240,Selangor,Batu Arang,3.30973814,101.4633658
+9e906d76c3115d2f8abc505b66cb639a,INF Badminton Court | Jalan Fatimah | 鼎立羽球场,Other Outdoor & Lawn Sports,Badminton court,49.43,4.4,120,Johor,Batu Pahat,1.8471106,102.9244052
+2a5136784686c15cf370f7e2b2bd5be8,YTP Sports Arena,Team Sports & Fields,Badminton complex,31.57,4.0,150,Selangor,Klang,3.01351662,101.4545162
+981f1e67d8510f2d17ff5195e11cfad6,Lifestyle Gym,Gyms & Studios,Gym,62.14,4.3,120,Sarawak,Sibu,2.29142973,111.8354426
+65e99f45333680c53445e8bdddfc2484,Cobra Gym Express Senawang 24 Hour Fitness,Gyms & Studios,Gym,37.29,4.3,180,Negeri Sembilan,Senawang,2.70132974,101.9779175
+b40f0e95642b98a6c838e8fcb7ca3f46,X Park Sunway City Ipoh,Recreation Centers,Sports complex,33.71,4.1,150,Perak,Ipoh,4.6208178,101.1459876
+a69feaf980a02af0c5964ca9828cecd2,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,69.71,4.2,45,Perak,Batu Gajah,4.46640096,101.0397689
+edb3d98a9703ddbdedbf8f72f0aab52f,Perniagaan Cabaran Belantara,Fishing & Hunting,Fishing store,58.57,4.0,30,Kedah,Sungai Petani,5.62345237,100.4617996
+af39e645c6d6d091179569588691d8b0,Triple T Boxing Academy,Gyms & Studios,Boxing gym,26.14,4.8,150,Selangor,Petaling Jaya,3.07131967,101.5977639
+9a701b9e91983710181e66d0272f3509,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,62.86,4.1,45,Selangor,Bandar Baru Bangi,2.97404068,101.7686456
+07ed11907ded25b25e09d79607af75e7,Seven Star Gym & Fitness,Gyms & Studios,Gym,43.43,4.9,120,Pulau Pinang,Batu Maung,5.28845311,100.2787665
+8cca5dbb002fb162bd2538bcd2e24b17,Bandar Utama Golf Course,Golf & Driving Ranges,Golf course,45.0,3.8,180,Selangor,Petaling Jaya,3.14464133,101.6007248
+36aeeadae201b349a1e2e94324a60f15,Fish Garden Sungai Janggut Jeram,Fishing & Hunting,Fishing pond,49.29,3.6,210,Selangor,Kapar,3.17301912,101.310155
+2995263c59aba1f4526d0ea73e0853ef,Koryo Taekwondo Club Bandar Bukit Raja Klang (Koryo Taekwondo Excellence Centre),Gyms & Studios,Gym,54.33,4.9,90,Selangor,Klang,3.08483757,101.4405041
+295f62b415e884ad9b1becfe11b28f72,Bukit Kemuning Golf & Country Resort,Golf & Driving Ranges,Golf course,44.5,4.0,240,Selangor,Shah Alam,2.98487738,101.5214038
+b6dae0444b4b3f992166bd20bdf035c8,ABOVE FITNESS RAWANG,Gyms & Studios,Gym,47.71,4.6,120,Selangor,Rawang,3.31815544,101.5342984
+334b64fa1c7d612175d4ee5c757fe13f,Mahkota Hills Club House,Recreation Centers,Recreation center,22.43,4.1,120,Negeri Sembilan,Lenggeng,2.87921735,101.911626
+4b28954c41d53c0a07d079b5c40c18e9,ATSA Sabah Taekwondo,Martial Arts & Dojos,Taekwondo school,32.0,4.9,210,Sabah,Kota Kinabalu,6.03324973,116.1241695
+6bb57ed09105d67d15ee69cab277efb1,Olympic Sports & Fitness Sdn Bhd,Gyms & Studios,Gym,34.71,4.4,210,Pulau Pinang,Jelutong,5.38482151,100.3082279
+80cbd871ad697e0e6ccc66f553ec429a,Body Engineers Fitness,Gyms & Studios,Gym,36.71,4.6,120,Selangor,Petaling Jaya,3.16691418,101.6041029
+bdf398186fd09675d3a313b51ce4786a,Tambun Herbal Sauna,Saunas & Spas,Sauna,53.0,4.3,150,Pulau Pinang,Simpang Ampat,5.27189533,100.4450284
+946647d7d06ed97f10210ec6179bca34,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,55.0,4.5,30,Johor,Simpang Renggam,1.83137234,103.3051385
+17d7fbd2dfd7f916c30986c8bd5f8f2c,Pro One Badminton Court,Other Outdoor & Lawn Sports,Badminton court,36.29,4.0,150,Selangor,Puchong,3.06813258,101.6220569
+24ddafb23783c591a67c9b62484ebe7b,Batu Pahat Golf Club,Golf & Driving Ranges,Golf course,40.86,4.0,210,Johor,Batu Pahat,1.85615066,102.9461726
+1355d59b6cf38183345e674649f3072b,PLSC GEL BLASTER MALAYSIA,Shooting & Gun Ranges,Shooting range,63.0,4.0,25,Selangor,Ampang Jaya,3.14816855,101.7537111
+885dd38a0dbcdf3c57ae1833749c3dce,Kolam Pancing Udang Galah kg subang,Fishing & Hunting,Fishing pond,71.0,4.1,240,Selangor,Shah Alam,3.15849965,101.5252869
+3551ea9e21da6f108a9be13271c28e58,Lite Fitness Raub,Gyms & Studios,Gym,50.17,4.4,120,Pahang,Raub District,3.7768038,101.8522932
+92e387439ebb9a572eaed2e3866e304b,M factory Gym,Gyms & Studios,Gym,36.29,4.8,150,Johor,Batu Pahat,1.85890439,102.9261787
+c4d8d5b8ddaf1b32a5a6bbb61804ed9b,Trobong Bay,Fishing & Hunting,Fishing pier,25.29,3.9,240,Sabah,Tuaran,6.12791615,116.1315469
+1fcc67b5f1936a036e0607fd1c1016d7,Futsal MG2 Teras Jernang,Gyms & Studios,Gym,24.43,4.3,150,Selangor,Bandar Baru Bangi,2.9203013,101.7534044
+70a5d98e3d47499e7b65aea6f782ec4a,"Gympark Fitness, Klang Utama",Gyms & Studios,Gym,37.71,4.4,120,Selangor,Klang,3.08418635,101.4072181
+6fd3d95725277729f9d01f65418ba80c,MST Golf Super Store Plaza Shell,Golf & Driving Ranges,Golf shop,45.71,4.4,90,Sabah,Kota Kinabalu,5.97722862,116.0721804
+1a920c3475f1d1fa4f063cf6972d84a0,Hutan Lipur Ulu Bendul,Recreation Centers,Recreation center,38.0,4.5,90,Negeri Sembilan,Tanjung Ipoh,2.73012724,102.0761743
+0985a0db060f8d901a7799409c4daa72,Master Badminton Club (MBC) Gunung Rapat,Other Outdoor & Lawn Sports,Badminton court,54.86,4.3,120,Perak,Ipoh,4.57122513,101.1110899
+ac10071ddae443ebe4e69d7d496e4f0e,Our Gym,Gyms & Studios,Gym,40.0,4.1,90,Selangor,Petaling Jaya,3.11821828,101.6172074
+cab94abc70204f210bc6d3003b14e9cf,"Gympark Fitness, PJ222",Gyms & Studios,Gym,57.43,4.6,120,Selangor,Petaling Jaya,3.09681712,101.6291185
+100ef1547616aeaf6446c5aa74f01d0f,LifenFitness Bukit Bintang,Gyms & Studios,Gym,15.86,4.8,90,Kuala Lumpur,Kuala Lumpur,3.14032334,101.7051798
+6b3eb828f8d64fbe9ab363761a4f4d5b,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,63.0,4.4,25,Terengganu,Chukai,4.21991324,103.4177894
+c64bc5ec5a3217f9536ad3d15ae509d6,Kolam Pancing Air Masin ADURO,Fishing & Hunting,Fishing pond,34.86,3.7,240,Selangor,Sungai Buloh,3.20261027,101.5986087
+b294bd6cf71f9ff6f3dbce6321c473a6,Dewan Badminton Game Point,Other Outdoor & Lawn Sports,Badminton court,39.43,4.4,150,Johor,Batu Pahat,1.81767429,102.9552218
+9076b2005f5b4a2185ab5bcf2f6a652a,badminton court,Other Outdoor & Lawn Sports,Badminton court,31.29,4.1,150,Johor,Skudai,1.52473128,103.6700768
+977c7f1f4895e0a7b159238edbf623ec,Samarahan Country Club,Golf & Driving Ranges,Golf course,55.86,4.0,150,Sarawak,Kota Samarahan,1.4698373,110.4185697
+dbbd5e5830b8e17c5bf48dbfbc01f13d,Shah Alam Extreme Park,Skating & Rinks,Skateboard park,51.29,4.3,150,Selangor,Shah Alam,3.08651342,101.5399867
+7492d385495a364c802c037351440ff3,Celebrity Fitness Gym - Endah Parade,Gyms & Studios,Gym,48.29,3.5,120,Kuala Lumpur,Kuala Lumpur,3.06329365,101.6925255
+1665a4e55ea42f8ef620fe4d16667576,Kolam Pancing Big Boss,Fishing & Hunting,Fishing pond,34.14,3.8,240,Selangor,Rawang,3.25121756,101.5259876
+5d682594509f4fff23ecbefe74a556ff,TS Sport Complex Sdn. Bhd.,Recreation Centers,Sports complex,32.71,4.0,150,Johor,Masai,1.48596926,103.9225549
+413173860dcd6b68b17752406be66e64,Falim Sports Centre,Recreation Centers,Sports complex,46.71,4.1,150,Perak,Ipoh,4.58080682,101.0545184
+0d36851a044698a7035ebe5f2cb529d3,Kolam Memancing Udang Galah Abang Roi,Fishing & Hunting,Fishing pond,41.0,4.1,240,Selangor,Jeram,3.24407059,101.3096295
+9a890daa7351f54328053ea68b1e4645,Bukit Banang Golf & Country Club,Golf & Driving Ranges,Golf course,66.29,3.6,210,Johor,Batu Pahat,1.80273514,102.9662834
+d3b98efd45207915cd21430e46629897,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,66.43,4.1,30,Kedah,Alor Setar,6.10776284,100.3619976
+3d45db974a3a2fff2dc99595eea33979,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,61.86,4.3,45,Selangor,Port Klang,2.98158914,101.4097454
+64f3372ec997d0c68f198499ce49ed91,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,61.43,4.2,60,Sarawak,Kuching,1.52467524,110.3349297
+7e4cd82a1a737cfea00ae718363151c0,Anytime Fitness Tamarind Square,Gyms & Studios,Gym,42.57,4.2,90,Selangor,Cyberjaya,2.91964378,101.6335132
+7e963ab8a9524e924908171b0448dcbd,Pura Kencana Swimming Pool,Gyms & Studios,Gym,39.14,3.9,210,Johor,Sri Gading,1.8526194,103.0220729
+ba2433b585357bb9be2abdacd71487a4,Penang Golf Club,Golf & Driving Ranges,Golf course,55.71,4.1,180,Pulau Pinang,Bayan Lepas,5.33593497,100.2811106
+bcc6eba2924c43759767e47aeac5e89d,Oops! Gym Steam and Sauna,Saunas & Spas,Sauna,66.71,3.4,180,Kuala Lumpur,Kuala Lumpur,3.14299211,101.7256353
+1577aac65d91639795d76a7ec8d7cf3c,One More Rep Gymnasium Sri Serdang,Gyms & Studios,Gym,48.43,4.4,150,Selangor,Seri Kembangan,3.00930473,101.71154
+2f403d365d0de8314fb301c9bb9bb8bb,The Sports Barn PJ,Recreation Centers,Sports complex,39.43,3.9,150,Selangor,Petaling Jaya,3.11448249,101.6267965
+a4bd8d89afad627bc103c9c4944a2350,The Optimum Fitness Centre,Gyms & Studios,Gym,41.86,3.9,120,Kedah,Alor Setar,6.10910747,100.3589061
+b7177622059d79e28c3c08d08088d41a,Batu Berendam Badminton,Recreation Centers,Sports complex,25.71,4.2,150,Melaka,Malacca,2.25092217,102.2449024
+cc56bf64abfdca7f0ee14225262d99d4,Sunway Pyramid Ice,Skating & Rinks,Ice skating rink,62.86,4.3,150,Selangor,Subang Jaya,3.07216088,101.6049194
+cabab68ef3bfcd477e474ae7a042a678,Equine Park Fitness Seri Kembangan,Gyms & Studios,Gym,39.43,4.4,60,Selangor,Seri Kembangan,2.99698991,101.6752155
+e64c5efd20d1cccac48bf25aba035ca9,W.O.S Petaling Jaya,Recreation Centers,Sports complex,29.43,4.5,180,Selangor,Petaling Jaya,3.09484667,101.6285684
+4be6db1fd21f9fb7c801ecf13388d795,Orna Golf & Country Club,Golf & Driving Ranges,Golf course,54.43,3.8,240,Melaka,Bemban,2.26956646,102.337068
+8838101924c2509456359c4b0debd349,1stopfishing Shah Alam,Fishing & Hunting,Fishing store,59.57,4.3,90,Selangor,Shah Alam,3.06566293,101.4694756
+0c9bfb09ddf68c24c6fd108372b5c3a1,Kajang United BC (KUBC),Other Outdoor & Lawn Sports,Badminton court,62.0,3.7,120,Selangor,Kajang,2.98407717,101.8116642
+7f3dcebfcd3a8583ef275fb1e18ee231,D'Popeye Gym,Gyms & Studios,Gym,32.71,4.6,120,Kuala Lumpur,Kuala Lumpur,3.1982307,101.7258728
+8acf7f60cd41e0c62b23919fe6b1399e,Level Up Fitness Xpress Kuala Terengganu,Gyms & Studios,Gym,52.0,4.3,150,Terengganu,Kuala Terengganu,5.33007459,103.1321494
+d98a938cb15048fcb5da92a198a64c1b,Impian Golf & Country Club,Golf & Driving Ranges,Golf course,69.83,4.1,240,Selangor,Kajang,3.01997237,101.7951577
+ba06c90998f2c1ab7a3a11bc26c158d9,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,53.14,4.0,45,Kedah,Sungai Petani,5.63924962,100.4804607
+e9ac0a5a59415d51c50d678ab2e3f1a1,Muscle Construct Gym,Gyms & Studios,Gym,43.14,4.7,120,Kedah,Sungai Petani,5.67125659,100.5061385
+ed515534b8fa359375d3aae6c58ad478,SEVEN STAR GYM GELUGOR,Gyms & Studios,Gym,56.71,4.5,90,Pulau Pinang,Gelugor,5.36764076,100.3075327
+e23e100a6aaaa6702f4f25a6bfda06ff,Shah Alam Badminton Centre,Recreation Centers,Sports complex,58.0,4.1,150,Selangor,Shah Alam,3.06484655,101.5236127
+46eadbf550b6b8ecf9818518ad3faa62,Kompleks Sukan USM,Recreation Centers,Sports complex,43.14,4.4,90,Pulau Pinang,Gelugor,5.35742652,100.305751
+dc31577e9992e2a2aa3100617283ac94,Winning Futsal,Recreation Centers,Sports complex,31.57,4.2,120,Unknown,Simpang,4.84416896,100.6938321
+9bdef5a74b1b352b94ca7eeb71670745,Cyberjaya Paintball Park,Paintball & Laser,Paintball center,43.29,4.5,240,Selangor,Cyberjaya,2.93937482,101.6420006
+154416d341b58a7e64747879a809e385,Ultimate Sporthaus,Recreation Centers,Sports complex,27.29,4.1,150,Negeri Sembilan,Nilai,2.82208237,101.7881566
+0b72ada6ad9dd183a935e07c5a5b7d65,Leonian Malaysia Sdn Bhd (HQ),Golf & Driving Ranges,Golf shop,55.0,4.8,240,Selangor,Shah Alam,3.10746229,101.542724
+09a5dd5cb2677026dd446a62c4fbf5a9,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,49.57,4.7,25,Kedah,Sungai Petani,5.60904536,100.4800673
+3af46977f7bcc6ef60aacc0189f43526,Monarchy MMA | Bangsar Branch,Martial Arts & Dojos,Martial arts school,47.0,4.8,120,Kuala Lumpur,Kuala Lumpur,3.13150575,101.6692439
+d9d2547b6584fb643b00d3c9657a5b8a,Blue Water,Fishing & Hunting,Fishing store,54.57,4.4,45,Johor,Johor Bahru,1.48217583,103.7720685
+10ba322c7791558df7be322ed0f6066d,Villain Barbell Club,Gyms & Studios,Gym,47.86,4.6,150,Selangor,Petaling Jaya,3.15439066,101.5915773
+508934db6e8d339614fad0473d5ee026,Kompleks Sukan PKNS,Recreation Centers,Sports complex,30.29,4.3,180,Selangor,Petaling Jaya,3.09452326,101.5984209
+6a8e0d4e4651c978988f283f11206038,FitLab Studio & Gym,Gyms & Studios,Gym,27.0,4.8,240,Negeri Sembilan,Seremban,2.71700391,101.9225493
+00549b69bff83478547b3074e15fc4af,USJ 23 Badminton Court,Other Outdoor & Lawn Sports,Badminton court,32.0,3.8,150,Selangor,Subang Jaya,3.0248806,101.5859105
+0486373354b6a45906ac3960dc8557a1,Bangi Golf Resort,Golf & Driving Ranges,Golf course,29.71,4.1,240,Selangor,Bandar Baru Bangi,2.95725523,101.7623918
+b79ca9160724f20045c8dcad0f68c784,Ponderosa Golf & Country Resort,Golf & Driving Ranges,Golf course,69.57,4.1,180,Johor,Johor Bahru,1.51294197,103.781593
+a38fce8508a74c909a7e1593644e1c6d,Tun Razak National Tennis Centre - Jalan Duta,Racquet & Club Sports,Tennis court,65.86,4.4,180,Kuala Lumpur,Kuala Lumpur,3.17427522,101.6739563
+d2c41250c49c1c90e1ad304978a77f8f,Kungfu Dojo Sabah,Gyms & Studios,Gym,34.67,4.8,240,Sabah,Kota Kinabalu,5.96807883,116.0814007
+b049b8acbed529f675d899be583a91f1,Hulu Langat Fishing Resort & Restaurant,Fishing & Hunting,Fishing pond,14.71,4.2,240,Selangor,Hulu Langat,3.14066171,101.8278156
+26c138cdc9c8830dac9ce51504467cce,Hasya Joran,Fishing & Hunting,Fishing store,51.14,4.0,25,Selangor,Seri Kembangan,2.98925766,101.6688928
+4bc5d609b1bceba24776e40903a1dcba,Heartcore Angler,Fishing & Hunting,Fishing store,53.17,4.7,60,Selangor,Bandar Baru Bangi,2.93159227,101.7624518
+213c4872bfa17a04f31efc53512388b4,Level Up Fitness Xpress BDC (24-Hour Gym),Gyms & Studios,Gym,55.67,4.2,90,Sarawak,Kuching,1.50696777,110.3581837
+1646f51da49daf7386fda5dbe7283efc,FOR U FITNESS,Gyms & Studios,Gym,50.14,4.6,150,Kedah,Changlun,6.43573133,100.4383695
+1dba545a7705cf6b82a32bbacf07f430,Kota Damansara Driving Range,Golf & Driving Ranges,Golf driving range,51.0,4.0,150,Selangor,Petaling Jaya,3.15071293,101.5934805
+b14507c495b8ea90ba3d59a79e6fc4f3,Brader Rosly Island Hopping,Water & Aquatic Sports,SCUBA tour agency,49.14,4.4,120,Kedah,Langkawi,6.31664974,99.84838898
+2b42010ace75b5fb5805388c188329b8,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,64.29,4.2,150,Johor,Mersing,2.43073846,103.8306042
+8eebaffc40bd120acdedd9f071b96940,Patikang Futsal Club,Ball Sports,Futsal court,48.57,4.8,60,Sabah,Keningau,5.34644481,116.1236172
+78b34a5a642f412c6c1e7ea211070786,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,56.57,4.2,30,Johor,Masai,1.49925353,103.8135113
+85eacb59503eba8119a6c84f5e664dec,X Park Sendayan,Recreation Centers,Recreation center,24.14,4.4,120,Negeri Sembilan,Siliau,2.67631034,101.8611204
+acd66baabf4bf4cc5a5ad8337e0ae30f,Infinity Gym Fitness,Gyms & Studios,Gym,39.71,4.7,60,Kedah,Kulim,5.38783254,100.5581362
+d2171320dfb9d5e07d6b9508c6088e8a,OUG Shuttle Bug Sports Centre,Other Outdoor & Lawn Sports,Badminton court,22.0,4.1,45,Kuala Lumpur,Kuala Lumpur,3.07387512,101.6703292
+5255c32401d6eec322ee90ba18d26abe,DR Y & S FITNESS CENTRE KK,Gyms & Studios,Fitness center,60.0,4.9,150,Selangor,Shah Alam,2.99051414,101.5443476
+8817c32286326476c3bf4ec48eb0f497,Kolam Pancing KMK,Fishing & Hunting,Fishing pond,60.17,4.2,240,Kedah,Sik,5.78210063,100.6834946
+4a058ffda183e839b2036700016c85f9,EXCELL GYM FITNESS CENTER LARKIN IDAMAN,Gyms & Studios,Gym,46.83,4.4,180,Johor,Johor Bahru,1.49438275,103.7514088
+5a6864f565e9b67e839a08a47701eaa2,Aurora Studio,Gyms & Studios,Gym,66.67,4.7,90,Selangor,Sungai Buloh,3.22655457,101.5644419
+8bf1b953a79038b13812bcf916e6ac5a,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,55.0,4.2,30,Sarawak,Kuching,1.47266426,110.3255974
+6d5574b6349add37b3a3fb143d6c934c,U-Fitness Gym Centre,Gyms & Studios,Gym,50.0,4.6,120,Johor,Johor Bahru,1.53272194,103.7917555
+900cb5abf5d1e24a481b6705d5296ee9,BELIEVE FITNESS ATIVO PLAZA,Gyms & Studios,Gym,30.86,4.0,180,Kuala Lumpur,Kuala Lumpur,3.19672278,101.6135805
+ce0024ca0acdb4003b303737048c34b5,Elements Badminton Court,Recreation Centers,Sports complex,41.0,4.3,150,Selangor,Subang Jaya,3.04725239,101.5623912
+a9fd8fce37c96fd57af4965ca9fd3857,Gym Story Fitness Centre,Gyms & Studios,Gym,39.29,4.7,120,Johor,Johor Bahru,1.56271513,103.7317499
+1e792444015eb370a66f677e0e73b190,Futsal Kg.melayu Subang,Ball Sports,Futsal court,22.29,3.9,150,Selangor,Shah Alam,3.14480527,101.5290353
+c48550b84625015ed82893b0fa0626f0,Fairview Eduresort @ Port Dickson,Other Outdoor & Lawn Sports,Outdoor activity organiser,36.57,3.8,240,Negeri Sembilan,Port Dickson,2.41831959,101.8911056
+0563ea0696922ffa0a56c63251a2757e,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,59.86,4.3,30,Kedah,Jitra,6.22848235,100.4173378
+3b14fc6d1279a97c8d6008520ccef836,Angelus Fitness Metrocity,Gyms & Studios,Gym,43.57,4.5,120,Sarawak,Kuching,1.56920957,110.3041398
+6070386cdc3f5dbbde868798ce1a9ee2,Forum Klang Badminton Centre,Other Outdoor & Lawn Sports,Badminton court,29.0,4.5,180,Selangor,Klang,3.04950964,101.4471583
+153165088d469b2c0a52d47c8ae57f54,GoFit - Central i-City Mall,Gyms & Studios,Gym,50.57,4.0,120,Selangor,Shah Alam,3.06221322,101.4792987
+7d33d8c502de30c7f78e906269370f59,Mines Driving Range,Golf & Driving Ranges,Golf driving range,29.29,3.6,150,Selangor,Seri Kembangan,3.02952641,101.7173592
+2d846cc8c565f6bcb58535ed347ea3fd,Star Gym Health Centre Kuantan,Gyms & Studios,Gym,49.29,4.5,90,Pahang,Kuantan,3.82937874,103.3253643
+a0370e07c7ca01151ed98027fe4e5445,Lavana 2 Sports Centre (Subang),Other Outdoor & Lawn Sports,Badminton court,55.43,4.3,150,Selangor,Subang Jaya,3.0427734,101.5959557
+75acbd0ab66dddea9dd756b606c3edd8,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,73.86,3.9,25,Kedah,Kulim,5.38543871,100.5552466
+22483777ad8a251a52b77a476f4c0ddd,Fitnacle Subang,Gyms & Studios,Gym,62.86,4.8,120,Selangor,Subang Jaya,3.04780112,101.5772024
+b5ef81aaafb3d9ea744e0cf140a53259,"Peak Fitness Citta Mall, Ara Damansara",Gyms & Studios,Gym,39.86,4.3,120,Selangor,Petaling Jaya,3.11296346,101.5760478
+7855e49dccc586cafbcd3ab6f76c4c6a,Kama'A Rejuvenation & Wellbeing Spa,Saunas & Spas,Spa,43.57,4.8,240,Sabah,Kota Kinabalu,5.97568192,116.0701978
+1a1414c99ef88b56a5fb9136e2e90d02,Jari Bayu Spa & Reflexology,Saunas & Spas,Spa,50.0,4.3,45,Sabah,Kota Kinabalu,5.94040992,116.0679974
+374aeceb3b29fc4c32cf297e8edcb8fb,RFC Fitness,Gyms & Studios,Gym,47.57,4.6,210,Kuala Lumpur,Kuala Lumpur,3.11903017,101.6712763
+0703422ec51f2d9eca4e9d9387d87512,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,59.86,4.4,30,Johor,Segamat District,2.50058357,102.8227553
+a93ca5d5e25e023d7db36466d7bd8225,Fitness First Gym - Setia City Mall,Gyms & Studios,Gym,42.43,3.8,120,Selangor,Shah Alam,3.10895672,101.4587613
+31dac11ace0d0c174ecf3c36047bd020,Footballhub @ Twentyfive.7,Team Sports & Fields,Soccer field,45.86,4.3,150,Selangor,Telok Panglima Garang,2.95463591,101.5498609
+698ded667d1b7250920e73e28d22c328,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,74.86,4.0,60,Sabah,Keningau,5.35755845,116.1729612
+8281f409f1d3a977ab80835e2260042e,"Hockey Stadium, Universiti Sains Malaysia",Team Sports & Fields,Hockey field,36.0,4.5,150,Pulau Pinang,Gelugor,5.35406884,100.2920123
+c919b4b4f529723d83ec67c5fc8657a3,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,54.71,4.4,30,Sarawak,Miri,4.4197226,114.0143416
+ec326b1a6edd929c6ef4a5a52f97e8eb,Futsalhub @ Sunsuria Avenue,Recreation Centers,Sports complex,29.0,4.1,150,Selangor,Petaling Jaya,3.15520937,101.5872211
+65096bdbe3943b3f846fad0689523eed,Master Badminton Club | MBC | Jalan Kuala Kangsar,Other Outdoor & Lawn Sports,Badminton court,45.14,4.4,150,Perak,Ipoh,4.63304027,101.0843335
+8d12252e7815db60b76f6adaf5fd35f7,MBPP Relau Sport Complex,Recreation Centers,Sports complex,63.0,4.4,150,Pulau Pinang,Bayan Lepas,5.34217184,100.2690101
+e9f8d3cbed0c06e6014159b64ba93e6f,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,67.0,4.1,45,Negeri Sembilan,Nilai,2.82001757,101.7917397
+5428c0978b049d2eebbff19196e09283,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,72.14,4.2,30,Melaka,Limbongan,2.20455331,102.2177919
+9c6b91b55d96e60850afca6cedcba362,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,70.14,4.2,60,Sabah,Kota Kinabalu,5.92364313,116.0959369
+ed4f4b3d3574eb990576f06313ca80e1,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,58.71,4.3,25,Kedah,Langkawi,6.32645432,99.83996233
+1022fde0038a2efd7a3254f79246723a,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,51.71,4.1,30,Pahang,Jerantut,3.93532668,102.3719665
+532988eb2870b6ecff5dd60d9d05e65c,KB Futsal Arena,Ball Sports,Futsal court,35.43,4.0,120,Kelantan,Pengkalan Chepa,6.1416009,102.3044119
+682543a4820005eb89fb187f4e8761c7,Fitness Star,Gyms & Studios,Gym,55.67,4.5,90,Perak,Sitiawan,4.22769731,100.6894411
+6780a32871bbbe7b78b5447413f9ab15,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,59.0,4.3,30,Perak,Ipoh,4.63149344,101.0825107
+0e8d7c1fa0a275391be1f0cf52fd80cf,Anytime Fitness Sunway Big Box,Gyms & Studios,Gym,29.86,4.8,150,Johor,Iskandar Puteri,1.39744781,103.6234322
+0368f1bf38e99c960edf20a4ce698352,Underground Fitness,Gyms & Studios,Gym,39.86,4.7,90,Kuala Lumpur,Kuala Lumpur,3.1976625,101.7096564
+51fde28561724b1343fa01cc258f0a8d,Hitfat,Gyms & Studios,Physical fitness program,33.33,4.9,90,Kelantan,Kota Bharu,6.09905076,102.2662189
+bd1ebc204b7b6d43c4ea8d0802b45cc1,TiJay Sports (TJS) Gymnastics Academy,Gyms & Studios,Gymnastics center,42.83,5.0,150,Selangor,Petaling Jaya,3.08853291,101.6367586
+ca80ec904264fca45ae52203eea2a971,Palm Garden Golf Club,Golf & Driving Ranges,Golf course,50.86,4.3,240,Putrajaya,Putrajaya,2.96537426,101.7141257
+bbefc7aab9771ab10f1d537841d97b70,Balakong Badminton Sports Center,Other Outdoor & Lawn Sports,Badminton court,50.86,4.3,120,Selangor,Balakong,3.02815758,101.7448209
+84b741bcd2b3b9190e5c6712dd2b877d,ZM Pro Fishing Shop- menjual peralatan memancing,Fishing & Hunting,Fishing store,53.83,4.4,90,Pulau Pinang,Bukit Mertajam,5.34465049,100.4851633
+2b3b47b614057b3675ba928abdb057e7,Proshuttle Balakong Badminton Court,Recreation Centers,Sports complex,27.14,4.2,150,Selangor,Cheras,3.03435464,101.7587025
+c493135e4196d8ac84988ccc50d13c00,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,54.43,3.7,45,Kedah,Alor Setar,6.11851776,100.3614471
+1a346c6d4aa1f0b2068af8ef9f50ee09,KSL Sports,Recreation Centers,Sports complex,34.86,4.1,150,Selangor,Puchong,2.98980567,101.6136508
+9d08ce9fb60eb8f4d74307a85daad89b,Pinnacle Fitness,Gyms & Studios,Gym,46.5,4.9,150,Kuala Lumpur,Kuala Lumpur,3.11644026,101.6651244
+d2fd83417183b6d3b604d2605f5e3bd4,Fitworx Fitness Centre @ Amcorp Mall,Gyms & Studios,Gym,38.71,4.0,90,Selangor,Petaling Jaya,3.10475038,101.644428
+97c6d1574b2f7c801cb92e729dde9f4f,MYSA Futsal & Gym,Gyms & Studios,Gym,51.43,4.3,150,Pahang,Temerloh,3.45363875,102.4025715
+6665e00ee29345ec658c7eec52903f59,Champion Badminton Courts & Pro Shop,Other Outdoor & Lawn Sports,Badminton court,52.0,4.5,150,Sarawak,Miri,4.36354321,113.9829336
+355c8d611404ee615dff102512ff5a54,TLS Fitness Center Sdn Bhd,Gyms & Studios,Gym,40.0,4.6,120,Selangor,Kajang,2.98272274,101.7799399
+4dd0a30e7b1084962fd6558783da4eae,Furious Bootcamp,Gyms & Studios,Fitness center,30.57,4.7,120,Kuala Lumpur,Cheras,3.1022322,101.7324732
+e669245e3b3b073f48b4a8101c767801,Level Up Fitness City Mall (Premium 24-Hour Gym),Gyms & Studios,Gym,67.86,4.4,120,Sabah,Kota Kinabalu,5.96113065,116.0944829
+e60667c24a5fd0d5489e7173ef745c97,MST Golf Pelangi Driving Range,Golf & Driving Ranges,Golf driving range,61.86,3.8,240,Johor,Johor Bahru,1.48277364,103.7802192
+8bc8c442ec1b2b3203f2355761c61eb2,Level Up fitness Segamat,Gyms & Studios,Gym,45.0,3.6,120,Johor,Segamat District,2.51390814,102.8204137
+3b14276ec706b716d2e3aebb648a5a70,Life Hot Yoga @ Mont Kiara,Gyms & Studios,Yoga studio,45.57,5.0,180,Kuala Lumpur,Kuala Lumpur,3.16689295,101.6492883
+408759ece1be908512bfa4e2664e6c14,Kedai Pancing Perniagaan Ewatt - Cawangan Jerteh,Fishing & Hunting,Fishing store,65.83,4.1,30,Terengganu,Jerteh,5.74217791,102.4580542
+e416b59616cb3b6da8f1788058307ee0,Champion Futsal Court,Ball Sports,Futsal court,36.0,4.3,180,Sarawak,Miri,4.36468231,113.9821103
+f3f3a3f10e245c29cf2863a240b2e312,Three Brother Ooi Sports Centre,Other Outdoor & Lawn Sports,Sports activity location,47.43,4.0,45,Kedah,Sungai Petani,5.63301959,100.4806578
+9a05e27e3f70dd4983eb42c213465841,JPS TACKLE,Fishing & Hunting,Fishing store,65.57,4.2,60,Johor,Masai,1.51983273,103.8219867
+d5337abd7dadfd2a15065e29dab527eb,Spacerubix,Recreation Centers,Sports complex,47.57,4.4,240,Selangor,Puchong,3.02099871,101.6091675
+ad9c29bb068c63121d1067fd9ea1d0ab,Seven Star gym Relau,Gyms & Studios,Fitness center,46.14,4.6,150,Pulau Pinang,Bayan Lepas,5.33187281,100.2744762
+c3b18ff0d886ebf3788f9f2dc50415f7,First Traxx Ski Snowboard,Gyms & Studios,Gym,42.4,3.8,90,Selangor,Petaling Jaya,3.11606911,101.6369769
+099d73f128fc0e008b0d0d369448f8fb,Air Force Recreation Club,Golf & Driving Ranges,Golf course,63.14,4.2,240,Selangor,Shah Alam,3.12506181,101.5343846
+baac740185bdc77416728c1964ede286,Jump Street Asia (Kuala Lumpur),Recreation Centers,Recreation center,54.33,4.6,210,Selangor,Petaling Jaya,3.11717672,101.6314565
+0457dbc589104f658d97d64fc337b069,Level Up Fitness Xpress SkyArena (24-Hour Gym),Gyms & Studios,Gym,44.67,4.2,150,Sabah,Kota Kinabalu,5.9367213,116.0807578
+aa8293c6d05e5a26d4e55d00e57a2ed3,Sports Prima Sdn Bhd,Ball Sports,Futsal court,36.0,4.2,150,Johor,Johor Bahru,1.52896628,103.7571705
+92f974cbb1493fff5ee6d37842646cc5,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,59.86,4.1,25,Melaka,Malacca,2.20168211,102.2706013
+8f8932ab19a71fabb17537078ff22917,Wela Trading,Fishing & Hunting,Fishing store,67.83,4.8,25,Kelantan,Kota Bharu,5.92693047,102.2427342
+0c9f84fc1e1c14182d2280ec37119c26,Prima Badminton Centre,Other Outdoor & Lawn Sports,Badminton court,37.86,4.2,180,Selangor,Puchong,2.98347181,101.5872847
+11bc004b141fc8b77408ce7c4d05806c,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,61.86,4.1,30,Perak,Ayer Tawar,4.29452754,100.7511035
+47e0e1942e7a5897df571263bd651e4f,Youth and Sports Complex of Johor,Recreation Centers,Sports complex,24.14,4.1,210,Johor,Johor Bahru,1.49597522,103.7473293
+3be5c9ff442996b784001d28394a7bab,Anytime Fitness Sunway Geo,Gyms & Studios,Gym,45.29,3.6,120,Selangor,Subang Jaya,3.06518347,101.6068444
+03cac38c18a90efd8956a169bee3167c,FitClub 24-Hour Gym,Gyms & Studios,Gym,26.57,4.5,120,Selangor,Shah Alam,2.99855152,101.5234687
+2890e0523fe7ce5a0a1a16e133791b9c,MST Golf Outlet Store Kelana Parkview,Golf & Driving Ranges,Golf shop,49.57,3.9,90,Selangor,Petaling Jaya,3.10110434,101.5966562
+e0a5ab7608408f307e5d2ba3d98bc3c6,Anytime Fitness High Park Suite Kelana Jaya,Gyms & Studios,Gym,24.14,4.7,120,Selangor,Petaling Jaya,3.1017483,101.5963598
+69e8538941afc573740a348bf8a48abb,Anytime Fitness,Gyms & Studios,Gym,29.86,4.1,120,Selangor,Subang Jaya,3.07796938,101.5839645
+b410206ffcc8cdf1e5fb90c3e7550145,Michael's Badminton Academy @ Port Dickson,Other Outdoor & Lawn Sports,Badminton court,43.57,3.7,180,Negeri Sembilan,Port Dickson,2.56024511,101.8037787
+b84093ffdd493297445f4c235dc68f6a,Fitness by Platinum Pro Gym,Gyms & Studios,Gym,32.71,4.2,60,Selangor,Selangor,3.15315632,101.7727169
+81e1c9bab35b2661071736821bfec374,XZone Futsal Center,Gyms & Studios,Gym,20.29,4.7,120,Terengganu,Kuala Dungun,4.71755739,103.4168934
+3f3a8bb5cb8af7ab932765d07793e429,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,61.14,4.6,45,Sarawak,Simanggang,1.23404054,111.4615859
+b3ed91aed6add4777c2db3d670a9dfef,Ruat Derhaka,Fishing & Hunting,Fishing store,43.71,4.8,60,Johor,Pasir Gudang,1.43971034,103.9302699
+98e351ed8a563cf0833da06f6fafb461,Zinc Fishing Tackle Sdn Bhd,Fishing & Hunting,Fishing store,62.33,4.5,45,Kuala Lumpur,Kuala Lumpur,3.07270098,101.6499147
+61396eb9c40dab42b2a65381e44ad5c9,Burning Jack Fitness Studio,Gyms & Studios,Gym,27.71,4.5,150,Selangor,Kajang,3.07679213,101.7551759
+03220a715f0e3eb0c422ab23b2d3c981,Kolam Pancing Udang RIINFA Hulu Langat,Fishing & Hunting,Prawn fishing,50.83,4.3,240,Selangor,Hulu Langat,3.0956406,101.7987346
+3fb1be952668245a68ca58c74c9a7072,SuperPark Malaysia,Recreation Centers,Indoor playground,61.86,4.8,45,Kuala Lumpur,Kuala Lumpur,3.15917284,101.7104117
+ef15024b1368fc45bbd32faed66c02e2,The Iron Gym,Gyms & Studios,Gym,34.71,4.0,60,Selangor,Shah Alam,3.07638741,101.4861346
+d4944817a39c96043494c43064721d13,Anytime Fitness Shaftsbury Putrajaya,Gyms & Studios,Gym,34.43,4.7,120,Putrajaya,Putrajaya,2.94014591,101.7107498
+d5ff5c49c85557344cdf9d1755d6b966,Setia Alam Badminton Arena,Team Sports & Fields,Badminton complex,39.71,4.4,150,Selangor,Shah Alam,3.10457918,101.4750634
+7a2b4cc95599b914d242e14e6070af78,Chop Kim Tong Hoe,Fishing & Hunting,Fishing store,64.0,4.2,45,Selangor,Tanjung Karang,3.4230625,101.1810207
+66f18181a67f90bac97b5f074824b9a6,Coliseum Fitness,Gyms & Studios,Gym,60.57,4.9,120,Selangor,Petaling Jaya,3.15025517,101.5886105
+6b0cd4911274ad5d26b69da32a72df44,"Savage Gears Gym (Taman SEA, PJ)",Gyms & Studios,Gym,47.86,4.9,150,Selangor,Petaling Jaya,3.11705931,101.6110626
+2b4228d298bdcb8c32c6db58a7da0500,High Reps Gym & Fitness,Gyms & Studios,Gym,38.17,4.6,120,Pulau Pinang,Bayan Lepas,5.31960219,100.2671668
+fb7b97029c2acee0ac460706de125136,Cobra Gym Express Sg Udang Klang 24 Hour Fitness,Gyms & Studios,Gym,44.0,4.4,60,Selangor,Klang,3.04083442,101.4229428
+b8769bcf89d5ee214399956d598aa01e,Celebrity Fitness Gym - Bangsar Village 2,Gyms & Studios,Gym,56.71,3.8,150,Kuala Lumpur,Kuala Lumpur,3.13033197,101.6688693
+3ac16cfb4252f00c307b8a2d95481b1e,Super Sports Badminton,Other Outdoor & Lawn Sports,Badminton court,32.29,4.0,180,Johor,Johor Bahru,1.52664556,103.7223184
+a896cd8d4b25dbd2ef5a652228a099b6,Futsal Complex Presint 18,Recreation Centers,Sports complex,38.86,4.2,120,Putrajaya,Putrajaya,2.91787125,101.6959962
+68f1a9c97dbe7d8c1a965509517e6d41,Fitness First Gym - The Curve,Gyms & Studios,Gym,49.14,3.9,150,Selangor,Petaling Jaya,3.15763693,101.6076787
+a21c3c3cf89786c78b560286813dfee8,Tanjong Puteri Golf B/C course,Golf & Driving Ranges,Golf course,38.29,4.0,90,Johor,Pasir Gudang,1.44023058,103.9517202
+975333a4063fbdcde0cb491c1da4e601,CATS Fitness Gym (CFG),Gyms & Studios,Gym,48.29,3.7,150,Kedah,Alor Setar,6.09842469,100.36146
+57bf55f1e315cc302b78b95b3f39efa0,Ace Tennis Academy (M) Sdn. Bhd.,Racquet & Club Sports,Tennis instructor,39.0,4.8,210,Selangor,Petaling Jaya,3.11478869,101.6362939
+bb7b6572d84aa44109daefdc37719bd0,De X Gym Fitness & Studio,Gyms & Studios,Gym,38.29,4.2,150,Sarawak,Kota Samarahan,1.47037774,110.4162243
+381a3b331aeb483ebbf3bf45e0065d9e,Kelab Sosial Dan Rekreasi Lembaga Pelabuhan Kelang,Recreation Centers,Sports complex,22.14,4.3,180,Selangor,Port Klang,2.9985286,101.3912448
+87eaa9221c1d743bf279ddb778ae8734,LifenFitness TTDI,Gyms & Studios,Gym,33.29,4.9,120,Kuala Lumpur,Kuala Lumpur,3.13945129,101.6275968
+1463b71c47a7d5ff6c5b39bef19478a5,Kolam Pancing Udang Harimau GP,Recreation Centers,Recreation center,70.67,3.9,210,Selangor,Shah Alam,2.9731718,101.5277572
+84aa96a55aeea229873adc26d216f9b9,FireFit - Batai Village | Fire Station 1,Gyms & Studios,Gym,34.71,4.7,120,Kuala Lumpur,Kuala Lumpur,3.14917289,101.6589154
+ff035b215c972c61ccfea8b6f0d862bb,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,64.29,4.1,45,Pahang,Kuantan,3.82560475,103.3329415
+2ed3fe10ab6980f483260bd8c22649d0,House Of Champions MY,Gyms & Studios,Gym,37.86,4.7,150,Selangor,Subang Jaya,3.04273953,101.5966857
+6817f122661b921d257e00878408f30e,IGFA Fishing Sports Enterprise,Fishing & Hunting,Fishing store,56.17,4.4,90,Selangor,Ampang Jaya,3.12978745,101.7625666
+13146e255e3ef762dbba54e481ed5249,Yee Sport Fishing,Fishing & Hunting,Fishing store,50.5,4.2,30,Selangor,Rawang,3.32652872,101.5783047
+39080530a8bd7a97c72481676ad570c6,Padang Bola Sepak UiTM Seremban,Ball Sports,Football Field,47.43,4.3,180,Negeri Sembilan,Seremban,2.67011038,101.9322068
+544d1ab4874477eaeae58d2ce2e522d0,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,68.86,4.2,210,Kedah,Sungai Petani,5.67132798,100.5061475
+771f92ef9ce10111884f50f3485f34ec,Celebrity Fitness Gym - Sunway Pyramid,Gyms & Studios,Gym,46.71,3.5,120,Selangor,Petaling Jaya,3.07190237,101.6047696
+b0926721c7ba2343ba66dd69b4e5e198,Fitness Score 24/7 Gym,Gyms & Studios,Gym,26.0,4.8,120,Selangor,Telok Panglima Garang,2.9467315,101.5402092
+4fe19a60f40a459613069f9fc5273bb4,Anytime Fitness PJ33,Gyms & Studios,Gym,34.29,3.7,150,Selangor,Petaling Jaya,3.11077792,101.6347084
+bc8dd639e4d13d82fbb97dc09dde494e,Best Bola-Bola Sport Centre,Ball Sports,Futsal court,30.43,4.1,150,Pulau Pinang,Butterworth,5.42031422,100.3812729
+3ddecb3afd02a509a9beb684ad68ecfd,Maple Gold Recreation Center,Recreation Centers,Recreation center,41.43,4.1,210,Pulau Pinang,George Town,5.42562682,100.3205754
+24f5a3fd6b247a74b1be9e358236974f,89 Arena Klang,Recreation Centers,Sports complex,38.14,4.2,150,Selangor,Klang,3.01909641,101.4555483
+7158d9e206435389836457bdc96e9c1d,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,58.43,4.3,45,Kelantan,Kota Bharu,6.08686867,102.2357462
+69d07b6854e6ba6dcd3894f688a30bd7,R7 Futsal Centre,Ball Sports,Futsal court,26.86,4.2,180,Perlis,Kangar,6.45950883,100.248786
+2a90507bd7ff88e2e084ffcf004b61db,Pusat Bina Bodytalk Gym & Sauna,Gyms & Studios,Gym,54.57,3.5,120,Perak,Tanjong Malim,3.6855729,101.5259007
+d51ad1d6d3633d2c1fda0dc27165f186,Siong Fishing Tackle,Fishing & Hunting,Fishing store,49.57,4.6,25,Selangor,Bestari Jaya,3.37597126,101.4065438
+1c34fb3752659e4cd9fb22dfeb304f61,Bubble Sports Complex Cheras,Recreation Centers,Sports complex,48.86,4.2,150,Selangor,Cheras,3.09083729,101.7600904
+501800620ca0c1538427e75ec13ed02f,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,54.14,4.0,25,Terengganu,Kuala Terengganu,5.32041695,103.1266159
+a4d1a59157cb839e5fa9545b2045e126,Seven Star Gym Batu Lancang,Gyms & Studios,Gym,24.86,4.9,30,Pulau Pinang,George Town,5.3928404,100.3037313
+ba94c1fdfce8222954b152bc193891eb,Real Fishing Tackle,Fishing & Hunting,Bait shop,62.17,4.1,90,Pahang,Kuantan,3.81168832,103.3264783
+d87cfb6f77bb9ed68c98211bce92c506,Verticale Malaysia Sdn Bhd,Gyms & Studios,Rock climbing,57.0,4.8,120,Selangor,Batu Caves,3.24366554,101.6941562
+56cb4003db95b45ef69e7d8930b7aab8,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,66.57,4.5,30,Johor,Kluang,2.02223519,103.3088275
+95fe2640cea67cf38c3337d4af217042,Palm Resort Golf & Country Club,Golf & Driving Ranges,Golf course,66.0,4.2,240,Johor,Senai,1.65162163,103.650933
+ddba4a934095ba10a9ec5c0bdbbb94c5,Andalas Sports Complex,Recreation Centers,Sports complex,38.43,4.1,150,Selangor,Klang,3.0148994,101.4481704
+62291da6275243fde8d92808b5963691,Celebrity Fitness Gym - Bukit Rimau,Gyms & Studios,Gym,36.57,4.2,150,Selangor,Shah Alam,2.99892272,101.5258767
+a6d38ca75d99e5dc9dd17d34e2b40b50,Kedai Pancing Marang Tackle Ent,Fishing & Hunting,Fishing store,49.0,4.4,30,Terengganu,Marang,5.21312982,103.2016809
+21999cd748aef06037d9bc28919bb0ad,KakiGym Kajang,Gyms & Studios,Gym,44.5,4.4,120,Selangor,Kajang,3.00617089,101.8028986
+cab610e7926d709bf78ae9525085a159,Olympia Badminton Arena,Team Sports & Fields,Badminton complex,46.57,4.4,150,Sabah,Kota Kinabalu,5.9968105,116.1201556
+df7157dc79a5e9b6a116919a8ebdb382,Revelation Republic,Gyms & Studios,Gym,50.17,4.8,120,Selangor,Petaling Jaya,3.11698196,101.6109367
+bdf0ee01ae2b4aae5e5ef884f957da60,Ranau Borneo Paragliding,Recreation Centers,Recreation center,59.71,4.7,120,Sabah,Ranau,5.99246626,116.6876039
+63629a07fe805fd9330ba00601c540f8,Java And Fitness,Gyms & Studios,Gym,38.43,4.2,120,Sarawak,Kuching,1.53181531,110.3808561
+4555d80fee464bb4cea2def741998de2,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,70.86,4.4,30,Negeri Sembilan,Port Dickson,2.57013015,101.8277575
+8f4ffedd94555a493fc5faba0b69dd95,Kolam Pancing Udang Galah Batu 8,Fishing & Hunting,Fishing pond,51.14,4.4,240,Kedah,Padang Serai,5.47007184,100.5416821
+0bb2f71aef03853aa4edd756142e99b1,Chendering Futsal,Recreation Centers,Sports complex,37.43,4.2,240,Pahang,Kuantan,3.79154916,103.2500137
+8914f989e86a70bdcf237a07941e877a,Telok Tongkah Enterprise,Fishing & Hunting,Bait shop,52.86,3.9,210,Selangor,Banting,2.76085554,101.4360452
+32656cdf56b4db8e9e6dfd4f12a7218b,SS2 Fishing Fever Angler,Fishing & Hunting,Fishing store,45.17,4.9,90,Selangor,Petaling Jaya,3.12214857,101.6245506
+7e3ae06a161b58e1f76d29fcb64b3236,Staffield Country Resort Bhd,Golf & Driving Ranges,Golf course,65.29,4.1,240,Negeri Sembilan,Mantin,2.8587502,101.8588098
+31cba111a76db4b87bd1ff4c98d90ae3,Project Rock Climbing Gym,Gyms & Studios,Rock climbing gym,58.71,4.7,120,Pulau Pinang,George Town,5.43696212,100.3063193
+ab85761a4745b03edd9e532ab8f697bc,KHTP Sports Complex,Recreation Centers,Sports complex,28.0,4.2,120,Kedah,Kulim,5.42322955,100.5746548
+f198f0e098f05d49ad80aa806631729c,Usan Trading Company,Fishing & Hunting,Fishing store,62.86,4.1,25,Selangor,Kapar,3.13759993,101.3725466
+b129b4f8dc6293c3d3a06b02d98132e0,DMS Sports Centre,Recreation Centers,Sports complex,30.0,4.3,180,Selangor,Beranang,2.91703819,101.8615668
+41976b69572a2463f72ef5de637ce780,Hup Lee Fishing Tackle,Fishing & Hunting,Bait shop,82.83,4.5,45,Johor,Kahang,2.21351142,103.5375745
+3e43f53f15fa526c56ebe6f56abf1458,Kolam Pancing Syawal,Fishing & Hunting,Fishing pond,21.0,3.9,240,Johor,Masai,1.47099461,103.8567277
+9ca72b7099dd373cf50be7ecdc49700c,SRI RAMPAI FISHING TACKLE,Fishing & Hunting,Fishing store,64.0,4.4,30,Kuala Lumpur,Kuala Lumpur,3.19468241,101.7273432
+6c44ebe5e5c12f2af7c4ccf5b5f09946,Kemaman Golf Driving Range,Golf & Driving Ranges,Golf driving range,49.71,4.0,150,Terengganu,Chukai,4.19003254,103.3899717
+ff9af745c6031204a9cca7e1078677f5,Pusat Sukan Universiti Malaya,Recreation Centers,Sports complex,63.2,4.4,240,Kuala Lumpur,Wilayah Persekutuan,3.13007644,101.6573519
+611701d3513fbbcde36a95317185c3e2,Gopi K-Mark Gym,Gyms & Studios,Gym,45.67,4.0,240,Selangor,Kajang,2.99106873,101.7796341
+61bfc1dcf0ba349e56f4adad6a03df2f,Club27fitness,Gyms & Studios,Gym,22.0,4.5,150,Johor,Johor Bahru,1.53116477,103.789538
+46b23f0a5af7ddb477dc6adf023de06c,KOA FITNESS,Gyms & Studios,Gym,30.29,4.9,210,Kuala Lumpur,Kuala Lumpur,3.1655452,101.6436634
+287c7cdb5da02cadd90f2e16f6c4184e,Carey Island Golf Club,Golf & Driving Ranges,Golf course,48.86,4.2,150,Selangor,Carey Island,2.90898251,101.354193
+5d9bedbe9c39454b9c268548d5cb9c59,Anytime Gym & Fitness,Gyms & Studios,Gym,38.43,4.7,210,Sabah,Kota Kinabalu,5.92583543,116.0897133
+ced8aab3ead74ab357ce0ef7ac774e53,Scuba Junkie,Water & Aquatic Sports,Dive shop,64.43,4.3,120,Sabah,Semporna,4.47891229,118.6110103
+025bfc2b7a0d6c8f09a0e1e5d864af9c,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,61.71,4.5,30,Perak,Tanjong Malim,3.69779042,101.51048
+1db8ba1053d99ee5085821035ee816a5,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,64.29,4.4,45,Sarawak,Bintulu,3.18764029,113.0688069
+1fac81ed937bdc46fed4223364d704b7,Hamdhy & Co.,Recreation Centers,Sports complex,28.29,4.2,120,Selangor,Banting,2.83391253,101.5951295
+beeaa6604e0a97026bc96f43dfc20ce3,BKS IYENGAR YOGASHALA,Gyms & Studios,Yoga studio,54.29,4.7,180,Kuala Lumpur,Kuala Lumpur,3.0984081,101.6750383
+10b9baa5e0ea7191d0847574391b8e55,Galacticos de Futsal Ampang,Ball Sports,Futsal court,37.43,4.3,150,Selangor,Kuala Lumpur,3.10749037,101.7490203
+2ece785307de58ed33e973ca04c46a40,Active Hydro Control Sdn Bhd,Ball Sports,Tennis,58.8,4.3,240,Selangor,Shah Alam,3.05586434,101.5073069
+e59fa4947f92a0f13006864f58d823ba,Anytime Fitness Bandar Utama (Centrepoint),Gyms & Studios,Gym,30.86,4.5,150,Selangor,Petaling Jaya,3.1381661,101.6078582
+beb2bff352e8fb022a78775663f83e00,Grand Fitness,Gyms & Studios,Gym,39.57,4.2,90,Pulau Pinang,Bukit Mertajam,5.34361358,100.4340132
+dcaf38b4ad2bc01b10bd40d264d34160,DEWAN SERBA GUNA KAMPUNG SRI FAJAR,Other Outdoor & Lawn Sports,Badminton court,44.29,4.2,150,Pahang,Gambang,3.71701182,103.1283629
+cd76be04a3d6c6f24f0f299f54882cc0,KB | Kwok Bao | 國寶 Badminton Court,Other Outdoor & Lawn Sports,Badminton court,39.14,4.3,150,Perak,Ipoh,4.57551035,101.0552206
+183427d2aca34054c240dfd691767f68,Heng Fishing Tackle,Fishing & Hunting,Fishing store,36.83,4.2,150,Johor,Ulu Tiram,1.60058319,103.8167538
+e64195812aab6bb82c8363aaa9fa3586,"Peak Fitness Gurney Plaza, Penang",Gyms & Studios,Gym,44.0,4.4,90,Pulau Pinang,George Town,5.43804814,100.3073108
+49a594293f84e45f4f6f5fab9a890087,Senwell Fishing Park,Fishing & Hunting,Fishing pond,41.71,4.4,240,Perak,Kamunting,4.92009532,100.7378752
+030ba72ac3330b338c207a726cb004f2,APACS BADMINTON CENTRE,Other Outdoor & Lawn Sports,Badminton court,50.29,4.3,150,Johor,Muar,2.03388276,102.5697844
+ba0c5d12036c2f12561d37ac560b8ed7,Ewako MMA,Gyms & Studios,Gym,51.29,4.5,45,Sabah,Kota Kinabalu,6.03147946,116.1324404
+86fc455d7fa162ee7909e70ae92ed825,EZ Blast Gym,Gyms & Studios,Gym,45.86,4.2,150,Selangor,Batu Caves,3.23942037,101.6978409
+383059fc5f938abc21dc74dc82225207,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,66.29,4.2,45,Terengganu,Chukai,4.5156931,103.4423747
+2e3b26d42366bb0843d99c15133fe5bb,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,11.43,4.2,45,Selangor,Shah Alam,3.01003694,101.5561589
+65a007d08aba42637974b9760d83ee96,Burly Gym Fitness Centre,Gyms & Studios,Gym,44.0,4.6,150,Johor,Muar,2.0484145,102.5839853
+17dcf6853faf22d6644a4fb382a06557,关丹建造行武术醒狮团,Gyms & Studios,Gym,31.14,4.7,120,Perlis,Kuantan,3.80065555,103.3122865
+f3461e804dd3be11cfe38f49a6ba33a3,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,52.71,4.1,30,Pulau Pinang,Bayan Lepas,5.3315273,100.2945091
+ba4524af7fe8c24edf6d5b82de22d0d4,One Badminton Academy,Other Outdoor & Lawn Sports,Badminton court,52.43,4.2,150,Kuala Lumpur,Kuala Lumpur,3.20537487,101.6496817
+5e5b38a10f2ae597a3ff8956154441c2,Supersharkz Swim School @KotaDamansara,Water & Aquatic Sports,Swimming instructor,36.83,4.5,90,Selangor,Petaling Jaya,3.15580077,101.5653017
+4332cb2e0b8def6ff4a989f98f4257d3,Tanjong Puteri Golf and Resort,Golf & Driving Ranges,Golf course,61.57,4.1,240,Johor,Pasir Gudang,1.44184798,103.9376466
+1a1ec47ba4e68f2f73991b5856b40686,Just in Sports Centre,Other Outdoor & Lawn Sports,Badminton court,42.43,4.4,150,Johor,Johor Bahru,1.53081251,103.8145297
+d7ef1f6bec4fd45545b7865f83184f84,Celebrity Fitness Gym - Klang Parade,Gyms & Studios,Gym,58.57,3.5,150,Selangor,Klang,3.06379239,101.4513917
+20d290098c8eae42c8f21d0b3b9bd357,Ozone Fitness,Gyms & Studios,Gym,29.0,4.9,150,Selangor,Petaling Jaya,3.09531495,101.6290191
+6bbad151cb4b0d0d8cb7e5067d972074,Dynamic Gym & Fitness Centre,Gyms & Studios,Gym,47.86,4.3,90,Sarawak,Kuching,1.51735964,110.3239098
+0a2e90defc1692f4696573b89a4d8938,Arena Jubli bangi,Team Sports & Fields,Soccer field,24.57,4.5,180,Selangor,Bandar Baru Bangi,2.95610498,101.7751448
+69842a2e44cb084644f0913421677592,D'Star Arena Complex,Recreation Centers,Sports complex,23.86,3.4,180,Selangor,Ampang Jaya,3.14041395,101.7785401
+1a0a1d1193c965916f269069d9225b54,Journey Indoor Cycling Studio,Gyms & Studios,Gym,68.86,4.7,120,Kuala Lumpur,Kuala Lumpur,3.15156666,101.6612472
+83a568aa30cb085250c9b95c766027da,Sungai Chua Food & Sports Centre,Recreation Centers,Sports complex,55.86,3.6,90,Selangor,Kajang,2.98959352,101.7769145
+1dde3b8cf99402896d28027ad3780547,Anytime Fitness Seksyen 9 Shah Alam,Gyms & Studios,Gym,32.71,4.6,120,Selangor,Shah Alam,3.08579217,101.5211465
+e9d57fc9561ebb40caecdfd452162e7c,Lavana Sports Centre,Recreation Centers,Sports complex,50.0,4.2,150,Kuala Lumpur,Kuala Lumpur,3.2022259,101.7157882
+af191da6b0314e17d9407314266e98e0,Hyperflex Fitness,Gyms & Studios,Gym,45.29,4.3,150,Selangor,Batu Caves,3.22855657,101.6952397
+f8fca5b5668a333a382947f05e78cf99,DO ARENA 163,Ball Sports,Futsal court,61.14,4.1,90,Kuala Lumpur,Kuala Lumpur,3.16651837,101.6492236
+aeeb9258651b5f35dfc72f92b6d25540,The Little Gym of Petaling Jaya,Gyms & Studios,Gym,44.67,4.9,90,Selangor,Selangor,3.1580029,101.6094486
+01fd260a51b59dfe4e365501b94664cd,Kelab Golf Seri Selangor,Golf & Driving Ranges,Golf course,61.57,4.0,240,Selangor,Petaling Jaya,3.14858754,101.5884998
+8a6aabaad34e6914be0973f2796a4e9e,Synergy Fitness Puchong,Gyms & Studios,Gym,49.57,4.5,150,Selangor,Puchong,3.02252255,101.6211533
+526457c1dc470bdc564d2f6018e00d1c,Kulim Golf & Country Resort,Golf & Driving Ranges,Golf course,64.29,3.9,240,Kedah,Kulim,5.40478495,100.5810133
+912d5aeefaed0155b26e891557420ff6,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,49.29,4.1,45,Pulau Pinang,Kepala Batas,5.51636868,100.4448225
+5aa1282704364775688a1764d2f6791a,Anytime Fitness Nexis,Gyms & Studios,Gym,34.57,3.7,120,Selangor,Petaling Jaya,3.15005824,101.5926694
+970931d3f791b9ff2f344cb8ffe899cb,Kota Seriemas Golf & Country Club,Golf & Driving Ranges,Public golf course,48.71,4.4,240,Negeri Sembilan,Nilai,2.7778767,101.7629092
+8ee8ac15d3ea26f405a49ba7b041ec44,TCE Tackles Bukit Indah,Fishing & Hunting,Fishing store,66.71,3.8,30,Johor,Johor Bahru,1.46844584,103.6513663
+1fa432899f4aac8340cc66713286d188,FLYPROJECT - DC Mall,Gyms & Studios,Gym,50.0,4.4,210,Kuala Lumpur,Kuala Lumpur,3.14620756,101.6594308
+1ee3bd9e37650053d0ca79c2367f778a,Fitworx Fitness Centre @ Bukit Jelutong,Gyms & Studios,Gym,39.86,4.5,150,Selangor,Shah Alam,3.11585163,101.526377
+4c52270ca3f22754d649438cba6f0f30,Kambiz Warriors Gym,Martial Arts & Dojos,Martial arts school,61.43,4.9,120,Selangor,Ampang Jaya,3.15853958,101.7490636
+d78aaf1bd7d22a28112a0c94d98fbca1,Angelus Fitness Stapok,Gyms & Studios,Fitness center,51.71,3.9,90,Sarawak,Kuching,1.52372018,110.3108138
+8641457c96a069c01a84c956b8e7b973,Ultimate Gym - serious fitness,Gyms & Studios,Gym,51.17,4.9,240,Kuala Lumpur,Kuala Lumpur,3.19770574,101.7426957
+1177d68b23cc983d1eb1591e34b3700d,Borneo Hardcore Gym,Gyms & Studios,Gym,54.71,4.2,150,Sabah,Kota Kinabalu,6.04297895,116.1450199
+92c45217910a13fbcd789ea61bead7df,Xin Cheng Enterprise,Fishing & Hunting,Bait shop,54.57,4.6,60,Sarawak,Kuching,1.58829439,110.412342
+a67bb4a1b64a590d2ffa690b56280638,MST Golf Super Store Subang Jaya,Golf & Driving Ranges,Golf shop,60.0,4.1,60,Selangor,Subang Jaya,3.06825038,101.5943209
+42b49ed9fcb036d84c673d5db065077e,Enrich Fitness,Gyms & Studios,Gym,52.14,4.0,120,Selangor,Kajang,3.03398159,101.7741986
+26f9a6f4bf2dfe55b9e0f5164a286b09,Team Powerhouse Fitness,Gyms & Studios,Gym,54.43,4.4,150,Pulau Pinang,Tanjung Tokong,5.45043065,100.3034299
+2ebf8371ee3c35a768f8a16d236bf789,The Little Gym of Subang Jaya,Gyms & Studios,Gym,38.8,4.7,90,Selangor,Subang Jaya,3.08238128,101.5829816
+603cee458e065ea04cc92847632c130a,Bodywork Fitness Centre,Gyms & Studios,Gym,33.14,4.4,150,Perak,Ipoh,4.57651252,101.0826082
+51a95142574cee0b1741d81efa77b43f,Fitwhey Gym Malim,Gyms & Studios,Gym,30.0,4.3,120,Melaka,Malacca,2.24151248,102.2376311
+6faea2d840fbd309cafbb7de6107a740,I-Gym Fitness,Gyms & Studios,Gym,56.43,4.3,90,Sarawak,Bintulu,3.17332136,113.0366279
+927ee1cdb49999ea4cfc3b27547a6b01,Nine Three Three Fishing Tackle Shop,Fishing & Hunting,Fishing store,65.14,3.9,25,Johor,Bukit Bakri,2.04790216,102.6453597
+378f0b7e0738a181571325c16234cdf1,Fishingline Tackle,Fishing & Hunting,Fishing store,65.43,4.4,45,Johor,Johor Bahru,1.49784661,103.8113025
+d215648baae66bae137c8fc820015d4b,Camp5 Climbing Gym Paradigm,Gyms & Studios,Rock climbing gym,55.0,4.7,240,Johor,Johor Bahru,1.51554125,103.6839281
+bc1d6feabdaa9de20023aa6c32597d57,Skatepark Bukit Kiara - Jabatan Belia & Sukan WP Kuala Lumpur,Skating & Rinks,Skateboard park,52.86,4.3,240,Kuala Lumpur,Kuala Lumpur,3.14044746,101.6433126
+bdbc7fd139e9f440114b01e265d09d8c,Sinamax Badminton Court,Other Outdoor & Lawn Sports,Badminton court,26.29,3.9,150,Selangor,Batu Caves,3.24014469,101.6978152
+8847e1c9aff307e998add593c4a70be3,Sport Line Pro Fishing Shop,Fishing & Hunting,Fishing store,64.33,4.3,45,Selangor,Shah Alam,3.03068949,101.5275984
+3019818004c1e14ac8404cedfe030949,Vitesse Swim School (Seremban Swimming Lesson),Water & Aquatic Sports,Swimming instructor,36.29,4.5,90,Negeri Sembilan,Seremban,2.7018198,101.9165632
+2b5b91b56beebd3af4a3c0346957b499,Permata Gym Resources,Gyms & Studios,Gym,37.43,4.4,90,Selangor,Klang,2.97981047,101.4970387
+1736c2b2e0fd97028260dc93f93cab9f,52 Forest Sauna & Massage,Saunas & Spas,Sauna,58.83,3.8,210,Kuala Lumpur,Kuala Lumpur,3.17549649,101.6936693
+307330e40d22a05b22d15b69145a5a27,Kolam Air Panas La ( La Hot Springs),Recreation Centers,Recreation center,30.71,4.2,240,Terengganu,Jerteh,5.5174713,102.5315925
+149ba4307fcd9716750866ae1873c8bb,Celebrity Fitness Gym - Main Place,Gyms & Studios,Gym,54.14,4.0,120,Selangor,Subang Jaya,3.02655433,101.5787164
+651a8df33152affea7bb5f455ef5bafa,Puchong Sport Center,Other Outdoor & Lawn Sports,Badminton court,27.71,4.3,150,Selangor,Puchong,2.99525243,101.6135009
+f507363ee460c1470c2054d78e9c802c,The Underdogs Strength & Conditioning,Gyms & Studios,Gym,42.5,4.7,120,Pulau Pinang,Jelutong,5.3941668,100.3215844
+21e80e298f6ef3472c779e4b03fdcab8,Fitness First Gym - IOI Mall Puchong,Gyms & Studios,Gym,45.43,3.8,120,Selangor,Puchong,3.04414837,101.6154185
+89c5f21eb4f2286f882fdbe4bdde4058,The Malacca Club,Recreation Centers,Recreation center,47.29,4.2,180,Melaka,Malacca,2.18430461,102.2552034
+5f6d63b971fee48a384b14c1fefca276,Bukit Jalil Golf & Country Resort,Golf & Driving Ranges,Golf course,52.14,3.9,180,Kuala Lumpur,Kuala Lumpur,3.05275017,101.6769207
+564c8101a8a219847c0c2adcaf5d9007,Moon Fishing Tackle,Fishing & Hunting,Fishing store,48.33,4.7,20,Selangor,Bestari Jaya,3.31436534,101.4091843
+94a65fff1fd7eabcf5624c9b559f20c7,JuaraGym,Gyms & Studios,Gym,39.43,4.4,120,Sabah,Kota Kinabalu,5.97575218,116.0701992
+38e2b995957d937751db8907d648c7d7,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,76.57,4.2,20,Kelantan,Wakaf Bharu,6.12051282,102.2048947
+b9862e988b82e7dcd61143419c90fc4a,iGP Fitness Centre,Gyms & Studios,Gym,24.57,4.2,150,Johor,Skudai,1.51479946,103.6298915
+08d71edbe3aeca426bb6ba786d67aaab,FastTrack Gym & Fitness Centre,Gyms & Studios,Gym,49.86,4.3,120,Kuala Lumpur,Kuala Lumpur,3.19494231,101.7244526
+b141d4a41193aa70f1b87f6bbc1713cd,South Kedah Chinese Recreation Club,Recreation Centers,Recreation center,28.14,3.8,120,Kedah,Kulim,5.37288063,100.5592259
+c989302722d1fe979aca22bdd43ed0dc,Rumah Rakit Pak Itam,Fishing & Hunting,Fishing pier,21.71,3.9,180,Selangor,Sungai Pelek,2.61120486,101.7025907
+bc369dbac4f0e2dd97017066efe94de3,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,65.71,4.0,30,Negeri Sembilan,Seremban,2.68950669,101.9807652
+5c3906fca91a7dcc3da2d125522c1a7e,Camp5 Climbing Gym KL Eco City,Gyms & Studios,Rock climbing gym,60.0,4.7,210,Kuala Lumpur,Kuala Lumpur,3.11996569,101.6718594
+9d5a75099fb13680a97e55c5f73b9d5e,COLOSSEUM GYM,Gyms & Studios,Gym,46.57,4.6,150,Johor,Johor Bahru,1.47560757,103.7598274
+a7a91ed50e7c283c746d635c718bc31f,X Park Sunway South Quay,Recreation Centers,Sports complex,28.0,4.1,150,Selangor,Subang Jaya,3.06001348,101.6012819
+ec42fdaf329afd0ed6f1778bf1183fe4,Fitness Arena,Gyms & Studios,Fitness center,42.83,4.4,150,Perak,Chemor,4.68616416,101.1181318
+48a902b69aae19a99c5d0814c312545a,Sunsuria-Pioneer Badminton Hall,Other Outdoor & Lawn Sports,Badminton court,41.86,4.0,150,Selangor,Petaling Jaya,3.15549724,101.5876376
+20bb6da9e3dc951b949a25f40e613e0f,Nilai Springs Golf & Country Club,Golf & Driving Ranges,Golf course,73.86,4.0,150,Negeri Sembilan,Nilai,2.8389051,101.7640005
+960126c89d3b1876f796113a342362d3,Level Up Fitness Xpress Town Square,Gyms & Studios,Gym,61.17,4.4,120,Sarawak,Bintulu,3.19310992,113.0483536
+b10d3f1f9aa3a10ab8a584abfc8ac31a,Duta Squash Court,Other Outdoor & Lawn Sports,Squash court,32.71,4.4,150,Kuala Lumpur,Kuala Lumpur,3.16937263,101.6699401
+ed920e290be139cc4be0c30a937955b9,"Gympark Fitness, Bandar Puteri",Gyms & Studios,Gym,38.0,4.8,120,Selangor,Port Klang,2.98557994,101.4635971
+87d8997134e874ce9619edb4508fe9f6,Blue Ice Skating Rink @ Paradigm Mall Johor Bahru,Skating & Rinks,Ice skating rink,52.0,4.4,180,Johor,Skudai,1.5157739,103.6828725
+221179cdd2381365e57baf43ec5739d5,Kompleks Sukan Kota Belud,Recreation Centers,Sports complex,29.57,3.9,180,Sabah,Kota Belud,6.37153649,116.4710619
+5c71168bfe045ad643e62a11f8143196,6 PAX FITNESS CENTRE JB,Gyms & Studios,Fitness center,29.71,4.9,90,Johor,Skudai,1.49190054,103.6572047
+acefcbdd7dcd479ba7edc2cd89f41e72,CHK Arena 赞化阁运动中心,Recreation Centers,Sports complex,46.71,4.7,150,Pulau Pinang,Bukit Mertajam,5.36942377,100.4613274
+701ea54710434a60638075e634d4b8d6,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,52.0,5.0,90,Terengganu,Kuala Terengganu,5.34681721,103.0905741
+6001f2faf68fbddd36b6882c5bd0a349,Flash Fitness Gym & Sports Centre,Gyms & Studios,Gym,48.43,4.9,120,Melaka,Malacca,2.21353765,102.2377388
+f4c6adae1998fd9fb42516aee4d9b5b5,Billion Onsen & Aesthetics - Luxury Spa Kuala Lumpur,Saunas & Spas,Spa and health club,26.29,4.7,240,Kuala Lumpur,Kuala Lumpur,3.1628229,101.7124166
+bb9b05cffbea108152afe590da6f38b3,"Rahman saudagar umpan Udang, Sotong, & Belanak Hidup",Fishing & Hunting,Bait shop,41.57,4.7,120,Negeri Sembilan,Port Dickson,2.58424345,101.7864495
+92f00e720ebca1403cfc0e702246f641,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,44.86,3.7,30,Kedah,Lunas,5.4361392,100.5495493
+11b4f9848129ba80a743075031c90ecc,Anytime Fitness Boulevard Kajang,Gyms & Studios,Gym,46.86,4.8,60,Selangor,Kajang,2.98749757,101.7886904
+fac84f8ae594ef4b7a8e34ad1abae7b1,24-Hour Gym: Anytime Fitness Bandar Puteri Puchong @ IOI Rio,Gyms & Studios,Gym,24.14,4.8,120,Selangor,Puchong,3.02070563,101.6207914
+3531cd09cd13dd2dce2a2e496a1d2e6a,F1 FITNESS KUANTAN,Gyms & Studios,Gym,55.0,4.8,120,Pahang,Kuantan,3.83833154,103.3266062
+926c1b6ee64caf9b5b61e573989cc7da,Gym Box - #1 Biggest Gym at Setapak,Gyms & Studios,Gym,39.14,4.9,120,Kuala Lumpur,Kuala Lumpur,3.19735824,101.7214055
+0f3a79fa06fc6926b987604d14abda50,Utama Farm Prawning,Fishing & Hunting,Fishing pond,42.71,4.3,180,Selangor,Petaling Jaya,3.14405119,101.6139876
+5ed77a61f6b05bcea45457afce33f229,Anytime Fitness Sri Damansara,Gyms & Studios,Gym,29.43,4.8,120,Kuala Lumpur,Kuala Lumpur,3.19818154,101.6072943
+c2c4e31f29ba44e900a88aef01ab2e5e,Anytime Fitness Mount Austin,Gyms & Studios,Gym,35.29,4.5,120,Johor,Johor Bahru,1.54610135,103.7637277
+9a66479be82d12a9c7cdf15d7a54836c,IOI Sports Centre,Recreation Centers,Sports complex,46.71,3.9,30,Putrajaya,Sepang,2.96983785,101.7147097
+937b90db12670467f638928de9971522,Seriemas SportsPlex,Recreation Centers,Sports complex,28.71,4.5,150,Negeri Sembilan,Nilai,2.77552775,101.7629929
+9d8efb7e4f27831b1612f0a42b853635,Real Fitness,Gyms & Studios,Gym,61.43,4.8,120,Selangor,Puchong,3.04118746,101.6152171
+e98a936f32b4f93089958bdaea81debd,Blitz Gym,Gyms & Studios,Gym,41.71,4.5,120,Selangor,Subang Jaya,3.07407225,101.5854671
+cef8e171f45b49b8a2038c7db0926ad7,Icescape,Skating & Rinks,Ice skating rink,51.71,4.3,210,Putrajaya,Serdang,2.9702989,101.7123289
+2e947118a3ed7c28c2b86db2da6cf82c,Rumah Rakit Maraie Kg Padang Rumbia,Fishing & Hunting,Fishing camp,50.71,4.5,240,Pahang,Pekan,3.53044846,103.1977593
+91457258bb9f43199fafed4d8edcd67c,Kelab Golf Negara Subang,Golf & Driving Ranges,Golf course,69.71,4.2,180,Selangor,Petaling Jaya,3.08780397,101.5923792
+3096968bbde600daa5f5787ebf84b520,Suria Strong Fit Gym,Gyms & Studios,Gym,41.0,4.7,120,Johor,Johor Bahru,1.48254752,103.6835648
+c9f6338a955bb9b93ad51bf9e27b7ee4,Bubble Sports Complex Tebrau,Recreation Centers,Sports complex,36.57,4.7,150,Johor,Johor Bahru,1.55171532,103.7917391
+f1cd862b2e593939c98ed372ba4adaec,GoFit - Plaza Mont Kiara,Gyms & Studios,Gym,43.57,4.4,120,Kuala Lumpur,Kuala Lumpur,3.16600697,101.6494086
+6e5b18d529cc09e17ea6a40d5ec52215,Fitness First Gym – 1 Mont Kiara,Gyms & Studios,Gym,35.0,3.2,120,Kuala Lumpur,Kuala Lumpur,3.16570718,101.6505753
+464d4684ccd1b27038096fbc43b20367,Good Juju Barbell Club,Gyms & Studios,Gym,39.33,4.9,210,Kuala Lumpur,Kuala Lumpur,3.14606245,101.6592988
+3be4fc703b60c66ddce54247343d2439,The One Fitness,Gyms & Studios,Fitness center,60.29,5.0,45,Kuala Lumpur,Kuala Lumpur,3.21372161,101.6289557
+c0892b8e180782aa26f25f78bb687680,Pickle Social Club,Other Outdoor & Lawn Sports,Pickleball court,41.86,4.6,180,Kuala Lumpur,Kuala Lumpur,3.14095648,101.6414197
+c97d6dfd67acd310918d58fbc6b9e552,BHub Bouldering,Gyms & Studios,Rock climbing gym,65.14,4.5,240,Selangor,Petaling Jaya,3.10036789,101.6293642
+4a2c7602c623c0d8584bc29ddc89fd5d,BUMP Bouldering Pavilion Bukit Jalil,Gyms & Studios,Rock climbing gym,62.57,4.3,210,Kuala Lumpur,Kuala Lumpur,3.04986414,101.6695393
+30c14ebd461028a2a65cc767b3be5b13,Anytime Fitness Ara Damansara (Dana13),Gyms & Studios,Gym,33.0,2.3,120,Selangor,Petaling Jaya,3.1111866,101.5799568
+8cd9ca225d7cdff924d927ce68258d33,Anytime Fitness Megah Rise,Gyms & Studios,Gym,29.71,3.8,120,Selangor,Petaling Jaya,3.11436358,101.6091213
+bfdd93199eec4247aac8239c1046ed05,Lepak Gym,Gyms & Studios,Gym,62.29,5.0,90,Selangor,Klang,3.04214617,101.4231612
+1fed5f828cb1f9ffa37e316d898ab7b0,Fitnacle Kota Kemuning,Gyms & Studios,Gym,55.14,4.9,120,Selangor,Shah Alam,2.99377312,101.5277121
+d77c8020a240f0bfb84eaa5e63177bb8,Kampung Gym (Austin),Gyms & Studios,Gym,50.29,4.9,120,Johor,Johor Bahru,1.54288282,103.7698179
+be7589c1946f8d783a399ff94c1de003,The Flow Studio - Yoga & Pilates | Bangsar,Gyms & Studios,Yoga studio,57.71,4.7,90,Kuala Lumpur,Kuala Lumpur,3.12751843,101.6718613
+b9c3f219c9836bffc3bf707e6e45edbf,Level Up Fitness Xpress Metrocity (24-Hour Gym),Gyms & Studios,Gym,26.43,4.8,180,Sarawak,Kuching,1.56709133,110.3013752
+e5b0647e3eb51e0d3df8c27d2fc3f4f6,GoTeam Sports Complex,Recreation Centers,Sports complex,19.86,4.2,150,Selangor,Klang,3.08073979,101.4515424
+2c14ec055329b1ea93bf70ae05253a03,Believe Fitness Jaya Shopping Center,Gyms & Studios,Gym,23.29,5.0,210,Selangor,Petaling Jaya,3.10912131,101.6346703
+7a43de4a39bbf3dfb6f390547143d1b2,Anytime Fitness Bukit Bintang,Gyms & Studios,Gym,41.43,4.6,120,Kuala Lumpur,Kuala Lumpur,3.14802718,101.7155917
+9c01c1e6e9e230ee83f08b40c054d1e2,Anytime Fitness Jalan Ampang,Gyms & Studios,Gym,33.29,4.5,120,Kuala Lumpur,Ampang,3.16007734,101.7343213
+2971fc896f1c0c0469c895b7537da8d9,PUMP FITNESS KL,Gyms & Studios,Gym,50.86,4.9,120,Kuala Lumpur,Cheras,3.12120418,101.7359677
+ec38fd499955a10ac019a04a9639d755,Maxout Fitness PRO SERIES ( Bukit Mertajam ),Gyms & Studios,Gym,52.71,4.8,90,Pulau Pinang,Bukit Mertajam,5.36500154,100.4439313
+51cf56c612cef1edca0fd11e7ce8536f,TNT Fitness Pro,Gyms & Studios,Gym,36.57,4.9,240,Selangor,Subang Jaya,3.05801026,101.5899704
+030ca4bead0ad241442ee643f2867f84,PUMP FITNESS SUBANG,Gyms & Studios,Gym,62.71,5.0,120,Selangor,Subang Jaya,3.07091778,101.5947089
+b2ef19e0c47ef5bea4194231eb3edb94,"Republic Fitness KK, Centre Point Sabah",Gyms & Studios,Fitness center,66.29,4.9,120,Sabah,Kota Kinabalu,5.97862021,116.0697272
+267a30583dd1f4c700ee9be8fb236277,"24-Hour Gym: Anytime Fitness 16 Sierra Puchong, Sierra Fresco.",Gyms & Studios,Gym,40.43,4.7,90,Selangor,Puchong,2.97479637,101.6524075
+6e188ad4be3b8e6ddb6cf88ad117e777,Jal Yoga Malaysia (Megah Rise Studio),Gyms & Studios,Yoga studio,33.29,4.6,240,Selangor,Petaling Jaya,3.11436336,101.6091213
+07926174db68169025a2c528f7505341,The Club Driving Range,Golf & Driving Ranges,Golf driving range,47.57,4.1,150,Selangor,Petaling Jaya,3.15024496,101.5996372
+d599332a45e06f5efc968f4c8986b7e1,R3 Fitness,Gyms & Studios,Gym,42.86,4.3,150,Johor,Johor Bahru,1.49629418,103.7752415
+fc13adc98305407627957a37d0b3ae8a,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,55.43,4.3,20,Pulau Pinang,Balik Pulau,5.34532025,100.2271251
+60f61e321caec54f1186a91de9eb61d5,Sion Lee Trading Company,Fishing & Hunting,Fishing store,64.0,4.5,120,Sarawak,Sibu,2.27989724,111.8346333
+41c5b8321fa2b31f8c7853e283bb0f3d,Champion Badminton Court,Other Outdoor & Lawn Sports,Badminton court,53.43,4.0,150,Selangor,Petaling Jaya,3.12641758,101.6070407
+04cd49365f1153d77b2df45a0b29f4b6,Rainbow Runner Asia Sdn. Bhd,Water & Aquatic Sports,Dive shop,49.4,4.3,180,Selangor,Ampang Jaya,3.20508229,101.754646
+b1c05a051974c1b8446690c22da324af,Shark Fin Swim Academy,Recreation Centers,Indoor swimming pool,26.5,4.6,90,Selangor,Puchong,2.99234917,101.6186969
+2dc4214b3df4464814441a764ddb89d9,Jumpa D'Gym,Gyms & Studios,Gym,35.29,5.0,90,Putrajaya,Putrajaya,2.93854713,101.7063624
+7f5daf7ab887f72bad770d975e731fd0,M SPORTS ARENA,Other Outdoor & Lawn Sports,Badminton court,37.86,4.6,150,Kuala Lumpur,KEPONG,3.20335832,101.6492552
+899c863003346f73c816521473ac0c4e,"LaVista Arena, Bangi Resort Hotel",Team Sports & Fields,Badminton complex,14.86,4.4,150,Selangor,Bandar Baru Bangi,2.95504687,101.7638834
+523cc05ad66ad2dcf6d585432a6086da,Tops Arena Empire,Team Sports & Fields,Badminton complex,53.43,4.5,60,Kuala Lumpur,Cheras,3.05389754,101.7351904
+4cf5985f31af7ba7b25eafe5124a9f08,Alpha Badminton Complex Bukit Serdang,Team Sports & Fields,Badminton complex,33.29,4.3,150,Selangor,Seri Kembangan,3.0238933,101.6896934
+b69f781d9d121c85fac8747db2566dfd,Setapak Badminton Centre,Team Sports & Fields,Badminton complex,34.57,4.3,150,Kuala Lumpur,1,3.1978988,101.7216164
+d5546a99c4ed5cd04376e4d1688ea56f,Optima Utama Sport Center,Other Outdoor & Lawn Sports,Badminton court,19.14,3.9,150,Selangor,Puchong,2.99286691,101.6383321
+5e7b7a73c35cfc3762be4a2d8f6d7284,CPS Serdang Badminton Centre,Team Sports & Fields,Badminton complex,36.0,4.3,150,Selangor,Seri Kembangan,3.01350232,101.6927381
+facf8adfb8fbd663ca474ef076778825,Pusat Badminton 148,Other Outdoor & Lawn Sports,Badminton court,34.57,4.5,150,Pahang,Kuantan,3.85339456,103.3206701
+fc50b09bc79c372a4ae26946e0ec0dec,One Tiger Arena,Recreation Centers,Sports complex,29.71,4.4,150,Selangor,Kajang,2.98334649,101.8148896
+672f0f3f795732bbf67ed25ae9bcd9f8,Matrik Shuttle Court,Recreation Centers,Sports complex,39.29,4.1,150,Kuala Lumpur,Kuala Lumpur,3.12987733,101.7129149
+219874dbdfab6fab2e0a3039c677e9e6,Dewan Badminton Cikgu Nie,Other Outdoor & Lawn Sports,Badminton court,30.57,4.7,150,Kelantan,Tumpat,6.15224569,102.2062614
+8dfa3b087580bca2564a6c5fbd215039,Satellite Sports Tampoi JB,Other Outdoor & Lawn Sports,Badminton court,25.0,4.8,150,Johor,Johor Bahru,1.52353681,103.7465431
+9a3da294e2a5cffd0c318d9f8f11c5d3,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,60.0,4.7,30,Melaka,Malacca,2.28296387,102.2128173
+8c38d03b31d9264014aa174f0a7da222,Kolam Pancing NSS Fishing Village 渔你同乐,Fishing & Hunting,Fishing store,47.43,4.3,210,Melaka,Malacca,2.27939229,102.2342906
+c51c74b97dfbf8c95ee028e65a5b99d2,1stopfishing Bahau,Fishing & Hunting,Fishing store,68.67,4.6,45,Negeri Sembilan,Bahau,2.80582228,102.4073162
+a6191a788d57dbb79262a11ac6ed2c70,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,61.71,4.5,30,Pulau Pinang,Nibong Tebal,5.14627145,100.4680664
+bc94a4c170877c37b1dbe8aefb6cb2a7,Ultralight Anglers Fishing Tackle,Fishing & Hunting,Fishing store,38.71,5.0,45,Perak,Taiping,4.82218372,100.7032377
+a083091e1d7747b1d77283421b0434b7,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,51.71,4.4,60,Selangor,Tanjung Karang,3.41843127,101.1839587
+910dcea66c9408c9444a240ea8ad3487,Umpan udang hidup Kg Keluncur,Fishing & Hunting,Fishing store,34.14,5.0,150,Kedah,Alor Setar,6.11822198,100.2990372
+3c05e5e513707ee36121310e370afbeb,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,50.43,4.8,45,Kedah,Pendang,5.99013958,100.4769443
+eee644f60550024656cc738f5adbe144,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,51.0,4.7,45,Kedah,Kuala Kedah,6.09373486,100.3053018
+84d56ba906afcb28385344c0469cf1c7,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,66.43,4.4,45,Sabah,Sandakan,5.87934644,118.0435209
+dbb7c78513973e02dec570d492c4a28e,Ha Megah Sports Arena (UNITEN),Recreation Centers,Sports complex,28.71,4.4,150,Selangor,Kajang,2.96227858,101.7220509
+78e398af503f585a80bfbb35887a4f7a,Kolam Pancing Hari Hari Lai ( 天天来钓虾场),Fishing & Hunting,Fishing camp,59.43,4.2,210,Selangor,Klang,3.08614818,101.4093563
+cba7a49ac095e04567b4247b62ae7607,DFZ THE GYM,Gyms & Studios,Gym,23.43,4.4,120,Johor,Kulai,1.64219023,103.6006317
+883e2cd462d72fbf79c4c4a120e467d2,Sweat Sweet Fit Ladies GYM & FITNESS CENTRE (Kulai),Gyms & Studios,Gym,33.0,4.7,90,Johor,Kulai,1.64714048,103.6008311
+72f864b7e9ec9c5b0b17dbd2f9841bbe,Hypertrophy Maniac Gym & Fitness,Gyms & Studios,Gym,35.0,4.8,90,Selangor,Semenyih,2.94972287,101.810153
+b4bd0ea43554928460c11cbaae970431,Musclehub,Gyms & Studios,Gym,38.17,4.7,150,Selangor,Cyberjaya,2.92462774,101.6523828
+337429580ce4767d0fd9ef3b921860bf,Gym First @ XPark Tambun,Gyms & Studios,Gym,43.57,4.6,120,Perak,Ipoh,4.61956887,101.1457397
+a54f9078a14080d19c9b1e2ab914bee9,Core Fit Gym & Fitness Juru,Gyms & Studios,Gym,34.71,4.1,150,Pulau Pinang,Simpang Ampat,5.31154677,100.4389097
+d36d9861da3d7e1862467fd2af6168bb,Kyro Fitness Bundusan,Gyms & Studios,Gym,41.14,4.8,150,Sabah,Kota Kinabalu,5.93291876,116.096142
+254eb02fa545d46678100c5aec22006c,Aisyadelia Cottage Sandakan,Recreation Centers,Recreation center,42.86,4.1,210,Sabah,Sandakan,5.89979581,117.9361657
+4c9a1badfa56b6ebd4c01719c78c89ab,Anytime Fitness Setia Alam - The Forum,Gyms & Studios,Gym,28.14,3.9,150,Selangor,Shah Alam,3.1053961,101.4648616
+0b7f13e9bd4acdece675c38bd594fcaf,Bijak bersatu,Recreation Centers,Sports complex,30.86,4.0,120,Johor,Kota Tinggi,1.73038237,103.8917076
+afa7ff548f34500bcb6e732b0845c5bd,KTC7 Mini Football Gong Badak,Team Sports & Fields,Soccer field,34.86,4.9,150,Terengganu,Kuala Terengganu,5.38602623,103.0777612
+ff020e7ca9fef57d55f19b0708b1c998,Third Space Pilates - Pulau Tikus,Gyms & Studios,Pilates studio,42.0,4.9,90,Pulau Pinang,George Town,5.43233833,100.3065993
+3c6dd132f22f0d2a8ad134bb8ffc7af2,Line Pilates & Academy,Gyms & Studios,Pilates studio,56.43,4.9,240,Kuala Lumpur,Montkiara,3.16570735,101.6505753
+af893b367e51b919679b0e71af3f936d,Kizsports & Gym @ Lotus’s Cheras,Recreation Centers,Indoor playground,38.71,4.7,210,Kuala Lumpur,Kuala Lumpur,3.09910131,101.731967
+22d25f835e888d30a8fcfebd6cb9e5ed,Kopikids Playcafe,Recreation Centers,Indoor playground,44.57,4.8,210,Kedah,Kulim,5.38547912,100.5422555
+0b9c13c9ddb1ced4b9c856e547546d28,BANGKOK SPA TAMAN SENTOSA,Saunas & Spas,Spa,35.0,3.9,150,Johor,Johor Bahru,1.49370785,103.7710307
+09ee4cb64d3e045b2055bf35460dce3a,Anson Sport Centre,Other Outdoor & Lawn Sports,Badminton court,52.0,4.3,150,Perak,Teluk Intan,3.99928629,101.0054684
+344512114766e74e8175e15d42f74c1c,Kolam Pancing Udang Puchong 钓虾场 蒲种,Fishing & Hunting,Prawn fishing,43.86,4.1,180,Selangor,Puchong,3.05885166,101.6379959
+54caf954a0c0b0419af9a73e666d662d,Gardens Arena,Team Sports & Fields,Soccer field,18.86,4.2,240,Selangor,Rawang,3.28216313,101.5383265
+2fd5b5a983e714d1be8090a7f42de643,Flyproject - (Kapas Heights),Gyms & Studios,Fitness center,54.0,3.9,150,Kuala Lumpur,Kuala Lumpur,3.13682474,101.6619178
+2d06044a0279eb7d3c10d779e58685a2,MUTANT LAB,Gyms & Studios,Gym,33.14,4.8,120,Kuala Lumpur,Kuala Lumpur,3.08476188,101.6682376
+6ccbe47d5135fe606b068b0dc2129451,Kolam Memancing Udang Harimau Ampangan,Fishing & Hunting,Prawn fishing,57.0,5.0,210,Negeri Sembilan,Seremban,2.72616284,101.9703819
+38a42b70344450b6d6c829b5f646dade,Pusat Memancing & Rekreasi A&A,Fishing & Hunting,Fishing pond,56.43,3.7,240,Johor,Muar,1.88784582,102.6764508
+bd3ef0b35f6e54f08535743fd6253bed,Naam Kheung Cheras Badminton Centre,Other Outdoor & Lawn Sports,Badminton court,37.86,4.2,150,Kuala Lumpur,Kuala Lumpur,3.11886913,101.7204754
+e0ce4e738521fb94a2779c4783dcc340,Fitness First Gym - Avenue K,Gyms & Studios,Gym,58.71,4.0,150,Kuala Lumpur,Kuala Lumpur,3.15948195,101.7109345
+18c9c8bbdaa6ca5170afc324637b14cc,Kedah Badminton Association,Team Sports & Fields,Badminton complex,29.0,4.3,150,Kedah,Alor Setar,6.15154415,100.3613028
+e95c91572c1aa67778eafa59cb95691c,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,61.29,4.4,45,Pulau Pinang,Bukit Mertajam,5.34942885,100.4697259
+f2f00254588877b0c182e63e97e66400,W Fishing Station,Fishing & Hunting,Fishing store,45.0,4.6,90,Kuala Lumpur,Cheras,3.05294954,101.7354677
+1afde0bad486c3d55cf668b513838664,Curves Setia Alam,Gyms & Studios,Gym,47.33,5.0,90,Selangor,Shah Alam,3.12776575,101.4656355
+a5b8270921e9917bdda9ab4398fff470,Celebrity Fitness Lotus’s Kepong,Gyms & Studios,Gym,49.57,3.5,150,Kuala Lumpur,Kuala Lumpur,3.19367876,101.6310655
+d5bd2fc8a23c7c09dd81c207da24eff3,Manjung Indoor Sports Arena,Recreation Centers,Sports complex,36.57,4.2,120,Perak,Lumut,4.20202335,100.676037
+cfc81c141031ad4a3a842dec368d834d,MST Golf Pro Shop Glenmarie GCC,Golf & Driving Ranges,Golf shop,62.86,3.9,240,Selangor,Shah Alam,3.0943521,101.5729636
+6ddbd694817b8169aa5465655fe68cee,Hi5 MYY,Recreation Centers,Indoor playground,48.57,4.8,30,Sarawak,Miri,4.41519545,114.0102148
+c4bbd48d1e4112787fc89124988250a3,Camp5 Climbing Gym,Gyms & Studios,Rock climbing gym,51.71,4.6,180,Selangor,Shah Alam,3.09057295,101.5572876
+a8e813d5203d62f9fa36824812453f6a,Sport Complex Grand Kampar,Recreation Centers,Sports complex,43.57,3.8,150,Perak,Kampar,4.32847174,101.1427324
+0bf757aed844b5e5193022e45df46322,Beach Republic,Recreation Centers,Recreation center,40.14,4.0,150,Sarawak,Miri,4.33092766,113.9660956
+f0c81066d5e54441ddbfb36700cf543c,Echogym Centre,Gyms & Studios,Gym,49.86,4.4,120,Selangor,Kajang,2.88224826,101.7921803
+18d4b0242320c81d265c8d8d15a8f57e,Kompleks Sukan UNISEL,Gyms & Studios,Gym,37.57,4.8,120,Selangor,Bestari Jaya,3.41655593,101.4408317
+bb3241f882393a6e29fe7360d817d10d,Semambu Badminton Centre,Recreation Centers,Sports complex,57.86,4.1,150,Pahang,Kuantan,3.84025682,103.3293181
+933b7f7e97b743e8267332b41f5b73b2,Northern Pro Tackle sdn bhd ( sungai petani ),Fishing & Hunting,Bait shop,54.29,3.8,60,Kedah,Sungai Petani,5.67121514,100.5061254
+07fcf1f83101e6cb4477a6760dad92bb,UTC Sabah Futsal Court,Ball Sports,Futsal court,35.0,4.2,150,Sabah,Kota Kinabalu,5.96315459,116.0654967
+ffefe30dd7d843c0bc6dad69958f6c04,Sports Arena Puchong,Recreation Centers,Sports complex,42.29,4.1,150,Selangor,Puchong,3.04159819,101.6179787
+950615cc432f8cc5099dedf3f322da5e,Sukan Arena Kuantan,Team Sports & Fields,Soccer field,28.57,4.4,150,Pahang,Kuantan,3.78517211,103.2882133
+71fcacef801de8635d45b4aca654d148,VI FITNESS,Gyms & Studios,Gym,39.29,4.6,150,Negeri Sembilan,Seremban,2.6918528,101.9024742
+86f405b3c535fa93964471e7341e4345,"Manjung Badminton Club ( Manjung Point, Seri Manjung, Perak )",Team Sports & Fields,Badminton complex,41.57,4.1,150,Perak,Seri Manjung,4.21476951,100.6652897
+a95089c9e0a94c7397fb5e350f82a0a4,Permas Sports Complex,Recreation Centers,Sports complex,43.29,4.0,120,Johor,Masai,1.50577641,103.8210823
+100b534ac344fecb0b48abf66eea37cf,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,73.43,4.5,60,Sabah,Papar,5.73656813,115.9362571
+7ea3a5773a38375ef0aced86dc6eef89,Drago Arena Football Field,Team Sports & Fields,Soccer field,21.43,4.1,150,Melaka,Bukit Katil,2.23117616,102.2993482
+c7f8b964f3133b5b1d127a8a366fae9d,Atlantis Fitness Studio,Gyms & Studios,Fitness center,43.57,5.0,150,Kuala Lumpur,Kuala Lumpur,3.21496295,101.6404392
+53a6b257de27883c65b96f8e9b22e065,SJK(C) Sungai Buloh Badminton Centre,Team Sports & Fields,Badminton complex,43.57,4.7,60,Selangor,Sungai Buloh,3.19501124,101.5671182
+a0d0de1d5f817d711cce97b159365307,Epifisherman Boat Charter,Fishing & Hunting,Fishing charter,35.71,4.7,120,Selangor,Jeram,3.17421631,101.3083072
+737aa828ccc47e3da4e0c3402b101442,CPS Rawang Badminton Hall,Team Sports & Fields,Badminton complex,33.43,3.0,180,Selangor,Rawang,3.32349763,101.5754307
+fe5efb68b4ad6aa0a69fa8fd5776e5fa,Pickle World,Other Outdoor & Lawn Sports,Pickleball court,36.43,4.0,150,Selangor,Petaling Jaya,3.0855729,101.6240516
+02faad07b836e88160b67b120663a312,Zelka Sports Centre,Gyms & Studios,Gym,45.43,3.9,150,Selangor,Puchong,3.05559767,101.6545779
+5bc1d08c876c752371c2ce2c79fb1611,Celebrity Fitness Gym - 1 Utama,Gyms & Studios,Gym,40.71,3.9,90,Selangor,Petaling Jaya,3.14941425,101.6136634
+c8ba87a91b9f398ee71c8880a805df98,KBOUNCE K-Style Spinning Johor (The Superhuman Project Sdn Bhd),Gyms & Studios,Fitness center,41.29,5.0,180,Johor,Johor Bahru,1.56144357,103.7326474
+e9c873bb66c2811ff78cf2a572450c4f,24-Hour Gym: Anytime Fitness Quayside Mall Gamuda Kemuning,Gyms & Studios,Gym,34.57,4.7,120,Selangor,Telok Panglima Garang,2.95630154,101.5502378
+57e9e990b231ab0aaddf4c69850cb2f1,Airon Golf Driving Range @ Marina Island Lumut,Golf & Driving Ranges,Golf driving range,41.57,5.0,180,Perak,Lumut,4.21019973,100.603038
+c5dfa686517d380701a2821cee4f04e2,Kompleks Sukan Bangsar,Recreation Centers,Sports complex,61.14,4.1,150,Kuala Lumpur,Kuala Lumpur,3.13359174,101.6648703
+37ceb4de16aa83ccb373310ea11eae43,Fitworx Fitness Studio @ Denai Alam,Gyms & Studios,Gym,39.14,4.0,90,Selangor,Shah Alam,3.16145294,101.5087408
+b67f06f06108231d8488e3efc2e03ed4,"Kolam Pancing Udang Harimau Taman Perling, JB.",Fishing & Hunting,Prawn fishing,42.57,4.3,210,Johor,Johor Bahru,1.48411693,103.6771112
+dbc9535b1848cef1f95a6e7319b2515b,Anytime Fitness SqWhere Sungai Buloh,Gyms & Studios,Fitness center,28.86,4.1,150,Selangor,Sungai Buloh,3.19711024,101.5751705
+455f54ef4fb1f01dbd2a727eb9ebdcda,Gentle Pilates & Prenatal Postnatal Pilates,Gyms & Studios,Pilates studio,47.43,5.0,45,Selangor,Shah Alam,3.03414682,101.5599192
+d1aff76e3c1fc5e6b7276d9b4b96425a,PWRHOUSE Fitness Studio @ Hartamas,Gyms & Studios,Gym,56.57,4.6,120,Kuala Lumpur,Kuala Lumpur,3.15992251,101.6429496
+f4eb9e556cb1029c56fbe0c76a9a8b2d,TRIBE Boxing Studio - Mont Kiara (MK),Gyms & Studios,Gym,43.14,4.7,120,Kuala Lumpur,Kuala Lumpur,3.16821867,101.6488286
+a8edb375593baefb950f1368bee65916,Futsal Future Sport Centre,Recreation Centers,Sports complex,22.86,4.0,150,Pulau Pinang,Nibong Tebal,5.17037482,100.4782876
+fd4e825fa41283a8d14b452f2574edf1,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,66.86,4.2,30,Kedah,Gurun,5.8089309,100.4762866
+139749a2cce2eeef225eee54d6cfe508,The Kingdom Fitness,Gyms & Studios,Gym,58.0,4.6,120,Pulau Pinang,Bukit Mertajam,5.33148991,100.4835444
+d06c791ede1275068771638bc9614f75,Kolam Pancing Seksyen 24,Fishing & Hunting,Fishing pond,29.0,4.2,240,Selangor,Shah Alam,3.03588087,101.5182398
+b1f40bb2e1444bb588ce345392fcfc76,FISHING KINGDOM SG BURUNG,Fishing & Hunting,Fishing pond,51.83,3.6,240,Perak,Bagan Datuk,3.97799167,100.7029579
+26c54a6c3b4ac661d41f938221a3a487,Sports Arena @ UNITEN,Recreation Centers,Sports complex,37.83,4.6,180,Selangor,Kajang,2.96936583,101.7254658
+251a3e7165d1058521f22b7c7596a75e,Kolam Pancing Fish Garden 2,Fishing & Hunting,Fishing pond,35.86,5.0,240,Selangor,Kapar,3.17184859,101.3084023
+8198a36812bceb5b1bb52c7f3ab96bc5,Babel TTDI,Gyms & Studios,Gym,43.71,4.6,180,Kuala Lumpur,Kuala Lumpur,3.15242013,101.6203744
+62a235f0df4493da7b1436282d0e2c22,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,59.0,4.3,25,Terengganu,Dungun,4.63421355,103.4349944
+7b17383ce9f6cae96ac354358bf1739f,Kidzooona AEON Bukit Mertajam,Recreation Centers,Indoor playground,47.71,4.0,60,Pulau Pinang,Simpang Ampat,5.3190661,100.4754977
+a4e4261b6856467637d058a324b9180f,Brolab Gym,Gyms & Studios,Fitness center,35.86,5.0,120,Selangor,Petaling Jaya,3.1141637,101.6384973
+f049c11df31afdf1a56560fddbb29c04,Gympark Fitness Pandamaran,Gyms & Studios,Gym,39.57,4.6,120,Selangor,Port Klang,3.00651681,101.4157062
+678e8c700a569bf5ec3ae34149bd8dba,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,56.86,4.1,30,Kedah,Lunas,5.42556823,100.5339069
+9b2c3cbd91f7f156b50d144389d6a763,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,50.43,4.1,25,Pahang,Pekan,3.48887284,103.3923285
+b345b68c864e3e0f14e519b9d7883bc1,7 DAYS FITNESS KULAI BRANCH,Gyms & Studios,Fitness center,34.0,4.0,90,Johor,Kulai,1.64240496,103.6113333
+1f77013ad5e5edb03b859d9401144ec9,LCS Sport Arena,Recreation Centers,Sports complex,27.29,4.4,120,Pahang,Mentakab,3.48850748,102.3274595
+1b4b43ece0b677ad79082f40c97aa97e,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,70.14,4.3,45,Sabah,Tawau,4.24356571,117.8939335
+819c98d3ed5428a8ec784b2718dc1808,Celebrity Fitness Gym - NU Sentral,Gyms & Studios,Gym,46.71,3.7,240,Kuala Lumpur,Kuala Lumpur,3.13339756,101.6853353
+8c731ca7b49e1260ea2848f899e1f983,RedLine Gym Kuantan Pahang,Gyms & Studios,Gym,56.57,4.1,120,Pahang,Kuantan,3.81483351,103.2855607
+b883c08ab6bf45221fe2b3c86874c5be,JJ Futsal,Ball Sports,Futsal court,51.14,3.8,180,Selangor,Klang,3.12185783,101.4209427
+374f9ce9d4d5d481fb0d0c9cf0d61b83,Anytime Fitness KL Gateway,Gyms & Studios,Gym,29.14,4.4,120,Kuala Lumpur,Kuala Lumpur,3.11440435,101.6605491
+5a82652951ab3629c53a582e498705f4,New Vision Badminton Court,Team Sports & Fields,Badminton complex,38.57,4.0,150,Selangor,Petaling Jaya,3.11279575,101.6346496
+4cf131e8b3fdfe975d271e1ef4cce0bd,Celebrity Fitness Gym - Jaya One,Gyms & Studios,Gym,34.57,4.0,120,Selangor,Petaling Jaya,3.11710759,101.6327252
+506cb1034845938487c4edc79b178738,Sentosa Sports Centre,Recreation Centers,Sports complex,40.14,4.0,150,Sarawak,Kuching,1.4630493,110.3344933
+81557d754bbbb4a376dd464d544b4cd8,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,65.86,4.2,45,Sarawak,Kuching,1.57497373,110.2940178
+f9d3e85e8b2279413f70bac3d9db2ee4,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,70.86,4.3,25,Kedah,Alor Setar,6.13925333,100.3604074
+6937e1a75f09e5d1dc8cbf855e187774,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,60.57,4.8,30,Terengganu,Kuala Dungun,4.75955377,103.4154607
+f46053490c67c3873f12a5480bf762bf,Ace Sports World @ Rooftop Lotus's Kepong,Recreation Centers,Sports complex,62.57,4.4,30,Kuala Lumpur,Kuala Lumpur,3.19325664,101.6310606
+609a8d3ad86c47a2db40af81fb0cb3f0,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,73.57,4.4,60,Selangor,Klang,3.15023531,101.4352406
+fdf71817f90f3894b71b623460c1c55e,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,63.71,3.9,45,Selangor,Semenyih,2.94488948,101.8424872
+4f471d494a7112a99fabc471018d273f,"Brother Gym & Fitness, Kangar, Perlis",Gyms & Studios,Gym,53.29,4.6,90,Perlis,Kangar,6.43940627,100.1913903
+f6ba12e967658210845c9cd5ff822b01,Camp5 Climbing Gym,Gyms & Studios,Rock climbing gym,39.14,4.5,150,Kuala Lumpur,Kuala Lumpur,3.14426492,101.7082353
+3c1a427345be00457985f44eeee731b1,Kompleks Sukan Setiawangsa,Recreation Centers,Sports complex,55.86,4.3,120,Kuala Lumpur,Kuala Lumpur,3.2000021,101.7482679
+98ec7a45d00e2dac4417f3b623194c6e,Ultimate Mma Academy /Kickboxing /Jiujitsu & Muay Thai,Martial Arts & Dojos,Martial arts school,29.71,4.9,150,Johor,Johor Bahru,1.55235583,103.7821886
+cf58319ea08adba1dcfee6df993c69a5,Perling Badminton Court,Recreation Centers,Sports complex,42.86,4.3,120,Johor,Johor Bahru,1.48330991,103.68324
+add0ca55bc1b9bcb983e5fa59f03f3c5,Northern Pro Tackle sdn bhd,Fishing & Hunting,Fishing store,53.17,4.2,45,Pulau Pinang,Perai,5.38523872,100.3908588
+fed916c80458baeb687b55a7f62ff578,Ah Kaw Tackle Taman Cendana Shimano Daiwa Abu Garcia Xzoga Daiichi Gtech Hasamu Fixory dealer,Fishing & Hunting,Fishing store,57.43,4.4,30,Johor,Johor Bahru,1.48727277,103.9122408
+6a6ff4d160a8575fe0f40be530a5446a,TAEKWONDO RAWANG HYPERMAX ACADEMY,Martial Arts & Dojos,Taekwondo school,54.8,4.9,60,Selangor,Rawang,3.31803087,101.534246
+d7ef942475a6c70d35cb5a6068e1f70c,Penang Indoor Archery X (Level 6),Recreation Centers,Sports complex,69.29,4.0,180,Pulau Pinang,George Town,5.40579349,100.3332632
+f9a3382e65e2cb1fc8f1f2889e55389a,Stadium PUSAT SUKAN UTHM,Recreation Centers,Sports complex,48.14,4.4,90,Johor,Batu Pahat,1.85312563,103.0824632
+47c96b266b451f4478eb2dfd8bc3a320,HYPE CLUB FITNESS,Gyms & Studios,Gym,38.71,4.8,240,Selangor,Shah Alam,3.1609094,101.5108336
+54ac2ba1e6b30e17310906b65f8f31f9,Kolam Pancing Udang Galah Kempas,Fishing & Hunting,Prawn fishing,44.0,4.5,240,Johor,Johor Bahru,1.52469456,103.7210444
+7c9cc9922523a38077b47413ca4e1f0c,Anytime Fitness Tasek Central,Gyms & Studios,Gym,32.86,4.8,120,Johor,Skudai,1.51400328,103.6529447
+a9703eba807f8c74dbd721671e4985ab,Gympark Fitness Jenjarom,Gyms & Studios,Gym,27.0,4.0,150,Selangor,Jenjarom,2.87495884,101.4995903
+7dd46ea05ceb56c687854adedf9cf331,A Ling Tackle,Fishing & Hunting,Fishing store,67.33,4.0,20,Pahang,Temerloh,3.44493012,102.4219289
+2d01bccf9a0324b3d1d691e70597987e,Dewan Badminton,Other Outdoor & Lawn Sports,Badminton court,57.17,4.0,120,Johor,Masai,1.50308281,103.8823038
+1fa54ba4e5c313ebd6ce49e2e0533317,Five X Fitness,Gyms & Studios,Gym,43.0,4.4,150,Pulau Pinang,Bayan Lepas,5.33247456,100.2733375
+1c8754533c5c11206a70e8128d3e3702,Pro One Badminton Centre (Pro One),Team Sports & Fields,Badminton complex,45.29,4.2,150,Johor,Johor Bahru,1.49768552,103.6546508
+a7257af1dcb9b3931613768bef85a063,Dewan An-Nisa Pondok Labu Kulim,Other Outdoor & Lawn Sports,Badminton court,43.43,3.9,150,Kedah,Kulim,5.39113255,100.5360834
+2d8acc5c6f999962c05483317ef42f96,Manjung Badminton Arena,Other Outdoor & Lawn Sports,Badminton court,53.57,4.3,150,Perak,Sitiawan,4.17179069,100.7066058
+f47fa079cbfb23f059d2f786a3e2c20f,Palacio Centre,Saunas & Spas,Sauna,47.33,3.8,150,Johor,Johor Bahru,1.46974585,103.7557106
+d88efba6a6a2ba2b5ccef1fa79dbbbf8,Dewan Persatuan Badminton Bumiputra Sarawak,Other Outdoor & Lawn Sports,Badminton court,69.43,4.2,180,Sarawak,Kuching,1.59724646,110.3329565
+4be12a9bdc8c5b19bc32fc4ceead47c8,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,56.0,4.0,30,Negeri Sembilan,Bahau,2.80665113,102.4064345
+fadf5d5f037806f5cb4f96dadf747535,PJ Palms Sports Centre (old),Recreation Centers,Sports complex,55.14,4.2,180,Selangor,Petaling Jaya,3.10168751,101.6432528
+cf7c5e956ad589603c08e77789aadd3d,Daiman Sri Skudai Sports Center,Recreation Centers,Sports complex,29.29,4.2,150,Johor,Skudai,1.54615748,103.6528389
+f729b17ef7f7f413218397c8a87847ed,Galaxy FIT Fitness,Gyms & Studios,Gym,43.71,4.5,90,Johor,Johor Bahru,1.51741028,103.6293927
+ac3fa152ee172dcf0aa66312cd3a54f3,SILVERMANIA FITNESSGROUND,Gyms & Studios,Gym,57.67,4.9,120,Perak,Sitiawan,4.21632096,100.6906895
+634b0e95d705717cc84c310cbf32a8f8,iFITness & Gym,Gyms & Studios,Gym,40.71,4.5,150,Sarawak,Kuching,1.49799737,110.3698182
+c49e54025168f01da295ad240222afc4,SURIA GYM GROUP SDN BHD & LADY'S GYM,Gyms & Studios,Gym,38.43,4.6,120,Johor,Skudai,1.54429245,103.6277963
+eb122a9884d17d5c4c2a34ac290f55a0,Kelab Golf Sarawak,Golf & Driving Ranges,Golf course,53.43,4.1,210,Sarawak,Kuching,1.5947147,110.3462314
+931cb68d8722ab97fe172cd645542124,Ulu Bendul Fish Valley,Fishing & Hunting,Fishing pond,49.67,4.5,240,Negeri Sembilan,Tanjung Ipoh,2.73558865,102.0956987
+53859712fca6a250c8842df1c6d23998,Kelab Rahman Putra Malaysia,Golf & Driving Ranges,Golf course,64.86,4.1,240,Selangor,Sungai Buloh,3.21929784,101.5506897
+4cfeee7bca475c13d6110568f0b19198,Dynastic Fitness Centre,Gyms & Studios,Gym,38.29,3.9,120,Perak,Ipoh,4.63727595,101.1305371
+39fd4da77bb672a76f85a478a94890f9,Pakalangan Bay,Recreation Centers,Recreation center,31.86,4.1,120,Sabah,Semporna,4.37167615,118.5518049
+13bddccee9c829058321302070940750,Aurora Muslimah Salon & Spa,Saunas & Spas,Spa,38.43,4.7,240,Selangor,Shah Alam,2.99990016,101.5236691
+124acbbf13a1c4e69931aa2133063af1,13 Aces starhill driving range,Golf & Driving Ranges,Golf driving range,54.14,4.2,120,Johor,Johor Bahru,1.56694576,103.7173353
+0c72d0c729d06534ced755248fedc3cb,Footballhub @ Rimbayu,Team Sports & Fields,Soccer field,22.57,4.2,120,Selangor,Banting,2.94108667,101.544127
+bae71e1c0974ab9bb4bfc62273af0001,Black Panda Fitness Kepong,Gyms & Studios,Gym,42.86,4.9,90,Kuala Lumpur,Kuala Lumpur,3.2138559,101.6298276
+a79c3b5e966f51cd1f51a99246617f58,Batu Lanchang Basketball Court,Team Sports & Fields,Basketball court,35.43,4.2,120,Pulau Pinang,Jelutong,5.38494678,100.3048517
+9625f4b1f4fd33c9d3116549ffe045ad,A zone Baskball Court,Other Outdoor & Lawn Sports,Sports activity location,60.29,4.0,240,Pulau Pinang,Butterworth,5.3986705,100.3995163
+ea3bc6125800225100db57458188a9ed,Muscle House Fitness Center,Gyms & Studios,Gym,45.86,4.6,120,Melaka,Malacca,2.19662657,102.2361258
+be7e235ff404d060e08d1bcc4e3a876e,DMS GYM,Gyms & Studios,Gym,60.14,4.2,90,Selangor,Semenyih,2.91646731,101.8613348
+f4561f0db33b7be1dde6b0d03eacbac3,Fitness First Gym - Cheras Leisure Mall,Gyms & Studios,Gym,72.43,4.0,150,Kuala Lumpur,Cheras,3.09074981,101.7403384
+9fe5b169de1f44b36a8b0290f568f3ff,TCE Tackles Sdn Bhd,Fishing & Hunting,Fishing store,72.0,4.5,120,Kedah,Kuala Ketil,5.60663051,100.6377159
+e75a17ce5560b79a7b8f16d72c022de4,Amanjaya Sports Arena,Recreation Centers,Sports complex,33.14,4.4,150,Kedah,Sungai Petani,5.6722519,100.508032
+a244c2f7cb7436fe68dd364f3eccd3d3,Gaya Garden,Recreation Centers,Leisure centre,36.29,4.6,45,Johor,Ulu Tiram,1.56547844,103.7996845
+2a182b7d4f4718420c9bef4dbc555171,Dewan Badminton Padang Temusu,Other Outdoor & Lawn Sports,Badminton court,19.14,3.9,150,Kedah,Sungai Petani,5.60282354,100.4671385
+b3b0f569c0b07fd0c087f7a1f1cd5a22,The Royal Selangor Golf Club,Golf & Driving Ranges,Private golf course,65.86,4.4,150,Kuala Lumpur,Kuala Lumpur,3.14535477,101.7235014
+ecd7d988922bb10d14b62f2b13ef5529,HG Kolam Pancing Ban Pecah,Fishing & Hunting,Fishing pond,53.5,3.8,240,Perak,Tanjung Piandang,5.06374144,100.3754154
+6a6ea943c7019acaec93cbb5debf6748,Ashtanga Yoga Therapy Centre Seremban,Gyms & Studios,Yoga studio,33.43,5.0,120,Negeri Sembilan,Seremban,2.71316967,101.909957
+d9c9fc8117383de922bd20660a606e3e,Starhill Golf & Country Club,Golf & Driving Ranges,Golf course,82.0,3.9,240,Johor,Johor Bahru,1.5648613,103.7190161
+33ca52642ae7a02fc733fe65e88695cf,Ranau Rabbit Farm,Recreation Centers,Recreation center,44.57,3.9,60,Sabah,Ranau,5.91924418,116.6732646
+69957fba0ca1b19fabc8f9ee2f4d73b9,WOW Fitness TTDI,Gyms & Studios,Gym,36.29,4.7,120,Kuala Lumpur,Kuala Lumpur,3.15379093,101.6199892
+669b95ee1298a6c41a907b7b4d2c2ad8,Kedai Pancing Orchid Tackle,Fishing & Hunting,Fishing store,70.14,3.9,60,Selangor,Klang,3.04974021,101.4440802
+eadfced72bb66143939d96574fce5b3d,Pro One Badminton Court Cheras,Other Outdoor & Lawn Sports,Badminton court,19.14,4.2,120,Selangor,Cheras,3.0631763,101.7550424
+e9575bbd4fbc61098e0fa372e50669ee,Peralatan Memancing Ikan Qiao Yen,Fishing & Hunting,Fishing store,63.29,4.5,30,Selangor,Rawang,3.31996145,101.5726942
+d56bd7e750b1a14b725c34ca82608698,Bolder Ventures Climbing Gym,Gyms & Studios,Rock climbing gym,61.71,4.6,150,Selangor,Subang Jaya,3.04505495,101.6023096
+27faa28716334b063067dd6b07a10ffb,World Fitness Gym,Gyms & Studios,Gym,49.29,4.3,120,Pulau Pinang,Air Itam,5.39362958,100.2740414
+b37d0eef86800f7166e785ef61b364a6,Sport Heroes,Other Outdoor & Lawn Sports,Badminton court,37.14,4.1,150,Selangor,Petaling Jaya,3.16150478,101.5668764
+b70c6e8d538d65b60cf7cb20f9ca26ed,Blue Ice Skating Rink @ Sunway 163 Mall,Skating & Rinks,Ice skating rink,59.57,3.5,210,Kuala Lumpur,Kuala Lumpur,3.16643278,101.6492393
+5d34ab0da5484499dc4e470f9e911430,BB Sport Arena,Ball Sports,Futsal court,52.43,4.5,120,Pulau Pinang,Bayan Lepas,5.29582185,100.2779523
+20469f1b52ec89d1f1680c258d44fb54,Fitness First Gym - The Gardens Mall,Gyms & Studios,Gym,41.86,3.9,180,Kuala Lumpur,Kuala Lumpur,3.11838516,101.6734567
+0d44703de220412f14d2ecdafb61979b,King Fisher Tackle (kk),Fishing & Hunting,Bait shop,73.29,4.6,45,Sabah,Kota Kinabalu,6.00180037,116.1248186
+1d1ade0d33a762a6032ffd83bde6a39a,Iron Man Gym & Fitness,Gyms & Studios,Gym,34.43,4.9,120,Selangor,Port Klang,3.00365528,101.3963656
+a8f86bba6ed10855f6487f2bfe7b3bdd,222 Sports Centre PJ,Recreation Centers,Sports complex,48.86,4.4,150,Selangor,Petaling Jaya,3.09543952,101.628402
+70e7a6fda0eba9a76287019f9011cf19,TRIBE Boxing Studio - Tropicana (TG),Gyms & Studios,Gym,50.29,4.6,150,Selangor,Petaling Jaya,3.14890233,101.5923322
+6c898da2707efe1aec4f19b6d41b1001,TSI Sports Arena Cyberjaya,Recreation Centers,Sports complex,48.86,4.2,60,Selangor,Cyberjaya,2.92696046,101.6582676
+c7221af9548b072dfc339a2493135343,The Gym Box,Gyms & Studios,Gym,60.17,4.6,120,Sarawak,Kuching,1.52810551,110.3381568
+b46b98bbd712b6ebe6922bd55d392585,Kota Permai Golf & Country Club,Golf & Driving Ranges,Golf course,76.33,4.3,210,Selangor,Shah Alam,2.99604127,101.5329753
+f84ee4a7541745e8f36ea9286d39b83e,Pusat Refleksologi Tradisional Shu Xin - Mahkota Cheras Branch,Saunas & Spas,Spa and health club,56.0,4.2,150,Selangor,Cheras,3.05134438,101.7813206
+01466c76437d5957b37f7c4dfc1b29df,Kolam D'Semarak Air Masin,Fishing & Hunting,Fishing pond,48.71,4.0,240,Selangor,Batang Kali,3.46582837,101.6679151
+0242a02c5a4841834c3ff664dbdbd9eb,Juara Badminton Arena,Team Sports & Fields,Badminton complex,44.43,4.3,180,Sabah,Putatan,5.87229732,116.0548188
+220e40ab8973f10d73f43941f5632236,Dewan Badminton Bandar Lahat Baru,Other Outdoor & Lawn Sports,Badminton court,43.71,4.2,150,Perak,Lahat,4.53941533,101.0385515
+92a30284a3caeec6389c21fd91bec724,West Point Gym,Gyms & Studios,Gym,43.17,4.0,120,Selangor,Dengkil,2.87891071,101.6632148
+b477563ddcb8f7b77704a950a1f2e1fe,Combine Training,Gyms & Studios,Gym,55.17,5.0,150,Pahang,Kuantan,3.82042631,103.3268467
+f89545220f59b9cc456faae81618c102,D' Futsal Center,Ball Sports,Futsal court,26.43,4.4,150,Perlis,Kangar,6.47576745,100.210941
+d41cd792405190cb19ce343143e5d990,Celebrity Fitness Gym - Dpulze,Gyms & Studios,Gym,38.29,3.4,150,Selangor,Cyberjaya,2.9222052,101.6483802
+e3460eb8719cbb78567d4ae4e7c5dde9,BUMP Bouldering Jaya One,Gyms & Studios,Rock climbing gym,52.57,4.6,240,Selangor,Petaling Jaya,3.11746854,101.6325253
+9a50f33b5c01f0d4090a0803b091a03a,Sport Centre 88,Recreation Centers,Sports complex,33.14,4.0,150,Selangor,Puncak Alam,3.24078241,101.4464283
+da0df470fa8eabb446f01e6533c79d3d,seven star gym block 86,Gyms & Studios,Gym,58.29,5.0,120,Pulau Pinang,Bayan Lepas,5.33834061,100.2758369
+748782c5f5578ffc25673854be3ee129,HAVONA BADMINTON SPORTS CENTRE,Other Outdoor & Lawn Sports,Badminton court,43.43,4.7,120,Johor,Kluang,2.02614962,103.295405
+28a91240bac273c123d33ded63979820,Legend Futsal Indera Mahkota,Ball Sports,Futsal court,29.29,4.2,90,Pahang,Kuantan,3.81367271,103.2840644
+99d3502a3bb9bb9b4790127756f9f6ec,Bayuemas Cricket Oval,Ball Sports,Cricket ground,16.71,4.5,240,Selangor,Klang,2.97803883,101.4350736
+3697853e3f45756f767fa0390e10d7f5,Anytime Fitness Setiawangsa,Gyms & Studios,Gym,34.43,4.0,45,Kuala Lumpur,Kuala Lumpur,3.17754045,101.7480858
+eb4db44db3cb4685870fc558d88fd406,AY Beauty And Spa (Female),Saunas & Spas,Spa and health club,71.71,4.9,60,Pulau Pinang,Bukit Mertajam,5.37236662,100.4615463
+99d589c078a869affdf0460228d04576,Mount Kinabalu Golf Club,Golf & Driving Ranges,Golf course,47.43,4.3,60,Sabah,Kundasang,6.03099544,116.5959612
+2805f038986ef792be0605a1209c4881,Taiping Fishing Tackle,Fishing & Hunting,Fishing store,52.17,4.6,60,Perak,Kamunting,4.87610381,100.7249149
+2491946d8b5445fd77639800800686b7,Kolam Pancing Air Masin Abah23 Paradise Sungai Nibong,Fishing & Hunting,Fishing pond,39.67,4.4,240,Selangor,Sungai Besar,3.59878813,101.0554721
+eabb45e0490ce9a36d33da14f28e7666,Langkawi Gym and Fitness,Gyms & Studios,Gym,62.71,4.6,120,Kedah,Langkawi,6.32843611,99.82011797
+dfa878c58b3f17ed4fc403e2d134b942,HIITREBEL TRAINING CLUB,Gyms & Studios,Gym,32.14,4.3,120,Kuala Lumpur,Kuala Lumpur,3.16700191,101.6497057
+d00d6b4c949ea815d1ad68fd7ef531e8,J.C Pro Fitness GYM (Kuchai Lama),Gyms & Studios,Gym,34.86,4.6,120,Kuala Lumpur,Kuala Lumpur,3.09143681,101.6865732
+d31ec352f5df12b159b5fcc5eac3b1e4,Bangi Fishing Tackle,Fishing & Hunting,Fishing store,19.17,4.4,45,Selangor,Kajang,2.90065384,101.7792888
+bf847b7f3b23ec8ff04d0ef1d3ece727,Pertama Fishing Shop (Telok Panglima Garang),Fishing & Hunting,Fishing store,65.5,4.2,25,Selangor,Telok Panglima Garang,2.91204314,101.4699468
+cbf992ce74f339fa885e28b453e0824b,Beats Studio Kuching,Gyms & Studios,Fitness center,30.14,5.0,120,Sarawak,Kuching,1.52270634,110.3409913
