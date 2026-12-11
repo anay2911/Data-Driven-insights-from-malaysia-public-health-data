@@ -173,17 +173,6 @@ figures are illustrative.
 The facilities dataset contains public business listings - names, categories,
 ratings and coordinates - and no personal data, so it ships as-is.
 
----
-
-## Running it
-
-```bash
-git clone https://github.com/muhdajimmeh-byte/fittrackr.git
-cd fittrackr
-pip install -r requirements.txt
-streamlit run app.py
-```
-
 Out of the box this runs on the synthetic sample. If you have the real extract,
 drop the three CSVs into `data/` and the app will pick them up automatically.
 
@@ -210,9 +199,3 @@ dashboard interface.
 - WHO Global Health Observatory
 - Fitness facility listings with geocoordinates, ratings and traffic scores
 
-## Author
-
-Muhammad Azim Bin Mohamad Azam - [LinkedIn](https://www.linkedin.com/in/muhammad-azim-bb9791411/)
-
-Supervised by Dr. Nur'Aina Binti Daud, Faculty of Computing and Mathematical
-Sciences, UiTM.
